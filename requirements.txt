@@ -1,0 +1,14 @@
+# Pinned to the versions used for the reported run (Python 3.11).
+# torch/torchvision were the CUDA 12.1 builds (2.5.1+cu121 / 0.20.1+cu121); for those use
+#   pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu121
+# The CPU builds below give the same results to 3 decimals (see smoke test in the run log).
+# Pillow is pinned on purpose: JPEG decoding differs across Pillow builds and changes the frozen features.
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.1
+scikit-image==0.26.0
+pillow==12.3.0
+matplotlib==3.11.2
+joblib==1.6.0
+torch==2.5.1
+torchvision==0.20.1
