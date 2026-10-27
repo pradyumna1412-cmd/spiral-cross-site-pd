@@ -160,6 +160,14 @@ for dr in ("SP_clean->ParkD", "ParkD->SP_clean"):
         point=x["bacc"]["point"], point_src=src(p7c, *k, "bacc", "point"), CI=x["bacc"]["CI"], CI_src=src(p7c, *k, "bacc", "CI"),
         d_auc=x["auc"]["point"], d_auc_CI=x["auc"]["CI"], d_auc_src=src(p7c, *k, "auc"))
 
+_rr = os.path.join(R, "Q7_dann_rerun.json")
+if os.path.exists(_rr):  # run 10 Q7: the clean-clone rerun of P7c differs (GPU nondeterminism)
+    _q = json.load(open(_rr))["directions"]
+    for e in E:
+        if e["group"] == "Fine-tuning and DANN" and ("DANN" in e["id"] or "source_only" in e["id"]):
+            dr = e["id"].split(".")[1]; d = _q[dr]["DANN_minus_source_only"]["bacc"]
+            e["note"] = (f"UNSTABLE across runs: a clean-clone rerun gave DANN - source-only {d['rerun']['point']:.3f} [{d['rerun']['CI'][0]:.3f}, {d['rerun']['CI'][1]:.3f}] "
+                         f"(original {d['original']['point']:.3f}); see {PFX}Q7_dann_rerun.json")
 # ---------------------------------------------------------------- H1 (P8)
 p8 = P("P8_h1_reanalysis")
 add("Synthetic shift H1 (descriptive)", "H1.pooled", "pooled 42-point Spearman rho (separability vs delta bacc)", "point from the synthetic-shift ladders (synthetic_shift.py); CI = refit cluster bootstrap, 2000 draws (P8 c2; 9 ConvergenceWarnings, DEAD_ENDS 10)",
@@ -194,6 +202,7 @@ for gname in groups:
         if "p_perm_bacc" in e: oth.append(f"perm p bacc {f3(e['p_perm_bacc'])}, AUROC {f3(e['p_perm_auc'])}")
         if "max" in e: oth.append(f"max {f3(e['max'])}, p {f3(e['p'])}")
         if "CI_def" in e: oth.append(f"CI: {e['CI_def']}")
+        if "note" in e: oth.append(f"**{e['note']}**")
         s = e["point_src"]; L.append(f"| {e['id']} | {e['quantity']} | {val} | {'; '.join(oth)} | `{s['file']}` : `{s['key']}` |")
 if HAVE07: L += ["", "## Values whose definition differs between 07_LOCKED_NUMBERS.md and this file", "", "| quantity | 07 value | 10 value | difference in definition | 07 source | 10 source |", "|---|---|---|---|---|---|"]
 for d in DIFF:

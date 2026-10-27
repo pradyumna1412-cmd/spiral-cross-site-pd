@@ -87,6 +87,10 @@ Run every command from `src/`.
 | H1 reanalysis (needs synthetic_shift.py) | `python synthetic_shift_h1.py` | `results/P8_h1_reanalysis.json` |
 | Table 5, Holm-corrected T1–T6 | `python holm.py` | `results/P9_holm.json` |
 | LUPI frozen arms (pairing audit, then E1/E2) | `python lupi_pairing_audit.py` then `python lupi_frozen.py` | `results/step_E0.json`, `results/step_E12.json` |
+| Guide-region signal source: geometry probe, registered occlusion, combined models | `python guide_source.py` | `results/Q2_guide_source.json` |
+| ParkD faint-stroke sensitivity of T5 (needs guide_region.py) | `python faint_strokes.py` | `results/Q3_faint_strokes.json` |
+| Paper figures Fig2–Fig7, S1_Fig, S2_Fig (needs the scripts above) | `python figures.py` | `results/figures/paper/*.tif`, `*.png`, `results/FIGURE_SOURCES.md` |
+| Canonical paper numbers, one value per quantity (run last) | `python paper_numbers.py` | `results/paper_numbers.json`, `results/PAPER_NUMBERS.md`, `results/Q1_derived.json` |
 
 ## Paper numbers → script → output
 
@@ -107,6 +111,27 @@ Run every command from `src/`.
 | Synthetic-shift H1 ρ and ladders | `synthetic_shift.py`, `synthetic_shift_h1.py` | `task1/01_dose_response.json` (`hypotheses`), `P8_h1_reanalysis.json` |
 | T1–T6 raw and Holm-adjusted p | `holm.py` | `P9_holm.json` (`tests`) |
 | LUPI frozen privilege effects | `lupi_frozen.py` | `step_E12.json` |
+
+## Paper tables and figures → script → output
+
+| Paper item | Script | Output |
+|---|---|---|
+| Table 1, datasets | `characterise.py` | `P1_characterisation.json` |
+| Table 2, transfer matrix | `transfer_matrix.py` | `P2_transfer.json` |
+| Table 3, guide-region arms | `guide_region.py` | `P5_guide_region.json` |
+| Table 4, model breadth | `transfer_matrix.py`, `vit.py`, `finetune.py`, `dann.py`, `handcrafted.py` | `P2_transfer.json`, `P7a_vit.json`, `P7b_finetune.json`, `P7c_dann.json`, `P6_handcrafted.json` |
+| Table 5, confirmatory T1–T6 | `holm.py` | `P9_holm.json` |
+| Fig1 (block diagram) | drawn by the authors | — |
+| Fig2, example images (licence check pending; see the paper's data statement) | `figures.py` | `figures/paper/Fig2_DO_NOT_SUBMIT_licence_unclear.tif` |
+| Fig3, transfer matrix heatmap | `figures.py` (from `transfer_matrix.py`) | `figures/paper/Fig3.tif` |
+| Fig4, model-breadth forest plot | `figures.py` (from Table 4 scripts) | `figures/paper/Fig4.tif` |
+| Fig5, threshold vs ranking, SP_clean → ParkD | `figures.py` (recomputes the deterministic scores) | `figures/paper/Fig5.tif` |
+| Fig6, guide-region panel | `figures.py` (from `seed_pooled.py`, `vit.py`, `guide_region.py`) | `figures/paper/Fig6.tif` |
+| Fig7, separability vs nulls | `figures.py` (from `separability.py`) | `figures/paper/Fig7.tif` |
+| S1_Fig, example masks | `characterise.py`, converted by `figures.py` | `figures/S_examples.png`, `figures/paper/S1_Fig.tif` |
+| S2_Fig, within-ladder synthetic shift | `synthetic_shift.py`, `synthetic_shift_h1.py`, `figures.py` | `figures/paper/S2_Fig.tif` |
+| S1–S7 Tables | values from the JSONs above, plus `guide_source.py` and `faint_strokes.py` (S3) | `P2`, `P3`, `P5`–`P8`, `Q2`, `Q3` JSONs; S7 from `requirements.txt` |
+| All quoted numbers, one per quantity | `paper_numbers.py` | `PAPER_NUMBERS.md`, `paper_numbers.json` |
 
 ## Notes
 

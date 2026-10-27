@@ -8,7 +8,7 @@ import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle
 from PIL import Image
-import pc, pp
+import common as pc, pp
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); R = pc.RES; OUTD = os.path.join(pc.FIG, "paper"); os.makedirs(OUTD, exist_ok=True)
 DOC = pc.RES  # where FIGURE_SOURCES.md is written
 J = lambda n: json.load(open(os.path.join(R, n)))
