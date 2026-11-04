@@ -137,7 +137,7 @@ Result files are in `results/`. Commands for the `paper/` scripts are below the 
 | Fig 3 | `paper/fig3_scores.py` | `Fig3.tif`, `Fig3.png` (from `P2_transfer.json`, `clusters.csv` and the ResNet-18 feature cache) |
 | Figs 4–6 and S1 Fig | `paper/figs_paper.py` | `Fig4`, `Fig5`, `Fig6`, `S1_Fig` (`.tif`, `.png`) (from `P2_transfer.json`, `P3_seedpooled.json`, `P4_separability.json`, `P5_guide_region.json`, `P6_handcrafted.json`, `P7a_vit.json`, `P7b_finetune.json`, `P8_h1_reanalysis.json`) |
 | S1–S7 Table | `paper/supporting_tables.py` | `S1_Table.csv` to `S7_Table.csv`, `Supporting_Tables_S1-S7.xlsx` (from `supporting_run10/`, `align.json`, `task1/01_dose_response.json`, `Q7_dann_rerun.json`) |
-| S1 Appendix | `lupi_pairing_audit.py`, `lupi_frozen.py` | `step_E0.json`, `step_E12.json` (written when these scripts are run; not included in `results/`) |
+| S1 Appendix | `lupi_pairing_audit.py`, `lupi_frozen.py`, `step_E3.py` (not in this release) | `step_E0.json` (written by `lupi_pairing_audit.py`; not included in `results/`), `step_E12.json`, `step_E3.json` |
 
 From `src/`:
 
