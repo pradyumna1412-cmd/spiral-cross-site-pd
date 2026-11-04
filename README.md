@@ -96,6 +96,7 @@ Run every command from `src/`.
 | H1 reanalysis (needs synthetic_shift.py) | `python synthetic_shift_h1.py` | `results/P8_h1_reanalysis.json` |
 | Holm-corrected T1–T6 | `python holm.py` | `results/P9_holm.json` |
 | LUPI frozen arms (pairing audit, then E1/E2) | `python lupi_pairing_audit.py` then `python lupi_frozen.py` | `results/step_E0.json`, `results/step_E12.json` |
+| LUPI fine-tuned arms (needs the two results above; GPU recommended) | `python step_E3.py` | `results/step_E3.json` |
 | Guide-region signal source: geometry probe, registered occlusion, combined models (needs seed_pooled.py) | `python guide_source.py` | `results/Q2_guide_source.json` |
 | Post hoc feature subsets of the geometry probe, not pre-registered (needs guide_source.py) | `python guide_posthoc_subsets.py` | `results/Q2_posthoc_subsets.json` |
 | ParkD faint-stroke sensitivity of T5 (needs guide_region.py) | `python faint_strokes.py` | `results/Q3_faint_strokes.json` |
@@ -137,7 +138,7 @@ Result files are in `results/`. Commands for the `paper/` scripts are below the 
 | Fig 3 | `paper/fig3_scores.py` | `Fig3.tif`, `Fig3.png` (from `P2_transfer.json`, `clusters.csv` and the ResNet-18 feature cache) |
 | Figs 4–6 and S1 Fig | `paper/figs_paper.py` | `Fig4`, `Fig5`, `Fig6`, `S1_Fig` (`.tif`, `.png`) (from `P2_transfer.json`, `P3_seedpooled.json`, `P4_separability.json`, `P5_guide_region.json`, `P6_handcrafted.json`, `P7a_vit.json`, `P7b_finetune.json`, `P8_h1_reanalysis.json`) |
 | S1–S7 Table | `paper/supporting_tables.py` | `S1_Table.csv` to `S7_Table.csv`, `Supporting_Tables_S1-S7.xlsx` (from `supporting_run10/`, `align.json`, `task1/01_dose_response.json`, `Q7_dann_rerun.json`) |
-| S1 Appendix | `lupi_pairing_audit.py`, `lupi_frozen.py`, `step_E3.py` (not in this release) | `step_E0.json` (written by `lupi_pairing_audit.py`; not included in `results/`), `step_E12.json`, `step_E3.json` |
+| S1 Appendix | `lupi_pairing_audit.py`, `lupi_frozen.py`, `step_E3.py` | `step_E0.json` (redacted, see Notes), `step_E12.json`, `step_E3.json` |
 
 From `src/`:
 
@@ -152,6 +153,8 @@ python paper/supporting_tables.py ../results/supporting_run10 ../results ../resu
 
 ## Notes
 
+- **`results/step_E0.json` is redacted.** The person ID, age and gender fields read from the signal file headers were removed, and person ID keys were replaced by neutral labels. It therefore differs from what `lupi_pairing_audit.py` writes when run with the data. The pairing decisions and counts are unchanged, and `lupi_frozen.py` and `step_E3.py` do not read the removed fields.
+- **`step_E3.py`** was added for this release with only its import line changed, and was not rerun afterwards. `results/step_E3.json` comes from the original run.
 - **Classifier, everywhere:** StandardScaler + LogisticRegression(C = 1, lbfgs, tol = 1e-8, max_iter = 100000, class_weight = "balanced"), threshold 0.5. Every JSON records its ConvergenceWarning count, which should be 0.
 - **CIs:** 95% cluster bootstrap with 2000 draws (clusters resampled within class, seed 0). Differences use a paired cluster bootstrap on identical test rows.
 - **Cluster IDs** in `clusters.csv` are renumbered when the set of input files differs from the original run. Only their sort order matters, and it is unchanged.

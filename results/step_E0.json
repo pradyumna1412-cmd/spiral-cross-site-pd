@@ -1,0 +1,1324 @@
+{
+ "rule": "PREREG.md Step E0",
+ "table": [
+  {
+   "id": "H1",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0168"
+  },
+  {
+   "id": "H2",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0177"
+  },
+  {
+   "id": "H3",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0187"
+  },
+  {
+   "id": "H4",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "C0102"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0004"
+  },
+  {
+   "id": "H5",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "C0305"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0017"
+  },
+  {
+   "id": "H7",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "C0104"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0005"
+  },
+  {
+   "id": "H8",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "C0127"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0009"
+  },
+  {
+   "id": "H9",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "C0297"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0016"
+  },
+  {
+   "id": "H10",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0169"
+  },
+  {
+   "id": "H11",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "C0098"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0002"
+  },
+  {
+   "id": "H12",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0170"
+  },
+  {
+   "id": "H13",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0171"
+  },
+  {
+   "id": "H14",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0172"
+  },
+  {
+   "id": "H16",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0173"
+  },
+  {
+   "id": "H17",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0174"
+  },
+  {
+   "id": "H18",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0175"
+  },
+  {
+   "id": "H19",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0176"
+  },
+  {
+   "id": "H20",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0178"
+  },
+  {
+   "id": "H21",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0179"
+  },
+  {
+   "id": "H22",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0180"
+  },
+  {
+   "id": "H23",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0181"
+  },
+  {
+   "id": "H24",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0182"
+  },
+  {
+   "id": "H26",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0183"
+  },
+  {
+   "id": "H27",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0184"
+  },
+  {
+   "id": "H28",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0185"
+  },
+  {
+   "id": "H29",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0186"
+  },
+  {
+   "id": "H30",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0188"
+  },
+  {
+   "id": "H31",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0189"
+  },
+  {
+   "id": "H32",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0190"
+  },
+  {
+   "id": "H33",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0191"
+  },
+  {
+   "id": "H34",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0192"
+  },
+  {
+   "id": "H35",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0193"
+  },
+  {
+   "id": "H36",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0194"
+  },
+  {
+   "id": "H37",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0195"
+  },
+  {
+   "id": "H38",
+   "label": 0,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "C0100"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0003"
+  },
+  {
+   "id": "P1",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [
+    "P4",
+    "P25"
+   ],
+   "signal_mates": [
+    "P4"
+   ],
+   "images_identical_to_HandPD": [
+    "P0005"
+   ],
+   "decision": "drop (images match one ID, signals match another)",
+   "cluster_id": "K0021"
+  },
+  {
+   "id": "P2",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [
+    "P26"
+   ],
+   "signal_mates": [
+    "P25"
+   ],
+   "images_identical_to_HandPD": [
+    "P0031"
+   ],
+   "decision": "drop (images match one ID, signals match another)",
+   "cluster_id": "K0028"
+  },
+  {
+   "id": "P3",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "P0023"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0025"
+  },
+  {
+   "id": "P4",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [
+    "P1",
+    "P25"
+   ],
+   "signal_mates": [
+    "P1"
+   ],
+   "images_identical_to_HandPD": [
+    "P0005"
+   ],
+   "decision": "drop (images match one ID, signals match another)",
+   "cluster_id": "K0021"
+  },
+  {
+   "id": "P6",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0197"
+  },
+  {
+   "id": "P7",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "P0053"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0036"
+  },
+  {
+   "id": "P8",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "P0235"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0076"
+  },
+  {
+   "id": "P9",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "P0253"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0083"
+  },
+  {
+   "id": "P10",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "P0261"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0085"
+  },
+  {
+   "id": "P11",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "P0268"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0086"
+  },
+  {
+   "id": "P12",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "P0273"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0088"
+  },
+  {
+   "id": "P13",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [
+    "P15"
+   ],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "P0281"
+   ],
+   "decision": "drop (identical images, different signals)",
+   "cluster_id": "K0091"
+  },
+  {
+   "id": "P14",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [
+    "P16"
+   ],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "P0247"
+   ],
+   "decision": "drop (identical images, different signals)",
+   "cluster_id": "K0082"
+  },
+  {
+   "id": "P15",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [
+    "P13"
+   ],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "P0281"
+   ],
+   "decision": "drop (identical images, different signals)",
+   "cluster_id": "K0091"
+  },
+  {
+   "id": "P16",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [
+    "P14"
+   ],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "P0247"
+   ],
+   "decision": "drop (identical images, different signals)",
+   "cluster_id": "K0082"
+  },
+  {
+   "id": "P17",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "P0165"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0048"
+  },
+  {
+   "id": "P18",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "P0186"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0056"
+  },
+  {
+   "id": "P19",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "P0192"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0059"
+  },
+  {
+   "id": "P20",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "P0196"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0060"
+  },
+  {
+   "id": "P21",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "P0202"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0063"
+  },
+  {
+   "id": "P22",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "P0218"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0069"
+  },
+  {
+   "id": "P23",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "P0203"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0064"
+  },
+  {
+   "id": "P24",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [],
+   "decision": "keep",
+   "cluster_id": "K0196"
+  },
+  {
+   "id": "P25",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [
+    "P1",
+    "P4"
+   ],
+   "signal_mates": [
+    "P2"
+   ],
+   "images_identical_to_HandPD": [
+    "P0005"
+   ],
+   "decision": "drop (images match one ID, signals match another)",
+   "cluster_id": "K0021"
+  },
+  {
+   "id": "P26",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [
+    "P2"
+   ],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "P0031"
+   ],
+   "decision": "drop (identical images, different signals)",
+   "cluster_id": "K0028"
+  },
+  {
+   "id": "P27",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "P0153"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0045"
+  },
+  {
+   "id": "P28",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "P0176"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0052"
+  },
+  {
+   "id": "P29",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "P0181"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0054"
+  },
+  {
+   "id": "P30",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "P0230"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0074"
+  },
+  {
+   "id": "P31",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "P0138"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0040"
+  },
+  {
+   "id": "P32",
+   "label": 1,
+   "n_images": 4,
+   "n_spiral_signals": 4,
+   "image_mates": [],
+   "signal_mates": [],
+   "images_identical_to_HandPD": [
+    "P0242"
+   ],
+   "decision": "keep",
+   "cluster_id": "K0080"
+  }
+ ],
+ "kept_ids": [
+  "H1",
+  "H2",
+  "H3",
+  "H4",
+  "H5",
+  "H7",
+  "H8",
+  "H9",
+  "H10",
+  "H11",
+  "H12",
+  "H13",
+  "H14",
+  "H16",
+  "H17",
+  "H18",
+  "H19",
+  "H20",
+  "H21",
+  "H22",
+  "H23",
+  "H24",
+  "H26",
+  "H27",
+  "H28",
+  "H29",
+  "H30",
+  "H31",
+  "H32",
+  "H33",
+  "H34",
+  "H35",
+  "H36",
+  "H37",
+  "H38",
+  "P3",
+  "P6",
+  "P7",
+  "P8",
+  "P9",
+  "P10",
+  "P11",
+  "P12",
+  "P17",
+  "P18",
+  "P19",
+  "P20",
+  "P21",
+  "P22",
+  "P23",
+  "P24",
+  "P27",
+  "P28",
+  "P29",
+  "P30",
+  "P31",
+  "P32"
+ ],
+ "counts": {
+  "all": 66,
+  "kept": 57,
+  "kept_PD": 22,
+  "kept_HC": 35,
+  "kept_with_images_identical_to_HandPD": 27,
+  "kept_PD_with_images_identical_to_HandPD": 20
+ },
+ "dropped": {
+  "P1": "drop (images match one ID, signals match another)",
+  "P2": "drop (images match one ID, signals match another)",
+  "P4": "drop (images match one ID, signals match another)",
+  "P13": "drop (identical images, different signals)",
+  "P14": "drop (identical images, different signals)",
+  "P15": "drop (identical images, different signals)",
+  "P16": "drop (identical images, different signals)",
+  "P25": "drop (images match one ID, signals match another)",
+  "P26": "drop (identical images, different signals)"
+ },
+ "kept_ids_with_multiple_person_ids_in_headers": [],
+ "person_ids_shared_by_several_kept_ids": {
+  "shared_person_id_1": [
+   "P9",
+   "P10"
+  ]
+ },
+ "signal_members": {
+  "H1": {
+   "1": "Signal/sigSp1-H1.txt",
+   "2": "Signal/sigSp2-H1.txt",
+   "3": "Signal/sigSp3-H1.txt",
+   "4": "Signal/sigSp4-H1.txt"
+  },
+  "H2": {
+   "1": "Signal/sigSp1-H2.txt",
+   "2": "Signal/sigSp2-H2.txt",
+   "3": "Signal/sigSp3-H2.txt",
+   "4": "Signal/sigSp4-H2.txt"
+  },
+  "H3": {
+   "1": "Signal/sigSp1-H3.txt",
+   "2": "Signal/sigSp2-H3.txt",
+   "3": "Signal/sigSp3-H3.txt",
+   "4": "Signal/sigSp4-H3.txt"
+  },
+  "H4": {
+   "1": "Signal/sigSp1-H4.txt",
+   "2": "Signal/sigSp2-H4.txt",
+   "3": "Signal/sigSp3-H4.txt",
+   "4": "Signal/sigSp4-H4.txt"
+  },
+  "H5": {
+   "1": "Signal/sigSp1-H5.txt",
+   "2": "Signal/sigSp2-H5.txt",
+   "3": "Signal/sigSp3-H5.txt",
+   "4": "Signal/sigSp4-H5.txt"
+  },
+  "H7": {
+   "1": "Signal/sigSp1-H7.txt",
+   "2": "Signal/sigSp2-H7.txt",
+   "3": "Signal/sigSp3-H7.txt",
+   "4": "Signal/sigSp4-H7.txt"
+  },
+  "H8": {
+   "1": "Signal/sigSp1-H8.txt",
+   "2": "Signal/sigSp2-H8.txt",
+   "3": "Signal/sigSp3-H8.txt",
+   "4": "Signal/sigSp4-H8.txt"
+  },
+  "H9": {
+   "1": "Signal/sigSp1-H9.txt",
+   "2": "Signal/sigSp2-H9.txt",
+   "3": "Signal/sigSp3-H9.txt",
+   "4": "Signal/sigSp4-H9.txt"
+  },
+  "H10": {
+   "1": "Signal/sigSp1-H10.txt",
+   "2": "Signal/sigSp2-H10.txt",
+   "3": "Signal/sigSp3-H10.txt",
+   "4": "Signal/sigSp4-H10.txt"
+  },
+  "H11": {
+   "1": "Signal/sigSp1-H11.txt",
+   "2": "Signal/sigSp2-H11.txt",
+   "3": "Signal/sigSp3-H11.txt",
+   "4": "Signal/sigSp4-H11.txt"
+  },
+  "H12": {
+   "1": "Signal/sigSp1-H12.txt",
+   "2": "Signal/sigSp2-H12.txt",
+   "3": "Signal/sigSp3-H12.txt",
+   "4": "Signal/sigSp4-H12.txt"
+  },
+  "H13": {
+   "1": "Signal/sigSp1-H13.txt",
+   "2": "Signal/sigSp2-H13.txt",
+   "3": "Signal/sigSp3-H13.txt",
+   "4": "Signal/sigSp4-H13.txt"
+  },
+  "H14": {
+   "1": "Signal/sigSp1-H14.txt",
+   "2": "Signal/sigSp2-H14.txt",
+   "3": "Signal/sigSp3-H14.txt",
+   "4": "Signal/sigSp4-H14.txt"
+  },
+  "H16": {
+   "1": "Signal/sigSp1-H16.txt",
+   "2": "Signal/sigSp2-H16.txt",
+   "3": "Signal/sigSp3-H16.txt",
+   "4": "Signal/sigSp4-H16.txt"
+  },
+  "H17": {
+   "1": "Signal/sigSp1-H17.txt",
+   "2": "Signal/sigSp2-H17.txt",
+   "3": "Signal/sigSp3-H17.txt",
+   "4": "Signal/sigSp4-H17.txt"
+  },
+  "H18": {
+   "1": "Signal/sigSp1-H18.txt",
+   "2": "Signal/sigSp2-H18.txt",
+   "3": "Signal/sigSp3-H18.txt",
+   "4": "Signal/sigSp4-H18.txt"
+  },
+  "H19": {
+   "1": "Signal/sigSp1-H19.txt",
+   "2": "Signal/sigSp2-H19.txt",
+   "3": "Signal/sigSp3-H19.txt",
+   "4": "Signal/sigSp4-H19.txt"
+  },
+  "H20": {
+   "1": "Signal/sigSp1-H20.txt",
+   "2": "Signal/sigSp2-H20.txt",
+   "3": "Signal/sigSp3-H20.txt",
+   "4": "Signal/sigSp4-H20.txt"
+  },
+  "H21": {
+   "1": "Signal/sigSp1-H21.txt",
+   "2": "Signal/sigSp2-H21.txt",
+   "3": "Signal/sigSp3-H21.txt",
+   "4": "Signal/sigSp4-H21.txt"
+  },
+  "H22": {
+   "1": "Signal/sigSp1-H22.txt",
+   "2": "Signal/sigSp2-H22.txt",
+   "3": "Signal/sigSp3-H22.txt",
+   "4": "Signal/sigSp4-H22.txt"
+  },
+  "H23": {
+   "1": "Signal/sigSp1-H23.txt",
+   "2": "Signal/sigSp2-H23.txt",
+   "3": "Signal/sigSp3-H23.txt",
+   "4": "Signal/sigSp4-H23.txt"
+  },
+  "H24": {
+   "1": "Signal/sigSp1-H24.txt",
+   "2": "Signal/sigSp2-H24.txt",
+   "3": "Signal/sigSp3-H24.txt",
+   "4": "Signal/sigSp4-H24.txt"
+  },
+  "H26": {
+   "1": "Signal/sigSp1-H26.txt",
+   "2": "Signal/sigSp2-H26.txt",
+   "3": "Signal/sigSp3-H26.txt",
+   "4": "Signal/sigSp4-H26.txt"
+  },
+  "H27": {
+   "1": "Signal/sigSp1-H27.txt",
+   "2": "Signal/sigSp2-H27.txt",
+   "3": "Signal/sigSp3-H27.txt",
+   "4": "Signal/sigSp4-H27.txt"
+  },
+  "H28": {
+   "1": "Signal/sigSp1-H28.txt",
+   "2": "Signal/sigSp2-H28.txt",
+   "3": "Signal/sigSp3-H28.txt",
+   "4": "Signal/sigSp4-H28.txt"
+  },
+  "H29": {
+   "1": "Signal/sigSp1-H29.txt",
+   "2": "Signal/sigSp2-H29.txt",
+   "3": "Signal/sigSp3-H29.txt",
+   "4": "Signal/sigSp4-H29.txt"
+  },
+  "H30": {
+   "1": "Signal/sigSp1-H30.txt",
+   "2": "Signal/sigSp2-H30.txt",
+   "3": "Signal/sigSp3-H30.txt",
+   "4": "Signal/sigSp4-H30.txt"
+  },
+  "H31": {
+   "1": "Signal/sigSp1-H31.txt",
+   "2": "Signal/sigSp2-H31.txt",
+   "3": "Signal/sigSp3-H31.txt",
+   "4": "Signal/sigSp4-H31.txt"
+  },
+  "H32": {
+   "1": "Signal/sigSp1-H32.txt",
+   "2": "Signal/sigSp2-H32.txt",
+   "3": "Signal/sigSp3-H32.txt",
+   "4": "Signal/sigSp4-H32.txt"
+  },
+  "H33": {
+   "1": "Signal/sigSp1-H33.txt",
+   "2": "Signal/sigSp2-H33.txt",
+   "3": "Signal/sigSp3-H33.txt",
+   "4": "Signal/sigSp4-H33.txt"
+  },
+  "H34": {
+   "1": "Signal/sigSp1-H34.txt",
+   "2": "Signal/sigSp2-H34.txt",
+   "3": "Signal/sigSp3-H34.txt",
+   "4": "Signal/sigSp4-H34.txt"
+  },
+  "H35": {
+   "1": "Signal/sigSp1-H35.txt",
+   "2": "Signal/sigSp2-H35.txt",
+   "3": "Signal/sigSp3-H35.txt",
+   "4": "Signal/sigSp4-H35.txt"
+  },
+  "H36": {
+   "1": "Signal/sigSp1-H36.txt",
+   "2": "Signal/sigSp2-H36.txt",
+   "3": "Signal/sigSp3-H36.txt",
+   "4": "Signal/sigSp4-H36.txt"
+  },
+  "H37": {
+   "1": "Signal/sigSp1-H37.txt",
+   "2": "Signal/sigSp2-H37.txt",
+   "3": "Signal/sigSp3-H37.txt",
+   "4": "Signal/sigSp4-H37.txt"
+  },
+  "H38": {
+   "1": "Signal/sigSp1-H38.txt",
+   "2": "Signal/sigSp2-H38.txt",
+   "3": "Signal/sigSp3-H38.txt",
+   "4": "Signal/sigSp4-H38.txt"
+  },
+  "P1": {
+   "1": "Signal/sigSp1-P1.txt",
+   "2": "Signal/sigSp2-P1.txt",
+   "3": "Signal/sigSp3-P1.txt",
+   "4": "Signal/sigSp4-P1.txt"
+  },
+  "P2": {
+   "1": "Signal/sigSp1-P2.txt",
+   "2": "Signal/sigSp2-P2.txt",
+   "3": "Signal/sigSp3-P2.txt",
+   "4": "Signal/sigSp4-P2.txt"
+  },
+  "P3": {
+   "1": "Signal/sigSp1-P3.txt",
+   "2": "Signal/sigSp2-P3.txt",
+   "3": "Signal/sigSp3-P3.txt",
+   "4": "Signal/sigSp4-P3.txt"
+  },
+  "P4": {
+   "1": "Signal/sigSp1-P4.txt",
+   "2": "Signal/sigSp2-P4.txt",
+   "3": "Signal/sigSp3-P4.txt",
+   "4": "Signal/sigSp4-P4.txt"
+  },
+  "P6": {
+   "1": "Signal/sigSp1-P6.txt",
+   "2": "Signal/sigSp2-P6.txt",
+   "3": "Signal/sigSp3-P6.txt",
+   "4": "Signal/sigSp4-P6.txt"
+  },
+  "P7": {
+   "1": "Signal/sigSp1-P7.txt",
+   "2": "Signal/sigSp2-P7.txt",
+   "3": "Signal/sigSp3-P7.txt",
+   "4": "Signal/sigSp4-P7.txt"
+  },
+  "P8": {
+   "1": "Signal/sigSp1-P8.txt",
+   "2": "Signal/sigSp2-P8.txt",
+   "3": "Signal/sigSp3-P8.txt",
+   "4": "Signal/sigSp4-P8.txt"
+  },
+  "P9": {
+   "1": "Signal/sigSp1-P9.txt",
+   "2": "Signal/sigSp2-P9.txt",
+   "3": "Signal/sigSp3-P9.txt",
+   "4": "Signal/sigSp4-P9.txt"
+  },
+  "P10": {
+   "1": "Signal/sigSp1-P10.txt",
+   "2": "Signal/sigSp2-P10.txt",
+   "3": "Signal/sigSp3-P10.txt",
+   "4": "Signal/sigSp4-P10.txt"
+  },
+  "P11": {
+   "1": "Signal/sigSp1-P11.txt",
+   "2": "Signal/sigSp2-P11.txt",
+   "3": "Signal/sigSp3-P11.txt",
+   "4": "Signal/sigSp4-P11.txt"
+  },
+  "P12": {
+   "1": "Signal/sigSp1-P12.txt",
+   "2": "Signal/sigSp2-P12.txt",
+   "3": "Signal/sigSp3-P12.txt",
+   "4": "Signal/sigSp4-P12.txt"
+  },
+  "P13": {
+   "1": "Signal/sigSp1-P13.txt",
+   "2": "Signal/sigSp2-P13.txt",
+   "3": "Signal/sigSp3-P13.txt",
+   "4": "Signal/sigSp4-P13.txt"
+  },
+  "P14": {
+   "1": "Signal/sigSp1-P14.txt",
+   "2": "Signal/sigSp2-P14.txt",
+   "3": "Signal/sigSp3-P14.txt",
+   "4": "Signal/sigSp4-P14.txt"
+  },
+  "P15": {
+   "1": "Signal/sigSp1-P15.txt",
+   "2": "Signal/sigSp2-P15.txt",
+   "3": "Signal/sigSp3-P15.txt",
+   "4": "Signal/sigSp4-P15.txt"
+  },
+  "P16": {
+   "1": "Signal/sigSp1-P16.txt",
+   "2": "Signal/sigSp2-P16.txt",
+   "3": "Signal/sigSp3-P16.txt",
+   "4": "Signal/sigSp4-P16.txt"
+  },
+  "P17": {
+   "1": "Signal/sigSp1-P17.txt",
+   "2": "Signal/sigSp2-P17.txt",
+   "3": "Signal/sigSp3-P17.txt",
+   "4": "Signal/sigSp4-P17.txt"
+  },
+  "P18": {
+   "1": "Signal/sigSp1-P18.txt",
+   "2": "Signal/sigSp2-P18.txt",
+   "3": "Signal/sigSp3-P18.txt",
+   "4": "Signal/sigSp4-P18.txt"
+  },
+  "P19": {
+   "1": "Signal/sigSp1-P19.txt",
+   "2": "Signal/sigSp2-P19.txt",
+   "3": "Signal/sigSp3-P19.txt",
+   "4": "Signal/sigSp4-P19.txt"
+  },
+  "P20": {
+   "1": "Signal/sigSp1-P20.txt",
+   "2": "Signal/sigSp2-P20.txt",
+   "3": "Signal/sigSp3-P20.txt",
+   "4": "Signal/sigSp4-P20.txt"
+  },
+  "P21": {
+   "1": "Signal/sigSp1-P21.txt",
+   "2": "Signal/sigSp2-P21.txt",
+   "3": "Signal/sigSp3-P21.txt",
+   "4": "Signal/sigSp4-P21.txt"
+  },
+  "P22": {
+   "1": "Signal/sigSp1-P22.txt",
+   "2": "Signal/sigSp2-P22.txt",
+   "3": "Signal/sigSp3-P22.txt",
+   "4": "Signal/sigSp4-P22.txt"
+  },
+  "P23": {
+   "1": "Signal/sigSp1-P23.txt",
+   "2": "Signal/sigSp2-P23.txt",
+   "3": "Signal/sigSp3-P23.txt",
+   "4": "Signal/sigSp4-P23.txt"
+  },
+  "P24": {
+   "1": "Signal/sigSp1-P24.txt",
+   "2": "Signal/sigSp2-P24.txt",
+   "3": "Signal/sigSp3-P24.txt",
+   "4": "Signal/sigSp4-P24.txt"
+  },
+  "P25": {
+   "1": "Signal/sigSp1-P25.txt",
+   "2": "Signal/sigSp2-P25.txt",
+   "3": "Signal/sigSp3-P25.txt",
+   "4": "Signal/sigSp4-P25.txt"
+  },
+  "P26": {
+   "1": "Signal/sigSp1-P26.txt",
+   "2": "Signal/sigSp2-P26.txt",
+   "3": "Signal/sigSp3-P26.txt",
+   "4": "Signal/sigSp4-P26.txt"
+  },
+  "P27": {
+   "1": "Signal/sigSp1-P27.txt",
+   "2": "Signal/sigSp2-P27.txt",
+   "3": "Signal/sigSp3-P27.txt",
+   "4": "Signal/sigSp4-P27.txt"
+  },
+  "P28": {
+   "1": "Signal/sigSp1-P28.txt",
+   "2": "Signal/sigSp2-P28.txt",
+   "3": "Signal/sigSp3-P28.txt",
+   "4": "Signal/sigSp4-P28.txt"
+  },
+  "P29": {
+   "1": "Signal/sigSp1-P29.txt",
+   "2": "Signal/sigSp2-P29.txt",
+   "3": "Signal/sigSp3-P29.txt",
+   "4": "Signal/sigSp4-P29.txt"
+  },
+  "P30": {
+   "1": "Signal/sigSp1-P30.txt",
+   "2": "Signal/sigSp2-P30.txt",
+   "3": "Signal/sigSp3-P30.txt",
+   "4": "Signal/sigSp4-P30.txt"
+  },
+  "P31": {
+   "1": "Signal/sigSp1-P31.txt",
+   "2": "Signal/sigSp2-P31.txt",
+   "3": "Signal/sigSp3-P31.txt",
+   "4": "Signal/sigSp4-P31.txt"
+  },
+  "P32": {
+   "1": "Signal/sigSp1-P32.txt",
+   "2": "Signal/sigSp2-P32.txt",
+   "3": "Signal/sigSp3-P32.txt",
+   "4": "Signal/sigSp4-P32.txt"
+  }
+ },
+ "solver": {
+  "solver": "lbfgs",
+  "C": 1.0,
+  "tol": 1e-08,
+  "max_iter": 100000,
+  "class_weight": "balanced unless stated"
+ },
+ "convergence_warnings": 0,
+ "redaction": "The fields signal_person_ids, signal_ages and signal_genders were removed from each table row, and person ID keys in person_ids_shared_by_several_kept_ids were replaced by neutral labels, before publication. lupi_pairing_audit.py writes the full fields when run with the data."
+}
