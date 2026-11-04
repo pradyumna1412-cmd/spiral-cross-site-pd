@@ -1,0 +1,34 @@
+{
+ "python": "3.11.17 | packaged by Anaconda, Inc. | (main, Oct  1 2026, 20:16:54) [MSC v.1942 64 bit (AMD64)]",
+ "os": "Windows-10-10.0.26200-SP0",
+ "cpu": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+ "physical_cores_note": "Intel i5-10300H: 4 physical / 8 logical (Win32_Processor)",
+ "ram_GB": 7.8,
+ "torch": "2.5.1+cu121",
+ "cuda_available": true,
+ "gpu": "NVIDIA GeForce GTX 1650 Ti",
+ "nvidia_smi": "NVIDIA GeForce GTX 1650 Ti, 555.97, 4096 MiB",
+ "venv": "plos/.venv created with --system-site-packages on conda env pdspiral (Python 3.11.17), the canonical stack of earlier runs; scikit-image installed into the venv",
+ "xpu": "not tested: NVIDIA GPU with CUDA present (prompt rule)",
+ "fresh_vs_cached_resnet18_rgb": {
+  "SP_clean": {
+   "n": 32,
+   "max_abs_diff": 0.0,
+   "max_rel_diff": 0.0
+  },
+  "ParkD": {
+   "n": 32,
+   "max_abs_diff": 0.0,
+   "max_rel_diff": 0.0
+  }
+ },
+ "solver": {
+  "solver": "lbfgs",
+  "C": 1.0,
+  "tol": 1e-08,
+  "max_iter": 100000,
+  "class_weight": "balanced unless stated"
+ },
+ "convergence_warnings": 0,
+ "device": "torch: cuda NVIDIA GeForce GTX 1650 Ti; sklearn: cpu"
+}

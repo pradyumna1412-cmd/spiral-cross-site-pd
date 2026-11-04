@@ -1,0 +1,73 @@
+{
+ "note": "Seed SDs (ddof=1) computed from per-seed values stored in the cited JSONs; no model was refitted.",
+ "values": {
+  "P3/decomposition/rgb-templ/d_bacc": {
+   "seed_SD": 0.01434629172696053,
+   "n_seeds": 5,
+   "from": {
+    "file": "plos/results/P3_seedpooled.json",
+    "key": "decomposition/rgb-templ/per_seed_d_bacc"
+   }
+  },
+  "P3/decomposition/rgb-draw/d_bacc": {
+   "seed_SD": 0.01848810198459392,
+   "n_seeds": 5,
+   "from": {
+    "file": "plos/results/P3_seedpooled.json",
+    "key": "decomposition/rgb-draw/per_seed_d_bacc"
+   }
+  },
+  "P3/decomposition/templ-draw/d_bacc": {
+   "seed_SD": 0.010991507250169433,
+   "n_seeds": 5,
+   "from": {
+    "file": "plos/results/P3_seedpooled.json",
+    "key": "decomposition/templ-draw/per_seed_d_bacc"
+   }
+  },
+  "P5/overlap_ii_concat_minus_draw/d_bacc": {
+   "seed_SD": 0.010909176551212197,
+   "n_seeds": 5,
+   "from": {
+    "file": "plos/results/P5_guide_region.json",
+    "key": "overlap_ii_concat_minus_draw/per_seed_d_bacc"
+   }
+  },
+  "P7c/SP_clean->ParkD/source_only_MLP/auc": {
+   "seed_SD": 0.022951848236415825,
+   "n_seeds": 10,
+   "from": {
+    "file": "plos/results/P7c_dann.json",
+    "key": "directions/SP_clean->ParkD/source_only_MLP/per_seed",
+    "field": "auc"
+   }
+  },
+  "P7c/SP_clean->ParkD/DANN/auc": {
+   "seed_SD": 0.11100447774396385,
+   "n_seeds": 10,
+   "from": {
+    "file": "plos/results/P7c_dann.json",
+    "key": "directions/SP_clean->ParkD/DANN/per_seed",
+    "field": "auc"
+   }
+  },
+  "P7c/ParkD->SP_clean/source_only_MLP/auc": {
+   "seed_SD": 0.03701360268975034,
+   "n_seeds": 10,
+   "from": {
+    "file": "plos/results/P7c_dann.json",
+    "key": "directions/ParkD->SP_clean/source_only_MLP/per_seed",
+    "field": "auc"
+   }
+  },
+  "P7c/ParkD->SP_clean/DANN/auc": {
+   "seed_SD": 0.05037323788829071,
+   "n_seeds": 10,
+   "from": {
+    "file": "plos/results/P7c_dann.json",
+    "key": "directions/ParkD->SP_clean/DANN/per_seed",
+    "field": "auc"
+   }
+  }
+ }
+}

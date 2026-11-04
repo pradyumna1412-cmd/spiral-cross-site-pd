@@ -1,0 +1,96 @@
+{
+ "spec": "PREREG.md Confirmatory family; P9",
+ "run": "2026-10-27T15:26:40",
+ "honest_status": "T1-T4 were computed in earlier runs before this protocol and are re-tested here, not newly predicted. T5 and T6 are new tests.",
+ "tests": {
+  "T1": {
+   "what": "SP_clean->ParkD bacc vs 0.5 (label permutation)",
+   "point": 0.6372549019607844,
+   "p": 0.005099490050994901,
+   "n_perm": 10000,
+   "p_holm": 0.0183981601839816,
+   "rejects_at_0.05": true,
+   "p_display": "0.0051",
+   "p_holm_display": "0.0184"
+  },
+  "T2": {
+   "what": "within-SP_clean (seed-mean pooled-OOF bacc) minus SP_clean->ParkD bacc; unpaired cluster bootstrap",
+   "within_point": 0.9105835240274599,
+   "transfer_point": 0.6372549019607844,
+   "point": 0.2733286220666755,
+   "CI95": [
+    0.1902920905204187,
+    0.3580836869454112
+   ],
+   "p": 0.0,
+   "n_draws": 10000,
+   "p_holm": 0.0,
+   "rejects_at_0.05": true,
+   "p_display": "< 0.0002",
+   "p_holm_display": "< 0.0012"
+  },
+  "T3": {
+   "what": "full - template-only within SP_clean, seed-pooled paired cluster bootstrap",
+   "point": 0.07389874141876432,
+   "CI95": [
+    0.03848541189931346,
+    0.11081307208237984
+   ],
+   "p": 0.0,
+   "n_draws": 10000,
+   "p_holm": 0.0,
+   "rejects_at_0.05": true,
+   "p_display": "< 0.0002",
+   "p_holm_display": "< 0.0012"
+  },
+  "T4": {
+   "what": "align C-intensity minus baseline, SP_clean->ParkD bacc, paired (features: align/cache/resnet18_al_int_toSP.npz, read-only)",
+   "align_reference": "align/results/align.json primary delta -0.157",
+   "point": -0.1568627450980392,
+   "CI95": [
+    -0.25236215538847123,
+    -0.04638888888888908
+   ],
+   "p": 0.0066,
+   "n_draws": 10000,
+   "p_holm": 0.0183981601839816,
+   "rejects_at_0.05": true,
+   "p_display": "0.0066",
+   "p_holm_display": "0.0184"
+  },
+  "T5": {
+   "what": "P5 A3 - A2 (SP_clean draw vs bin training; ParkD bin test), paired",
+   "point": 0.08823529411764697,
+   "CI95": [
+    -0.010256410256410331,
+    0.18000603318250363
+   ],
+   "p": 0.0816,
+   "n_draws": 10000,
+   "p_holm": 0.0816,
+   "rejects_at_0.05": false,
+   "p_display": "0.0816",
+   "p_holm_display": "0.0816"
+  },
+  "T6": {
+   "what": "ParkD->NH_ddp AUROC vs 0.5 (label permutation, cluster-grouped)",
+   "point": 0.304739010989011,
+   "p": 0.0045995400459954,
+   "n_perm": 10000,
+   "p_holm": 0.0183981601839816,
+   "rejects_at_0.05": true,
+   "p_display": "0.0046",
+   "p_holm_display": "0.0184"
+  }
+ },
+ "p_resolution_note": "bootstrap p resolution with 10,000 draws is 2/10,000; a bootstrap p of 0 is reported as < 0.0002 (Holm-adjusted < 0.0012)",
+ "solver": {
+  "solver": "lbfgs",
+  "C": 1.0,
+  "tol": 1e-08,
+  "max_iter": 100000,
+  "class_weight": "balanced unless stated"
+ },
+ "convergence_warnings": 0,
+ "device": "torch: cuda NVIDIA GeForce GTX 1650 Ti; sklearn: cpu"
+}

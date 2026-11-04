@@ -1,0 +1,300 @@
+{
+ "run": "2026-10-28T01:30:30",
+ "per_dataset": {
+  "HandPD": {
+   "files": 368,
+   "unique_hashes": 368,
+   "subject_ids": 92,
+   "label_consistent_per_id": true
+  },
+  "NewHandPD": {
+   "files": 264,
+   "unique_hashes": 244,
+   "subject_ids": 66,
+   "label_consistent_per_id": true
+  },
+  "ParkD": {
+   "files": 204,
+   "unique_hashes": 102,
+   "subject_ids": 28,
+   "label_consistent_per_id": true
+  },
+  "Istanbul": {
+   "files": 76,
+   "unique_hashes": 76,
+   "subject_ids": 76,
+   "label_consistent_per_id": true
+  }
+ },
+ "pairwise_shared_hashes": {
+  "HandPD|NewHandPD": 124,
+  "HandPD|ParkD": 0,
+  "HandPD|Istanbul": 0,
+  "NewHandPD|ParkD": 0,
+  "NewHandPD|Istanbul": 0,
+  "ParkD|Istanbul": 0
+ },
+ "checks": {
+  "NH_images_identical_to_HandPD": {
+   "observed": 144,
+   "expected": 144,
+   "pass": true
+  },
+  "NH_IDs_all_images_identical_to_HandPD": {
+   "observed": 36,
+   "expected": 36,
+   "pass": true
+  },
+  "NH_IDs_partially_identical": {
+   "observed": 0,
+   "expected": 0,
+   "pass": true
+  },
+  "SP_clean_unique_images": {
+   "observed": 488,
+   "expected": 488,
+   "pass": true
+  },
+  "SP_clean_clusters": {
+   "observed": 122,
+   "expected": 122,
+   "pass": true
+  },
+  "ParkD_files": {
+   "observed": 204,
+   "expected": 204,
+   "pass": true
+  },
+  "ParkD_unique_images": {
+   "observed": 102,
+   "expected": 102,
+   "pass": true
+  },
+  "labels_consistent_within_clusters": {
+   "observed": true,
+   "expected": true,
+   "pass": true
+  },
+  "no_hash_shared_between_SP_and_ParkD_or_Istanbul": {
+   "observed": 0,
+   "expected": 0,
+   "pass": true
+  },
+  "clusters_agree_with_00b_crossdup": {
+   "observed": true,
+   "expected": true,
+   "pass": true
+  },
+  "old_SP_clusters_count_agrees": {
+   "observed": 122,
+   "expected": 122,
+   "pass": true
+  },
+  "ParkD_clusters_equal_codes": {
+   "observed": 28,
+   "expected": 28,
+   "pass": true
+  },
+  "clusters_csv_identical_to_results_converged": {
+   "observed": true,
+   "expected": true,
+   "pass": true
+  },
+  "clusters_csv_identical_to_05": {
+   "observed": true,
+   "expected": true,
+   "pass": true
+  }
+ },
+ "NH_IDs_identical_to_HandPD": [
+  "H11",
+  "H38",
+  "H4",
+  "H5",
+  "H7",
+  "H8",
+  "H9",
+  "P1",
+  "P10",
+  "P11",
+  "P12",
+  "P13",
+  "P14",
+  "P15",
+  "P16",
+  "P17",
+  "P18",
+  "P19",
+  "P2",
+  "P20",
+  "P21",
+  "P22",
+  "P23",
+  "P25",
+  "P26",
+  "P27",
+  "P28",
+  "P29",
+  "P3",
+  "P30",
+  "P31",
+  "P32",
+  "P4",
+  "P7",
+  "P8",
+  "P9"
+ ],
+ "NH_PD_IDs_identical_to_HandPD": 29,
+ "NH_internal_duplicate_ID_groups": [
+  [
+   "P1",
+   "P25",
+   "P4"
+  ],
+  [
+   "P13",
+   "P15"
+  ],
+  [
+   "P14",
+   "P16"
+  ],
+  [
+   "P2",
+   "P26"
+  ]
+ ],
+ "n_clusters_total": 226,
+ "multi_id_clusters": [
+  [
+   "HandPD:C0098",
+   "NewHandPD:H11"
+  ],
+  [
+   "HandPD:C0100",
+   "NewHandPD:H38"
+  ],
+  [
+   "HandPD:C0102",
+   "NewHandPD:H4"
+  ],
+  [
+   "HandPD:C0104",
+   "NewHandPD:H7"
+  ],
+  [
+   "HandPD:C0127",
+   "NewHandPD:H8"
+  ],
+  [
+   "HandPD:C0297",
+   "NewHandPD:H9"
+  ],
+  [
+   "HandPD:C0305",
+   "NewHandPD:H5"
+  ],
+  [
+   "HandPD:P0005",
+   "NewHandPD:P1",
+   "NewHandPD:P25",
+   "NewHandPD:P4"
+  ],
+  [
+   "HandPD:P0023",
+   "NewHandPD:P3"
+  ],
+  [
+   "HandPD:P0031",
+   "NewHandPD:P2",
+   "NewHandPD:P26"
+  ],
+  [
+   "HandPD:P0053",
+   "NewHandPD:P7"
+  ],
+  [
+   "HandPD:P0138",
+   "NewHandPD:P31"
+  ],
+  [
+   "HandPD:P0153",
+   "NewHandPD:P27"
+  ],
+  [
+   "HandPD:P0165",
+   "NewHandPD:P17"
+  ],
+  [
+   "HandPD:P0176",
+   "NewHandPD:P28"
+  ],
+  [
+   "HandPD:P0181",
+   "NewHandPD:P29"
+  ],
+  [
+   "HandPD:P0186",
+   "NewHandPD:P18"
+  ],
+  [
+   "HandPD:P0192",
+   "NewHandPD:P19"
+  ],
+  [
+   "HandPD:P0196",
+   "NewHandPD:P20"
+  ],
+  [
+   "HandPD:P0202",
+   "NewHandPD:P21"
+  ],
+  [
+   "HandPD:P0203",
+   "NewHandPD:P23"
+  ],
+  [
+   "HandPD:P0218",
+   "NewHandPD:P22"
+  ],
+  [
+   "HandPD:P0230",
+   "NewHandPD:P30"
+  ],
+  [
+   "HandPD:P0235",
+   "NewHandPD:P8"
+  ],
+  [
+   "HandPD:P0242",
+   "NewHandPD:P32"
+  ],
+  [
+   "HandPD:P0247",
+   "NewHandPD:P14",
+   "NewHandPD:P16"
+  ],
+  [
+   "HandPD:P0253",
+   "NewHandPD:P9"
+  ],
+  [
+   "HandPD:P0261",
+   "NewHandPD:P10"
+  ],
+  [
+   "HandPD:P0268",
+   "NewHandPD:P11"
+  ],
+  [
+   "HandPD:P0273",
+   "NewHandPD:P12"
+  ],
+  [
+   "HandPD:P0281",
+   "NewHandPD:P13",
+   "NewHandPD:P15"
+  ]
+ ],
+ "passed": true
+}

@@ -1,0 +1,1127 @@
+{
+ "spec": "PREREG.md P10",
+ "label": "descriptive",
+ "inspected": [
+  {
+   "file": "data/ParkD_mirror.zip!Parkinsons_image_classification-master/README.md",
+   "bytes": 7608,
+   "first_line": "# E.P.I.C: Early Parkinson's Image Classification",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/ParkD_mirror.zip!<3 non-text files>",
+   "names": [
+    "Parkinsons_image_classification-master/.gitignore",
+    "Parkinsons_image_classification-master/src/spiral.h5",
+    "Parkinsons_image_classification-master/src/wave.h5"
+   ],
+   "note": "binary/code files, listed not scanned"
+  },
+  {
+   "file": "data/checksums_sha256.txt",
+   "bytes": 408,
+   "first_line": "d330ae3dbc1ac80ffa1e05b61f11253f6ea52cf50cbfbf27f5411a87f8e6d42b *HandPD.zip",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/identity_checks/HealthySignal.zip!Signal/circA-H1.txt",
+   "bytes": 789595,
+   "first_line": "#<meta>",
+   "age_sex_keyword_hits": [
+    "age",
+    "gender"
+   ]
+  },
+  {
+   "file": "data/identity_checks/HealthySignal.zip!Signal/circA-H10.txt",
+   "bytes": 832651,
+   "first_line": "#<meta>",
+   "age_sex_keyword_hits": [
+    "age",
+    "gender"
+   ]
+  },
+  {
+   "file": "data/identity_checks/HealthySignal.zip!Signal/circA-H11.txt",
+   "bytes": 990208,
+   "first_line": "#<meta>",
+   "age_sex_keyword_hits": [
+    "age",
+    "gender"
+   ]
+  },
+  {
+   "file": "data/identity_checks/HealthySignal.zip!<420 signal files>",
+   "note": "3 inspected above; NewHandPD spiral/meander signals, headers used by restore step_F"
+  },
+  {
+   "file": "data/identity_checks/NewSpiral.csv",
+   "bytes": 32442,
+   "first_line": "_ID_EXAM,IMAGE_NAME,ID_PATIENT,CLASS_TYPE,GENDER,RIGH/LEFT-HANDED,AGE,RMS,MAX_BETWEEN_ET_HT,MIN_BETWEEN_ET_HT,STD_DEVIATION_ET_HT,MRT,MAX_HT,MIN_HT,STD_HT,CHANGES_FROM_NEGATIVE_TO_POSITIVE_BETWEEN_ET_HT",
+   "age_sex_keyword_hits": [
+    "age",
+    "gender"
+   ]
+  },
+  {
+   "file": "data/identity_checks/PatientSignal.zip!Signal/circA-P1.txt",
+   "bytes": 2622629,
+   "first_line": "#<meta>",
+   "age_sex_keyword_hits": [
+    "age",
+    "gender"
+   ]
+  },
+  {
+   "file": "data/identity_checks/PatientSignal.zip!Signal/circA-P10.txt",
+   "bytes": 2264849,
+   "first_line": "#<meta>",
+   "age_sex_keyword_hits": [
+    "age",
+    "gender"
+   ]
+  },
+  {
+   "file": "data/identity_checks/PatientSignal.zip!Signal/circA-P11.txt",
+   "bytes": 2980335,
+   "first_line": "#<meta>",
+   "age_sex_keyword_hits": [
+    "age",
+    "gender"
+   ]
+  },
+  {
+   "file": "data/identity_checks/PatientSignal.zip!<372 signal files>",
+   "note": "3 inspected above; NewHandPD spiral/meander signals, headers used by restore step_F"
+  },
+  {
+   "file": "data/identity_checks/Spiral_HandPD.csv",
+   "bytes": 38906,
+   "first_line": "368,2,9,,,,,,,,,",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/identity_checks/Spiral_HandPD.txt",
+   "bytes": 36162,
+   "first_line": "368 2 9",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/identity_checks/dl.log",
+   "bytes": 0,
+   "first_line": "",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/control/C_0001.txt",
+   "bytes": 184319,
+   "first_line": "200;204;0;73;910;1732647300;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/control/C_0002.txt",
+   "bytes": 217392,
+   "first_line": "199;202;0;126;860;1732464831;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/control/C_0003.txt",
+   "bytes": 232791,
+   "first_line": "226;234;0;42;960;1283177;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/control/C_0004.txt",
+   "bytes": 174189,
+   "first_line": "200;203;0;73;1100;290479;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/control/C_0005.txt",
+   "bytes": 134608,
+   "first_line": "201;202;0;110;900;1732864374;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/control/C_0006.txt",
+   "bytes": 161877,
+   "first_line": "199;203;0;347;970;1732697382;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/control/C_0007.txt",
+   "bytes": 161645,
+   "first_line": "198;204;0;143;900;1732805582;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/control/C_0008.txt",
+   "bytes": 393896,
+   "first_line": "201;204;0;25;1320;3768030;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/control/C_0009.txt",
+   "bytes": 469832,
+   "first_line": "202;203;0;9;1300;6382422;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/control/C_0010.txt",
+   "bytes": 376417,
+   "first_line": "199;203;0;1;990;14431033;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/control/C_0011.txt",
+   "bytes": 436073,
+   "first_line": "197;202;0;3;1180;14769976;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/control/C_0012.txt",
+   "bytes": 215124,
+   "first_line": "192;202;0;13;1200;15122711;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/control/C_0013.txt",
+   "bytes": 136793,
+   "first_line": "199;203;0;6;1810;16360374;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/control/C_0014.txt",
+   "bytes": 164409,
+   "first_line": "200;203;0;1;2050;16940821;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/control/C_0015.txt",
+   "bytes": 204057,
+   "first_line": "191;205;0;39;1350;17535179;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/parkinson/P_02100001.txt",
+   "bytes": 80011,
+   "first_line": "213;205;0;15;1440;1351716;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/parkinson/P_02100002.txt",
+   "bytes": 166612,
+   "first_line": "220;203;0;9;1240;3021041;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/parkinson/P_05060003.txt",
+   "bytes": 182037,
+   "first_line": "204;209;28;99;1230;13116870;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/parkinson/P_05060004.txt",
+   "bytes": 299955,
+   "first_line": "208;203;0;24;1110;14044951;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/parkinson/P_09100001.txt",
+   "bytes": 242006,
+   "first_line": "214;203;0;2;1000;2315210;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/parkinson/P_09100003.txt",
+   "bytes": 459010,
+   "first_line": "217;203;0;6;1210;3955176;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/parkinson/P_09100005.txt",
+   "bytes": 418490,
+   "first_line": "218;200;0;7;1060;8344153;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/parkinson/P_11120003.txt",
+   "bytes": 294135,
+   "first_line": "203;198;0;9;1010;4595661;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/parkinson/P_11120004.txt",
+   "bytes": 171323,
+   "first_line": "210;198;0;8;1070;7192634;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/parkinson/P_11120005.txt",
+   "bytes": 163611,
+   "first_line": "196;208;0;15;1190;9524156;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/parkinson/P_12060001.txt",
+   "bytes": 98370,
+   "first_line": "226;192;0;350;1240;12260295;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/parkinson/P_12060002.txt",
+   "bytes": 190672,
+   "first_line": "207;190;0;2;1320;13040829;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/parkinson/P_16100003.txt",
+   "bytes": 190487,
+   "first_line": "218;204;0;21;1180;8128263;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/parkinson/P_16100004.txt",
+   "bytes": 343151,
+   "first_line": "208;215;12;2;1240;10515464;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/parkinson/P_23100002.txt",
+   "bytes": 206667,
+   "first_line": "204;200;0;188;940;2896479;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/parkinson/P_23100003.txt",
+   "bytes": 258537,
+   "first_line": "198;205;0;7;1150;4420070;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/parkinson/P_26060001.txt",
+   "bytes": 39022,
+   "first_line": "270;202;24;8;1270;4142080;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/parkinson/P_26060002.txt",
+   "bytes": 236838,
+   "first_line": "274;206;0;178;1490;5482221;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/parkinson/P_26060003.txt",
+   "bytes": 166816,
+   "first_line": "281;201;0;4;900;6945632;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/parkinson/P_26060006.txt",
+   "bytes": 166500,
+   "first_line": "274;200;0;6;1060;10612109;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/parkinson/P_26060007.txt",
+   "bytes": 247596,
+   "first_line": "282;202;0;1;900;12497798;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/parkinson/P_27110001.txt",
+   "bytes": 303795,
+   "first_line": "205;205;0;2;1140;1838654;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/parkinson/P_27110003.txt",
+   "bytes": 677149,
+   "first_line": "247;216;0;23;900;7758654;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/parkinson/P_30100001.txt",
+   "bytes": 221121,
+   "first_line": "198;199;0;64;990;2717202;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/parkinson/P_30100002.txt",
+   "bytes": 224784,
+   "first_line": "204;201;0;2;870;4003879;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!hw_dataset/readme.txt",
+   "bytes": 374,
+   "first_line": "Dataset is delimited as CSV values as follows;",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0001.txt",
+   "bytes": 292948,
+   "first_line": "201;200;0;20;880;68140147;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0002.txt",
+   "bytes": 126855,
+   "first_line": "197;204;0;3;1470;69756397;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0003.txt",
+   "bytes": 120968,
+   "first_line": "190;205;0;12;1550;70918669;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0004.txt",
+   "bytes": 113800,
+   "first_line": "202;199;0;7;1390;71682228;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0007.txt",
+   "bytes": 261402,
+   "first_line": "194;206;0;87;1760;75000214;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0008.txt",
+   "bytes": 70360,
+   "first_line": "192;201;0;29;1260;75779447;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_p000-0010.txt",
+   "bytes": 100386,
+   "first_line": "372;203;0;60;1330;4924970;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0011.txt",
+   "bytes": 90542,
+   "first_line": "373;195;0;8;1480;6324964;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0012.txt",
+   "bytes": 220567,
+   "first_line": "404;198;0;12;1400;8924920;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0013.txt",
+   "bytes": 79897,
+   "first_line": "373;202;0;6;1330;10380546;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0014.txt",
+   "bytes": 82395,
+   "first_line": "408;190;0;4;1310;12303255;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0015.txt",
+   "bytes": 169875,
+   "first_line": "374;210;0;19;1530;13461869;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0016.txt",
+   "bytes": 63391,
+   "first_line": "371;202;0;25;1130;14095993;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_p000-0017.txt",
+   "bytes": 140245,
+   "first_line": "580;-14;0;0;2260;1208104428;2",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_p000-0018.txt",
+   "bytes": 221533,
+   "first_line": "204;200;0;35;2300;1209141852;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0019.txt",
+   "bytes": 213507,
+   "first_line": "183;203;0;216;1520;1210048330;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0020.txt",
+   "bytes": 156571,
+   "first_line": "192;214;0;6;1380;1819512340;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0021.txt",
+   "bytes": 116560,
+   "first_line": "206;195;0;3;2230;1214772257;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0022.txt",
+   "bytes": 302364,
+   "first_line": "208;202;0;2;2130;1213519815;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0023.txt",
+   "bytes": 116992,
+   "first_line": "198;204;0;21;1230;1215567836;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0024.txt",
+   "bytes": 178609,
+   "first_line": "210;188;0;2;2650;1216355524;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0025.txt",
+   "bytes": 666750,
+   "first_line": "204;204;0;184;2460;1217130404;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_p000-0028.txt",
+   "bytes": 125491,
+   "first_line": "211;194;0;39;470;1812430773;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0029.txt",
+   "bytes": 131096,
+   "first_line": "214;205;0;14;710;1813494849;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0030.txt",
+   "bytes": 138499,
+   "first_line": "204;199;0;12;570;1814814698;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0031.txt",
+   "bytes": 200410,
+   "first_line": "197;192;0;22;640;1817162961;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0032.txt",
+   "bytes": 145478,
+   "first_line": "200;203;0;13;1450;1818152970;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0033.txt",
+   "bytes": 208198,
+   "first_line": "198;201;0;25;1260;1822077962;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0034.txt",
+   "bytes": 82090,
+   "first_line": "199;208;0;79;1480;1822880095;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0035.txt",
+   "bytes": 222489,
+   "first_line": "208;208;0;99;720;2417558975;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0036.txt",
+   "bytes": 256149,
+   "first_line": "209;201;0;1;710;2419243170;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0037.txt",
+   "bytes": 148717,
+   "first_line": "201;204;0;3;460;2420719377;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0039.txt",
+   "bytes": 129578,
+   "first_line": "200;206;0;29;650;2421850500;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_P000-0040.txt",
+   "bytes": 95152,
+   "first_line": "204;205;0;70;730;2425244421;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_p000-0041.txt",
+   "bytes": 171440,
+   "first_line": "210;190;0;114;370;1372359999;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_p000-0042.txt",
+   "bytes": 263673,
+   "first_line": "206;180;0;1;690;1373404847;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!new_dataset/parkinson/H_p000-0043.txt",
+   "bytes": 206129,
+   "first_line": "201;202;0;163;830;1374859677;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395.zip!readme.txt",
+   "bytes": 374,
+   "first_line": "Dataset is delimited as CSV values as follows;",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/istanbul_uci395_api.json",
+   "bytes": 5461,
+   "first_line": "{\"status\":200,\"statusText\":\"OK\",\"data\":{\"uci_id\":395,\"name\":\"Parkinson Disease Spiral Drawings Using Digitized Graphics Tablet\",\"repository_url\":\"https://archive.ics.uci.edu/dataset/395/parkinson+disease+spiral+drawings+using+digitized+graphics+tablet\",\"data_url\":null,\"abstract\":\"Handwriting databas",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/README.md",
+   "bytes": 7608,
+   "first_line": "# E.P.I.C: Early Parkinson's Image Classification",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/control/C_0001.txt",
+   "bytes": 184319,
+   "first_line": "200;204;0;73;910;1732647300;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/control/C_0002.txt",
+   "bytes": 217392,
+   "first_line": "199;202;0;126;860;1732464831;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/control/C_0003.txt",
+   "bytes": 232791,
+   "first_line": "226;234;0;42;960;1283177;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/control/C_0004.txt",
+   "bytes": 174189,
+   "first_line": "200;203;0;73;1100;290479;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/control/C_0005.txt",
+   "bytes": 134608,
+   "first_line": "201;202;0;110;900;1732864374;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/control/C_0006.txt",
+   "bytes": 161877,
+   "first_line": "199;203;0;347;970;1732697382;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/control/C_0007.txt",
+   "bytes": 161645,
+   "first_line": "198;204;0;143;900;1732805582;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/control/C_0008.txt",
+   "bytes": 393896,
+   "first_line": "201;204;0;25;1320;3768030;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/control/C_0009.txt",
+   "bytes": 469832,
+   "first_line": "202;203;0;9;1300;6382422;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/control/C_0010.txt",
+   "bytes": 376417,
+   "first_line": "199;203;0;1;990;14431033;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/control/C_0011.txt",
+   "bytes": 436073,
+   "first_line": "197;202;0;3;1180;14769976;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/control/C_0012.txt",
+   "bytes": 215124,
+   "first_line": "192;202;0;13;1200;15122711;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/control/C_0013.txt",
+   "bytes": 136793,
+   "first_line": "199;203;0;6;1810;16360374;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/control/C_0014.txt",
+   "bytes": 164409,
+   "first_line": "200;203;0;1;2050;16940821;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/control/C_0015.txt",
+   "bytes": 204057,
+   "first_line": "191;205;0;39;1350;17535179;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/parkinson/P_02100001.txt",
+   "bytes": 80011,
+   "first_line": "213;205;0;15;1440;1351716;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/parkinson/P_02100002.txt",
+   "bytes": 166612,
+   "first_line": "220;203;0;9;1240;3021041;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/parkinson/P_05060003.txt",
+   "bytes": 182037,
+   "first_line": "204;209;28;99;1230;13116870;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/parkinson/P_05060004.txt",
+   "bytes": 299955,
+   "first_line": "208;203;0;24;1110;14044951;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/parkinson/P_09100001.txt",
+   "bytes": 242006,
+   "first_line": "214;203;0;2;1000;2315210;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/parkinson/P_09100003.txt",
+   "bytes": 459010,
+   "first_line": "217;203;0;6;1210;3955176;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/parkinson/P_09100005.txt",
+   "bytes": 418490,
+   "first_line": "218;200;0;7;1060;8344153;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/parkinson/P_11120003.txt",
+   "bytes": 294135,
+   "first_line": "203;198;0;9;1010;4595661;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/parkinson/P_11120004.txt",
+   "bytes": 171323,
+   "first_line": "210;198;0;8;1070;7192634;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/parkinson/P_11120005.txt",
+   "bytes": 163611,
+   "first_line": "196;208;0;15;1190;9524156;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/parkinson/P_12060001.txt",
+   "bytes": 98370,
+   "first_line": "226;192;0;350;1240;12260295;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/parkinson/P_12060002.txt",
+   "bytes": 190672,
+   "first_line": "207;190;0;2;1320;13040829;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/parkinson/P_16100003.txt",
+   "bytes": 190487,
+   "first_line": "218;204;0;21;1180;8128263;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/parkinson/P_16100004.txt",
+   "bytes": 343151,
+   "first_line": "208;215;12;2;1240;10515464;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/parkinson/P_23100002.txt",
+   "bytes": 206667,
+   "first_line": "204;200;0;188;940;2896479;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/parkinson/P_23100003.txt",
+   "bytes": 258537,
+   "first_line": "198;205;0;7;1150;4420070;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/parkinson/P_26060001.txt",
+   "bytes": 39022,
+   "first_line": "270;202;24;8;1270;4142080;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/parkinson/P_26060002.txt",
+   "bytes": 236838,
+   "first_line": "274;206;0;178;1490;5482221;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/parkinson/P_26060003.txt",
+   "bytes": 166816,
+   "first_line": "281;201;0;4;900;6945632;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/parkinson/P_26060006.txt",
+   "bytes": 166500,
+   "first_line": "274;200;0;6;1060;10612109;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/parkinson/P_26060007.txt",
+   "bytes": 247596,
+   "first_line": "282;202;0;1;900;12497798;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/parkinson/P_27110001.txt",
+   "bytes": 303795,
+   "first_line": "205;205;0;2;1140;1838654;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/parkinson/P_27110003.txt",
+   "bytes": 677149,
+   "first_line": "247;216;0;23;900;7758654;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/parkinson/P_30100001.txt",
+   "bytes": 221121,
+   "first_line": "198;199;0;64;990;2717202;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/parkinson/P_30100002.txt",
+   "bytes": 224784,
+   "first_line": "204;201;0;2;870;4003879;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/hw_dataset/readme.txt",
+   "bytes": 374,
+   "first_line": "Dataset is delimited as CSV values as follows;",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0001.txt",
+   "bytes": 292948,
+   "first_line": "201;200;0;20;880;68140147;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0002.txt",
+   "bytes": 126855,
+   "first_line": "197;204;0;3;1470;69756397;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0003.txt",
+   "bytes": 120968,
+   "first_line": "190;205;0;12;1550;70918669;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0004.txt",
+   "bytes": 113800,
+   "first_line": "202;199;0;7;1390;71682228;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0007.txt",
+   "bytes": 261402,
+   "first_line": "194;206;0;87;1760;75000214;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0008.txt",
+   "bytes": 70360,
+   "first_line": "192;201;0;29;1260;75779447;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0011.txt",
+   "bytes": 90542,
+   "first_line": "373;195;0;8;1480;6324964;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0012.txt",
+   "bytes": 220567,
+   "first_line": "404;198;0;12;1400;8924920;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0013.txt",
+   "bytes": 79897,
+   "first_line": "373;202;0;6;1330;10380546;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0014.txt",
+   "bytes": 82395,
+   "first_line": "408;190;0;4;1310;12303255;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0015.txt",
+   "bytes": 169875,
+   "first_line": "374;210;0;19;1530;13461869;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0016.txt",
+   "bytes": 63391,
+   "first_line": "371;202;0;25;1130;14095993;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0019.txt",
+   "bytes": 213507,
+   "first_line": "183;203;0;216;1520;1210048330;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0020.txt",
+   "bytes": 156571,
+   "first_line": "192;214;0;6;1380;1819512340;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0021.txt",
+   "bytes": 116560,
+   "first_line": "206;195;0;3;2230;1214772257;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0022.txt",
+   "bytes": 302364,
+   "first_line": "208;202;0;2;2130;1213519815;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0023.txt",
+   "bytes": 116992,
+   "first_line": "198;204;0;21;1230;1215567836;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0024.txt",
+   "bytes": 178609,
+   "first_line": "210;188;0;2;2650;1216355524;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0025.txt",
+   "bytes": 666750,
+   "first_line": "204;204;0;184;2460;1217130404;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0029.txt",
+   "bytes": 131096,
+   "first_line": "214;205;0;14;710;1813494849;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0030.txt",
+   "bytes": 138499,
+   "first_line": "204;199;0;12;570;1814814698;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0031.txt",
+   "bytes": 200410,
+   "first_line": "197;192;0;22;640;1817162961;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0032.txt",
+   "bytes": 145478,
+   "first_line": "200;203;0;13;1450;1818152970;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0033.txt",
+   "bytes": 208198,
+   "first_line": "198;201;0;25;1260;1822077962;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0034.txt",
+   "bytes": 82090,
+   "first_line": "199;208;0;79;1480;1822880095;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0035.txt",
+   "bytes": 222489,
+   "first_line": "208;208;0;99;720;2417558975;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0036.txt",
+   "bytes": 256149,
+   "first_line": "209;201;0;1;710;2419243170;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0037.txt",
+   "bytes": 148717,
+   "first_line": "201;204;0;3;460;2420719377;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0039.txt",
+   "bytes": 129578,
+   "first_line": "200;206;0;29;650;2421850500;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_P000-0040.txt",
+   "bytes": 95152,
+   "first_line": "204;205;0;70;730;2425244421;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_p000-0010.txt",
+   "bytes": 100386,
+   "first_line": "372;203;0;60;1330;4924970;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_p000-0017.txt",
+   "bytes": 140245,
+   "first_line": "580;-14;0;0;2260;1208104428;2",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_p000-0018.txt",
+   "bytes": 221533,
+   "first_line": "204;200;0;35;2300;1209141852;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_p000-0028.txt",
+   "bytes": 125491,
+   "first_line": "211;194;0;39;470;1812430773;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_p000-0041.txt",
+   "bytes": 171440,
+   "first_line": "210;190;0;114;370;1372359999;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_p000-0042.txt",
+   "bytes": 263673,
+   "first_line": "206;180;0;1;690;1373404847;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/new_dataset/parkinson/H_p000-0043.txt",
+   "bytes": 206129,
+   "first_line": "201;202;0;163;830;1374859677;0",
+   "age_sex_keyword_hits": []
+  },
+  {
+   "file": "data/raw/istanbul_uci395/readme.txt",
+   "bytes": 374,
+   "first_line": "Dataset is delimited as CSV values as follows;",
+   "age_sex_keyword_hits": []
+  }
+ ],
+ "HandPD": {
+  "result": "not identifiable",
+  "reason": "Spiral_HandPD.csv / Spiral_HandPD.txt have no header row naming their columns (first line is a count line, e.g. '368,2,9'); no HandPD file names an age or sex column. No age/sex analysis is run (PREREG P10 rule).",
+  "files": [
+   {
+    "file": "data/identity_checks/Spiral_HandPD.csv",
+    "first_line": "368,2,9,,,,,,,,,"
+   },
+   {
+    "file": "data/identity_checks/Spiral_HandPD.txt",
+    "first_line": "368 2 9"
+   }
+  ]
+ },
+ "NewHandPD": {
+  "source": "restore/results/step_F.json",
+  "kept_IDs": 57,
+  "IDs_with_unambiguous_age_sex": 47,
+  "IDs_with_CSV_vs_signal_header_age_conflict": 10,
+  "conflicting_IDs": [
+   "H11",
+   "H20",
+   "H23",
+   "H24",
+   "H36",
+   "P6",
+   "P7",
+   "P8",
+   "P9",
+   "P32"
+  ],
+  "step_F_status": "skipped: fewer than 90% of kept IDs have unambiguous age and sex"
+ },
+ "ParkD": {
+  "result": "The release has no age or sex.",
+  "release_text_files_inspected": [
+   "data/ParkD_mirror.zip!Parkinsons_image_classification-master/README.md",
+   "data/ParkD_mirror.zip!<3 non-text files>",
+   "data/raw/ParkD_mirror/Parkinsons_image_classification-master/README.md"
+  ],
+  "keyword_hits_in_release": []
+ },
+ "solver": {
+  "solver": "lbfgs",
+  "C": 1.0,
+  "tol": 1e-08,
+  "max_iter": 100000,
+  "class_weight": "balanced unless stated"
+ },
+ "convergence_warnings": 0,
+ "device": "torch: cuda NVIDIA GeForce GTX 1650 Ti; sklearn: cpu"
+}

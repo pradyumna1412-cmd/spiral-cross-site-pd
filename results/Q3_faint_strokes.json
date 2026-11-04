@@ -1,0 +1,1512 @@
+{
+ "spec": "PREREG.md Amendment 3, Q3",
+ "label": "descriptive (Amendment 3, Q3); not in the Holm family",
+ "per_image": [
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/healthy/V01HE01.png",
+   "cluster": "K0198",
+   "label": 0,
+   "otsu_threshold": 165.849609375,
+   "retained_otsu": 0.8971994535519126,
+   "raw_ink_px_otsu": 2928,
+   "retained_lum200": 0.7146354733405876,
+   "raw_ink_px_lum200": 3676,
+   "bin_dark_fraction": 0.0400848388671875,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/healthy/V02HE01.png",
+   "cluster": "K0200",
+   "label": 0,
+   "otsu_threshold": 210.41796875,
+   "retained_otsu": 0.09839497557571528,
+   "raw_ink_px_otsu": 2866,
+   "retained_lum200": 0.13789731051344745,
+   "raw_ink_px_lum200": 2045,
+   "bin_dark_fraction": 0.004302978515625,
+   "flagged": true
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/healthy/V03HE1.png",
+   "cluster": "K0202",
+   "label": 0,
+   "otsu_threshold": 195.59765625,
+   "retained_otsu": 0.4056867225184057,
+   "raw_ink_px_otsu": 3939,
+   "retained_lum200": 0.38229665071770336,
+   "raw_ink_px_lum200": 4180,
+   "bin_dark_fraction": 0.024383544921875,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/healthy/V04HE01.png",
+   "cluster": "K0204",
+   "label": 0,
+   "otsu_threshold": 189.448849609375,
+   "retained_otsu": 0.5720752918751489,
+   "raw_ink_px_otsu": 4197,
+   "retained_lum200": 0.5164551516455151,
+   "raw_ink_px_lum200": 4649,
+   "bin_dark_fraction": 0.0366363525390625,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/healthy/V05HE01.png",
+   "cluster": "K0206",
+   "label": 0,
+   "otsu_threshold": 185.47001171875002,
+   "retained_otsu": 0.6522578155152451,
+   "raw_ink_px_otsu": 5182,
+   "retained_lum200": 0.5909090909090909,
+   "raw_ink_px_lum200": 5720,
+   "bin_dark_fraction": 0.05157470703125,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/healthy/V06HE01.png",
+   "cluster": "K0208",
+   "label": 0,
+   "otsu_threshold": 203.19111328125,
+   "retained_otsu": 0.1407185628742515,
+   "raw_ink_px_otsu": 3006,
+   "retained_lum200": 0.1525974025974026,
+   "raw_ink_px_lum200": 2772,
+   "bin_dark_fraction": 0.0064544677734375,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/healthy/V07HE01.png",
+   "cluster": "K0210",
+   "label": 0,
+   "otsu_threshold": 207.182419921875,
+   "retained_otsu": 0.06873847774558862,
+   "raw_ink_px_otsu": 3797,
+   "retained_lum200": 0.07952468007312614,
+   "raw_ink_px_lum200": 3282,
+   "bin_dark_fraction": 0.0039825439453125,
+   "flagged": true
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/healthy/V08HE01.png",
+   "cluster": "K0212",
+   "label": 0,
+   "otsu_threshold": 193.91253710937502,
+   "retained_otsu": 0.48573240329740014,
+   "raw_ink_px_otsu": 3154,
+   "retained_lum200": 0.45486935866983375,
+   "raw_ink_px_lum200": 3368,
+   "bin_dark_fraction": 0.02337646484375,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/healthy/V09HE01.png",
+   "cluster": "K0214",
+   "label": 0,
+   "otsu_threshold": 197.2546640625,
+   "retained_otsu": 0.4044640667157223,
+   "raw_ink_px_otsu": 4077,
+   "retained_lum200": 0.3941204588910134,
+   "raw_ink_px_lum200": 4184,
+   "bin_dark_fraction": 0.0251617431640625,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/healthy/V10HE01.png",
+   "cluster": "K0216",
+   "label": 0,
+   "otsu_threshold": 207.85546875,
+   "retained_otsu": 0.0531968031968032,
+   "raw_ink_px_otsu": 4004,
+   "retained_lum200": 0.0630550621669627,
+   "raw_ink_px_lum200": 3378,
+   "bin_dark_fraction": 0.0032501220703125,
+   "flagged": true
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/healthy/V11HE01.png",
+   "cluster": "K0218",
+   "label": 0,
+   "otsu_threshold": 184.991818359375,
+   "retained_otsu": 0.6673303467728555,
+   "raw_ink_px_otsu": 6027,
+   "retained_lum200": 0.6000298373862449,
+   "raw_ink_px_lum200": 6703,
+   "bin_dark_fraction": 0.061370849609375,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/healthy/V55HE12.png",
+   "cluster": "K0225",
+   "label": 0,
+   "otsu_threshold": 206.85018164062498,
+   "retained_otsu": 0.05124653739612189,
+   "raw_ink_px_otsu": 4332,
+   "retained_lum200": 0.05857519788918206,
+   "raw_ink_px_lum200": 3790,
+   "bin_dark_fraction": 0.003387451171875,
+   "flagged": true
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/healthy/V55HE13.png",
+   "cluster": "K0225",
+   "label": 0,
+   "otsu_threshold": 194.28572070312498,
+   "retained_otsu": 0.4351975144252108,
+   "raw_ink_px_otsu": 4506,
+   "retained_lum200": 0.41353859131168286,
+   "raw_ink_px_lum200": 4742,
+   "bin_dark_fraction": 0.0299224853515625,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/healthy/V55HE14.png",
+   "cluster": "K0225",
+   "label": 0,
+   "otsu_threshold": 193.360021484375,
+   "retained_otsu": 0.4331194471865745,
+   "raw_ink_px_otsu": 4052,
+   "retained_lum200": 0.4052181944123759,
+   "raw_ink_px_lum200": 4331,
+   "bin_dark_fraction": 0.0267791748046875,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/healthy/V55HE15.png",
+   "cluster": "K0225",
+   "label": 0,
+   "otsu_threshold": 199.662060546875,
+   "retained_otsu": 0.24136216753666417,
+   "raw_ink_px_otsu": 4023,
+   "retained_lum200": 0.24058473736372646,
+   "raw_ink_px_lum200": 4036,
+   "bin_dark_fraction": 0.0148162841796875,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V01HE02.png",
+   "cluster": "K0198",
+   "label": 0,
+   "otsu_threshold": 169.833984375,
+   "retained_otsu": 0.8586581154415392,
+   "raw_ink_px_otsu": 4054,
+   "retained_lum200": 0.7177319587628866,
+   "raw_ink_px_lum200": 4850,
+   "bin_dark_fraction": 0.0531158447265625,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V01HE03.png",
+   "cluster": "K0198",
+   "label": 0,
+   "otsu_threshold": 175.810546875,
+   "retained_otsu": 0.7911838218586685,
+   "raw_ink_px_otsu": 4401,
+   "retained_lum200": 0.6698730280877261,
+   "raw_ink_px_lum200": 5198,
+   "bin_dark_fraction": 0.053131103515625,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V02HE02.png",
+   "cluster": "K0200",
+   "label": 0,
+   "otsu_threshold": 193.023185546875,
+   "retained_otsu": 0.4924812030075188,
+   "raw_ink_px_otsu": 4788,
+   "retained_lum200": 0.46298841547221675,
+   "raw_ink_px_lum200": 5093,
+   "bin_dark_fraction": 0.035980224609375,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V02HE03.png",
+   "cluster": "K0200",
+   "label": 0,
+   "otsu_threshold": 195.19810156249997,
+   "retained_otsu": 0.41721708498458826,
+   "raw_ink_px_otsu": 4542,
+   "retained_lum200": 0.3981928976675772,
+   "raw_ink_px_lum200": 4759,
+   "bin_dark_fraction": 0.0289154052734375,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V03HE2.png",
+   "cluster": "K0202",
+   "label": 0,
+   "otsu_threshold": 206.139892578125,
+   "retained_otsu": 0.12000685753471627,
+   "raw_ink_px_otsu": 5833,
+   "retained_lum200": 0.13386880856760375,
+   "raw_ink_px_lum200": 5229,
+   "bin_dark_fraction": 0.01068115234375,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V03HE3.png",
+   "cluster": "K0202",
+   "label": 0,
+   "otsu_threshold": 195.54328515625,
+   "retained_otsu": 0.36278619800064493,
+   "raw_ink_px_otsu": 6202,
+   "retained_lum200": 0.34382640586797064,
+   "raw_ink_px_lum200": 6544,
+   "bin_dark_fraction": 0.034332275390625,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V04HE02.png",
+   "cluster": "K0204",
+   "label": 0,
+   "otsu_threshold": 182.357056640625,
+   "retained_otsu": 0.7211386399578281,
+   "raw_ink_px_otsu": 3794,
+   "retained_lum200": 0.6312874942316566,
+   "raw_ink_px_lum200": 4334,
+   "bin_dark_fraction": 0.041748046875,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V04HE03.png",
+   "cluster": "K0204",
+   "label": 0,
+   "otsu_threshold": 196.39575390625,
+   "retained_otsu": 0.37387173396674583,
+   "raw_ink_px_otsu": 4210,
+   "retained_lum200": 0.35764598954783006,
+   "raw_ink_px_lum200": 4401,
+   "bin_dark_fraction": 0.024017333984375,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V05HE02.png",
+   "cluster": "K0206",
+   "label": 0,
+   "otsu_threshold": 196.400390625,
+   "retained_otsu": 0.3752671755725191,
+   "raw_ink_px_otsu": 3275,
+   "retained_lum200": 0.3627508854781582,
+   "raw_ink_px_lum200": 3388,
+   "bin_dark_fraction": 0.0187530517578125,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V05HE03.png",
+   "cluster": "K0206",
+   "label": 0,
+   "otsu_threshold": 196.226748046875,
+   "retained_otsu": 0.3781041388518024,
+   "raw_ink_px_otsu": 3745,
+   "retained_lum200": 0.3620557402198926,
+   "raw_ink_px_lum200": 3911,
+   "bin_dark_fraction": 0.0216064453125,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V06HE02.png",
+   "cluster": "K0208",
+   "label": 0,
+   "otsu_threshold": 201.340916015625,
+   "retained_otsu": 0.19462465245597776,
+   "raw_ink_px_otsu": 3237,
+   "retained_lum200": 0.20012706480304956,
+   "raw_ink_px_lum200": 3148,
+   "bin_dark_fraction": 0.009613037109375,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V06HE03.png",
+   "cluster": "K0208",
+   "label": 0,
+   "otsu_threshold": 195.212314453125,
+   "retained_otsu": 0.4647272727272727,
+   "raw_ink_px_otsu": 4125,
+   "retained_lum200": 0.44467640918580376,
+   "raw_ink_px_lum200": 4311,
+   "bin_dark_fraction": 0.0292510986328125,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V07HE02.png",
+   "cluster": "K0210",
+   "label": 0,
+   "otsu_threshold": 201.012697265625,
+   "retained_otsu": 0.21479558728098638,
+   "raw_ink_px_otsu": 4623,
+   "retained_lum200": 0.21877065432914738,
+   "raw_ink_px_lum200": 4539,
+   "bin_dark_fraction": 0.0151519775390625,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V07HE03.png",
+   "cluster": "K0210",
+   "label": 0,
+   "otsu_threshold": 202.72083984375,
+   "retained_otsu": 0.12603224537947305,
+   "raw_ink_px_otsu": 5086,
+   "retained_lum200": 0.1309232026143791,
+   "raw_ink_px_lum200": 4896,
+   "bin_dark_fraction": 0.0097808837890625,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V08HE02.png",
+   "cluster": "K0212",
+   "label": 0,
+   "otsu_threshold": 193.55748046875001,
+   "retained_otsu": 0.4590216010165184,
+   "raw_ink_px_otsu": 3148,
+   "retained_lum200": 0.4334133173365327,
+   "raw_ink_px_lum200": 3334,
+   "bin_dark_fraction": 0.0220489501953125,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V08HE03.png",
+   "cluster": "K0212",
+   "label": 0,
+   "otsu_threshold": 192.625927734375,
+   "retained_otsu": 0.45012336975678535,
+   "raw_ink_px_otsu": 2837,
+   "retained_lum200": 0.4130012936610608,
+   "raw_ink_px_lum200": 3092,
+   "bin_dark_fraction": 0.0194854736328125,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V09HE02.png",
+   "cluster": "K0214",
+   "label": 0,
+   "otsu_threshold": 195.90483203125,
+   "retained_otsu": 0.45813639432815667,
+   "raw_ink_px_otsu": 2962,
+   "retained_lum200": 0.4360539845758355,
+   "raw_ink_px_lum200": 3112,
+   "bin_dark_fraction": 0.0207061767578125,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V09HE03.png",
+   "cluster": "K0214",
+   "label": 0,
+   "otsu_threshold": 202.865880859375,
+   "retained_otsu": 0.2098688319800125,
+   "raw_ink_px_otsu": 3202,
+   "retained_lum200": 0.21649484536082475,
+   "raw_ink_px_lum200": 3104,
+   "bin_dark_fraction": 0.01025390625,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V10HE02.png",
+   "cluster": "K0216",
+   "label": 0,
+   "otsu_threshold": 199.242568359375,
+   "retained_otsu": 0.24819958847736626,
+   "raw_ink_px_otsu": 3888,
+   "retained_lum200": 0.24699257742513436,
+   "raw_ink_px_lum200": 3907,
+   "bin_dark_fraction": 0.0147247314453125,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V10HE03.png",
+   "cluster": "K0216",
+   "label": 0,
+   "otsu_threshold": 194.621541015625,
+   "retained_otsu": 0.3761256060955899,
+   "raw_ink_px_otsu": 4331,
+   "retained_lum200": 0.35833699956005277,
+   "raw_ink_px_lum200": 4546,
+   "bin_dark_fraction": 0.0248565673828125,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V11HE02.png",
+   "cluster": "K0218",
+   "label": 0,
+   "otsu_threshold": 196.210787109375,
+   "retained_otsu": 0.3446977619744823,
+   "raw_ink_px_otsu": 4781,
+   "retained_lum200": 0.3320572234535563,
+   "raw_ink_px_lum200": 4963,
+   "bin_dark_fraction": 0.025146484375,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V11HE03.png",
+   "cluster": "K0218",
+   "label": 0,
+   "otsu_threshold": 194.71616601562502,
+   "retained_otsu": 0.4195774942480653,
+   "raw_ink_px_otsu": 4781,
+   "retained_lum200": 0.39770023790642345,
+   "raw_ink_px_lum200": 5044,
+   "bin_dark_fraction": 0.030609130859375,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V12HE01.png",
+   "cluster": "K0220",
+   "label": 0,
+   "otsu_threshold": 206.69674218749998,
+   "retained_otsu": 0.06002791996277338,
+   "raw_ink_px_otsu": 4298,
+   "retained_lum200": 0.06911331368872221,
+   "raw_ink_px_lum200": 3733,
+   "bin_dark_fraction": 0.003936767578125,
+   "flagged": true
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V12HE02.png",
+   "cluster": "K0220",
+   "label": 0,
+   "otsu_threshold": 204.167560546875,
+   "retained_otsu": 0.17139933486825276,
+   "raw_ink_px_otsu": 3909,
+   "retained_lum200": 0.1844713656387665,
+   "raw_ink_px_lum200": 3632,
+   "bin_dark_fraction": 0.010223388671875,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V12HE03.png",
+   "cluster": "K0220",
+   "label": 0,
+   "otsu_threshold": 211.372275390625,
+   "retained_otsu": 0.058723884810841336,
+   "raw_ink_px_otsu": 3542,
+   "retained_lum200": 0.07680945347119646,
+   "raw_ink_px_lum200": 2708,
+   "bin_dark_fraction": 0.003173828125,
+   "flagged": true
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V55HE01.png",
+   "cluster": "K0225",
+   "label": 0,
+   "otsu_threshold": 195.58032617187502,
+   "retained_otsu": 0.35828721235071365,
+   "raw_ink_px_otsu": 3433,
+   "retained_lum200": 0.3391232423490488,
+   "raw_ink_px_lum200": 3627,
+   "bin_dark_fraction": 0.018768310546875,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V55HE02.png",
+   "cluster": "K0225",
+   "label": 0,
+   "otsu_threshold": 193.541197265625,
+   "retained_otsu": 0.44412788857233304,
+   "raw_ink_px_otsu": 3159,
+   "retained_lum200": 0.4179326779862973,
+   "raw_ink_px_lum200": 3357,
+   "bin_dark_fraction": 0.0214080810546875,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V55HE03.png",
+   "cluster": "K0225",
+   "label": 0,
+   "otsu_threshold": 199.48360156249998,
+   "retained_otsu": 0.2663925062828421,
+   "raw_ink_px_otsu": 4377,
+   "retained_lum200": 0.26506024096385544,
+   "raw_ink_px_lum200": 4399,
+   "bin_dark_fraction": 0.017791748046875,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V55HE04.png",
+   "cluster": "K0225",
+   "label": 0,
+   "otsu_threshold": 207.77887890625,
+   "retained_otsu": 0.06300233341975629,
+   "raw_ink_px_otsu": 3857,
+   "retained_lum200": 0.07310469314079422,
+   "raw_ink_px_lum200": 3324,
+   "bin_dark_fraction": 0.0037235672693840026,
+   "flagged": true
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V55HE05.png",
+   "cluster": "K0225",
+   "label": 0,
+   "otsu_threshold": 202.59119140625,
+   "retained_otsu": 0.14672521039151115,
+   "raw_ink_px_otsu": 2733,
+   "retained_lum200": 0.15500579822187863,
+   "raw_ink_px_lum200": 2587,
+   "bin_dark_fraction": 0.0061187744140625,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V55HE06.png",
+   "cluster": "K0225",
+   "label": 0,
+   "otsu_threshold": 196.34633984375,
+   "retained_otsu": 0.3780202650038971,
+   "raw_ink_px_otsu": 3849,
+   "retained_lum200": 0.36266201395812564,
+   "raw_ink_px_lum200": 4012,
+   "bin_dark_fraction": 0.0222015380859375,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V55HE07.png",
+   "cluster": "K0225",
+   "label": 0,
+   "otsu_threshold": 190.24831054687502,
+   "retained_otsu": 0.5456148082855884,
+   "raw_ink_px_otsu": 4538,
+   "retained_lum200": 0.49480415667466027,
+   "raw_ink_px_lum200": 5004,
+   "bin_dark_fraction": 0.03778076171875,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V55HE08.png",
+   "cluster": "K0225",
+   "label": 0,
+   "otsu_threshold": 195.958595703125,
+   "retained_otsu": 0.36424688199552285,
+   "raw_ink_px_otsu": 6254,
+   "retained_lum200": 0.3472031702484377,
+   "raw_ink_px_lum200": 6561,
+   "bin_dark_fraction": 0.035448632162086456,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V55HE09.png",
+   "cluster": "K0225",
+   "label": 0,
+   "otsu_threshold": 195.533203125,
+   "retained_otsu": 0.4091599739526807,
+   "raw_ink_px_otsu": 4607,
+   "retained_lum200": 0.3904308202154101,
+   "raw_ink_px_lum200": 4828,
+   "bin_dark_fraction": 0.0287628173828125,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V55HE10.png",
+   "cluster": "K0225",
+   "label": 0,
+   "otsu_threshold": 167.841796875,
+   "retained_otsu": 0.884656652360515,
+   "raw_ink_px_otsu": 3728,
+   "retained_lum200": 0.716800695500978,
+   "raw_ink_px_lum200": 4601,
+   "bin_dark_fraction": 0.050323486328125,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V55HE11.png",
+   "cluster": "K0225",
+   "label": 0,
+   "otsu_threshold": 167.77595703125002,
+   "retained_otsu": 0.8830275229357798,
+   "raw_ink_px_otsu": 3052,
+   "retained_lum200": 0.7219394588802571,
+   "raw_ink_px_lum200": 3733,
+   "bin_dark_fraction": 0.04193769257103731,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/parkinson/V01PE01.png",
+   "cluster": "K0199",
+   "label": 1,
+   "otsu_threshold": 202.427853515625,
+   "retained_otsu": 0.13009313154831198,
+   "raw_ink_px_otsu": 3436,
+   "retained_lum200": 0.13615595491928115,
+   "raw_ink_px_lum200": 3283,
+   "bin_dark_fraction": 0.0068206787109375,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/parkinson/V02PE01.png",
+   "cluster": "K0201",
+   "label": 1,
+   "otsu_threshold": 191.24879882812502,
+   "retained_otsu": 0.434080547112462,
+   "raw_ink_px_otsu": 5264,
+   "retained_lum200": 0.38993174061433444,
+   "raw_ink_px_lum200": 5860,
+   "bin_dark_fraction": 0.0348663330078125,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/parkinson/V03PE01.png",
+   "cluster": "K0203",
+   "label": 1,
+   "otsu_threshold": 208.173828125,
+   "retained_otsu": 0.07347347347347348,
+   "raw_ink_px_otsu": 4995,
+   "retained_lum200": 0.08836985311822779,
+   "raw_ink_px_lum200": 4153,
+   "bin_dark_fraction": 0.0055999755859375,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/parkinson/V03PE04.png",
+   "cluster": "K0203",
+   "label": 1,
+   "otsu_threshold": 185.51465039062498,
+   "retained_otsu": 0.6241548862937922,
+   "raw_ink_px_otsu": 3254,
+   "retained_lum200": 0.5440664345030807,
+   "raw_ink_px_lum200": 3733,
+   "bin_dark_fraction": 0.0309906005859375,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/parkinson/V03PE07.png",
+   "cluster": "K0203",
+   "label": 1,
+   "otsu_threshold": 196.858279296875,
+   "retained_otsu": 0.36089494163424124,
+   "raw_ink_px_otsu": 4112,
+   "retained_lum200": 0.34616281782132025,
+   "raw_ink_px_lum200": 4287,
+   "bin_dark_fraction": 0.02264404296875,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/parkinson/V04PE01.png",
+   "cluster": "K0205",
+   "label": 1,
+   "otsu_threshold": 172.822265625,
+   "retained_otsu": 0.813624519171113,
+   "raw_ink_px_otsu": 8059,
+   "retained_lum200": 0.6774460171505321,
+   "raw_ink_px_lum200": 9679,
+   "bin_dark_fraction": 0.1000518798828125,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/parkinson/V05PE01.png",
+   "cluster": "K0207",
+   "label": 1,
+   "otsu_threshold": 193.51809960937499,
+   "retained_otsu": 0.4501685122773231,
+   "raw_ink_px_otsu": 4154,
+   "retained_lum200": 0.41956472963877045,
+   "raw_ink_px_lum200": 4457,
+   "bin_dark_fraction": 0.028533935546875,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/parkinson/V06PE01.png",
+   "cluster": "K0209",
+   "label": 1,
+   "otsu_threshold": 189.458958984375,
+   "retained_otsu": 0.5060269439848736,
+   "raw_ink_px_otsu": 4231,
+   "retained_lum200": 0.4482830820770519,
+   "raw_ink_px_lum200": 4776,
+   "bin_dark_fraction": 0.0326690673828125,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/parkinson/V07PE01.png",
+   "cluster": "K0211",
+   "label": 1,
+   "otsu_threshold": 200.695126953125,
+   "retained_otsu": 0.19603174603174603,
+   "raw_ink_px_otsu": 2520,
+   "retained_lum200": 0.19791666666666666,
+   "raw_ink_px_lum200": 2496,
+   "bin_dark_fraction": 0.007537841796875,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/parkinson/V08PE01.png",
+   "cluster": "K0213",
+   "label": 1,
+   "otsu_threshold": 179.794921875,
+   "retained_otsu": 0.6859518754423213,
+   "raw_ink_px_otsu": 5652,
+   "retained_lum200": 0.5754786997179754,
+   "raw_ink_px_lum200": 6737,
+   "bin_dark_fraction": 0.0591583251953125,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/parkinson/V09PE01.png",
+   "cluster": "K0215",
+   "label": 1,
+   "otsu_threshold": 189.807224609375,
+   "retained_otsu": 0.524482109227872,
+   "raw_ink_px_otsu": 5310,
+   "retained_lum200": 0.47091646939465676,
+   "raw_ink_px_lum200": 5914,
+   "bin_dark_fraction": 0.0424957275390625,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/parkinson/V10PE03.png",
+   "cluster": "K0217",
+   "label": 1,
+   "otsu_threshold": 180.534787109375,
+   "retained_otsu": 0.7487453456370406,
+   "raw_ink_px_otsu": 6177,
+   "retained_lum200": 0.6640344580043073,
+   "raw_ink_px_lum200": 6965,
+   "bin_dark_fraction": 0.0705718994140625,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/parkinson/V11PE03.png",
+   "cluster": "K0219",
+   "label": 1,
+   "otsu_threshold": 195.34218554687502,
+   "retained_otsu": 0.3464495703301673,
+   "raw_ink_px_otsu": 4422,
+   "retained_lum200": 0.32875536480686696,
+   "raw_ink_px_lum200": 4660,
+   "bin_dark_fraction": 0.02337646484375,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/parkinson/V14PE03.png",
+   "cluster": "K0223",
+   "label": 1,
+   "otsu_threshold": 194.210427734375,
+   "retained_otsu": 0.46822487014970976,
+   "raw_ink_px_otsu": 6546,
+   "retained_lum200": 0.44132469402447805,
+   "raw_ink_px_lum200": 6945,
+   "bin_dark_fraction": 0.0467681884765625,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/parkinson/V15PE01.png",
+   "cluster": "K0224",
+   "label": 1,
+   "otsu_threshold": 211.359375,
+   "retained_otsu": 0.09709662065683008,
+   "raw_ink_px_otsu": 4202,
+   "retained_lum200": 0.1269446172993155,
+   "raw_ink_px_lum200": 3214,
+   "bin_dark_fraction": 0.0062255859375,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V01PE02.png",
+   "cluster": "K0199",
+   "label": 1,
+   "otsu_threshold": 203.067494140625,
+   "retained_otsu": 0.11570643079129811,
+   "raw_ink_px_otsu": 4183,
+   "retained_lum200": 0.12309257375381485,
+   "raw_ink_px_lum200": 3932,
+   "bin_dark_fraction": 0.00738525390625,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V01PE03.png",
+   "cluster": "K0199",
+   "label": 1,
+   "otsu_threshold": 196.60045507812498,
+   "retained_otsu": 0.2930135557872784,
+   "raw_ink_px_otsu": 5754,
+   "retained_lum200": 0.2818926600902859,
+   "raw_ink_px_lum200": 5981,
+   "bin_dark_fraction": 0.025726318359375,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V02PE02.png",
+   "cluster": "K0201",
+   "label": 1,
+   "otsu_threshold": 198.4453125,
+   "retained_otsu": 0.28820086260012323,
+   "raw_ink_px_otsu": 6492,
+   "retained_lum200": 0.2819469559975889,
+   "raw_ink_px_lum200": 6636,
+   "bin_dark_fraction": 0.0285491943359375,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V02PE03.png",
+   "cluster": "K0201",
+   "label": 1,
+   "otsu_threshold": 205.517197265625,
+   "retained_otsu": 0.11831926863572433,
+   "raw_ink_px_otsu": 5688,
+   "retained_lum200": 0.13620724549686297,
+   "raw_ink_px_lum200": 4941,
+   "bin_dark_fraction": 0.0102691650390625,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V03PE02.png",
+   "cluster": "K0203",
+   "label": 1,
+   "otsu_threshold": 202.677146484375,
+   "retained_otsu": 0.12296858071505959,
+   "raw_ink_px_otsu": 3692,
+   "retained_lum200": 0.12875779920589903,
+   "raw_ink_px_lum200": 3526,
+   "bin_dark_fraction": 0.006927490234375,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V03PE03.png",
+   "cluster": "K0203",
+   "label": 1,
+   "otsu_threshold": 214.74611328125,
+   "retained_otsu": 0.015424912689173457,
+   "raw_ink_px_otsu": 3436,
+   "retained_lum200": 0.027404343329886244,
+   "raw_ink_px_lum200": 1934,
+   "bin_dark_fraction": 0.0008087158203125,
+   "flagged": true
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V03PE05.png",
+   "cluster": "K0203",
+   "label": 1,
+   "otsu_threshold": 204.614111328125,
+   "retained_otsu": 0.18526517878569715,
+   "raw_ink_px_otsu": 4167,
+   "retained_lum200": 0.20283762480294273,
+   "raw_ink_px_lum200": 3806,
+   "bin_dark_fraction": 0.01177978515625,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V03PE06.png",
+   "cluster": "K0203",
+   "label": 1,
+   "otsu_threshold": 206.47265625,
+   "retained_otsu": 0.11724343675417662,
+   "raw_ink_px_otsu": 3352,
+   "retained_lum200": 0.13936170212765958,
+   "raw_ink_px_lum200": 2820,
+   "bin_dark_fraction": 0.0059967041015625,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V03PE08.png",
+   "cluster": "K0203",
+   "label": 1,
+   "otsu_threshold": 206.38671875,
+   "retained_otsu": 0.1290035587188612,
+   "raw_ink_px_otsu": 3372,
+   "retained_lum200": 0.14740765842087428,
+   "raw_ink_px_lum200": 2951,
+   "bin_dark_fraction": 0.0066375732421875,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V03PE09.png",
+   "cluster": "K0203",
+   "label": 1,
+   "otsu_threshold": 210.703125,
+   "retained_otsu": 0.04567869192836751,
+   "raw_ink_px_otsu": 3853,
+   "retained_lum200": 0.06970297029702971,
+   "raw_ink_px_lum200": 2525,
+   "bin_dark_fraction": 0.002685546875,
+   "flagged": true
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V04PE02.png",
+   "cluster": "K0205",
+   "label": 1,
+   "otsu_threshold": 183.93849609375002,
+   "retained_otsu": 0.6136429051136909,
+   "raw_ink_px_otsu": 10423,
+   "retained_lum200": 0.534916785146776,
+   "raw_ink_px_lum200": 11957,
+   "bin_dark_fraction": 0.09759521484375,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V04PE03.png",
+   "cluster": "K0205",
+   "label": 1,
+   "otsu_threshold": 181.85436132812498,
+   "retained_otsu": 0.6867469879518072,
+   "raw_ink_px_otsu": 6474,
+   "retained_lum200": 0.597660975937626,
+   "raw_ink_px_lum200": 7439,
+   "bin_dark_fraction": 0.067840576171875,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V05PE02.png",
+   "cluster": "K0207",
+   "label": 1,
+   "otsu_threshold": 193.15231054687501,
+   "retained_otsu": 0.44344320607066634,
+   "raw_ink_px_otsu": 4217,
+   "retained_lum200": 0.41289467873702806,
+   "raw_ink_px_lum200": 4529,
+   "bin_dark_fraction": 0.028533935546875,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V05PE03.png",
+   "cluster": "K0207",
+   "label": 1,
+   "otsu_threshold": 192.73631445312498,
+   "retained_otsu": 0.44123222748815166,
+   "raw_ink_px_otsu": 4220,
+   "retained_lum200": 0.4039045553145336,
+   "raw_ink_px_lum200": 4610,
+   "bin_dark_fraction": 0.028411865234375,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V06PE02.png",
+   "cluster": "K0209",
+   "label": 1,
+   "otsu_threshold": 184.16388671875,
+   "retained_otsu": 0.6619854721549637,
+   "raw_ink_px_otsu": 4130,
+   "retained_lum200": 0.5752156532716179,
+   "raw_ink_px_lum200": 4753,
+   "bin_dark_fraction": 0.041717529296875,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V06PE03.png",
+   "cluster": "K0209",
+   "label": 1,
+   "otsu_threshold": 192.26010156249998,
+   "retained_otsu": 0.4783071599680596,
+   "raw_ink_px_otsu": 3757,
+   "retained_lum200": 0.44359417427795605,
+   "raw_ink_px_lum200": 4051,
+   "bin_dark_fraction": 0.0274200439453125,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V07PE02.png",
+   "cluster": "K0211",
+   "label": 1,
+   "otsu_threshold": 200.704568359375,
+   "retained_otsu": 0.256297481007597,
+   "raw_ink_px_otsu": 2501,
+   "retained_lum200": 0.2599351175993512,
+   "raw_ink_px_lum200": 2466,
+   "bin_dark_fraction": 0.0097808837890625,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V07PE03.png",
+   "cluster": "K0211",
+   "label": 1,
+   "otsu_threshold": 192.22259960937498,
+   "retained_otsu": 0.46711532578770265,
+   "raw_ink_px_otsu": 3269,
+   "retained_lum200": 0.427850938638274,
+   "raw_ink_px_lum200": 3569,
+   "bin_dark_fraction": 0.0233001708984375,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V08PE02.png",
+   "cluster": "K0213",
+   "label": 1,
+   "otsu_threshold": 196.97846875,
+   "retained_otsu": 0.27580853816300127,
+   "raw_ink_px_otsu": 3865,
+   "retained_lum200": 0.2632748826870832,
+   "raw_ink_px_lum200": 4049,
+   "bin_dark_fraction": 0.016265869140625,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V08PE03.png",
+   "cluster": "K0213",
+   "label": 1,
+   "otsu_threshold": 199.47166601562498,
+   "retained_otsu": 0.23337515683814303,
+   "raw_ink_px_otsu": 3985,
+   "retained_lum200": 0.2320938357873721,
+   "raw_ink_px_lum200": 4007,
+   "bin_dark_fraction": 0.014190673828125,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V09PE02.png",
+   "cluster": "K0215",
+   "label": 1,
+   "otsu_threshold": 190.804115234375,
+   "retained_otsu": 0.4808317089018843,
+   "raw_ink_px_otsu": 4617,
+   "retained_lum200": 0.4277456647398844,
+   "raw_ink_px_lum200": 5190,
+   "bin_dark_fraction": 0.03387451171875,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V09PE03.png",
+   "cluster": "K0215",
+   "label": 1,
+   "otsu_threshold": 194.035125,
+   "retained_otsu": 0.4260705628871532,
+   "raw_ink_px_otsu": 3713,
+   "retained_lum200": 0.3957968476357268,
+   "raw_ink_px_lum200": 3997,
+   "bin_dark_fraction": 0.024139404296875,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V10PE01.png",
+   "cluster": "K0217",
+   "label": 1,
+   "otsu_threshold": 181.95152539062502,
+   "retained_otsu": 0.7262301918265222,
+   "raw_ink_px_otsu": 4796,
+   "retained_lum200": 0.6429758168728078,
+   "raw_ink_px_lum200": 5417,
+   "bin_dark_fraction": 0.0531463623046875,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V10PE02.png",
+   "cluster": "K0217",
+   "label": 1,
+   "otsu_threshold": 183.810556640625,
+   "retained_otsu": 0.7106186924089513,
+   "raw_ink_px_otsu": 4558,
+   "retained_lum200": 0.6379751821942092,
+   "raw_ink_px_lum200": 5077,
+   "bin_dark_fraction": 0.0494232177734375,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V11PE01.png",
+   "cluster": "K0219",
+   "label": 1,
+   "otsu_threshold": 191.040646484375,
+   "retained_otsu": 0.5114831508907491,
+   "raw_ink_px_otsu": 4659,
+   "retained_lum200": 0.4752692461108895,
+   "raw_ink_px_lum200": 5014,
+   "bin_dark_fraction": 0.0363616943359375,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V11PE02.png",
+   "cluster": "K0219",
+   "label": 1,
+   "otsu_threshold": 182.80576953125,
+   "retained_otsu": 0.74689880304679,
+   "raw_ink_px_otsu": 4595,
+   "retained_lum200": 0.6635730858468677,
+   "raw_ink_px_lum200": 5172,
+   "bin_dark_fraction": 0.0523681640625,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V12PE01.png",
+   "cluster": "K0221",
+   "label": 1,
+   "otsu_threshold": 210.19544140624998,
+   "retained_otsu": 0.07755406413124534,
+   "raw_ink_px_otsu": 2682,
+   "retained_lum200": 0.1046804227478611,
+   "raw_ink_px_lum200": 1987,
+   "bin_dark_fraction": 0.003173828125,
+   "flagged": true
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V12PE02.png",
+   "cluster": "K0221",
+   "label": 1,
+   "otsu_threshold": 213.55646484375,
+   "retained_otsu": 0.02564102564102564,
+   "raw_ink_px_otsu": 3432,
+   "retained_lum200": 0.038869257950530034,
+   "raw_ink_px_lum200": 2264,
+   "bin_dark_fraction": 0.0013427734375,
+   "flagged": true
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V12PE03.png",
+   "cluster": "K0221",
+   "label": 1,
+   "otsu_threshold": 210.748046875,
+   "retained_otsu": 0.06574292452830188,
+   "raw_ink_px_otsu": 3392,
+   "retained_lum200": 0.08991935483870968,
+   "raw_ink_px_lum200": 2480,
+   "bin_dark_fraction": 0.0034027099609375,
+   "flagged": true
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V13PE01.png",
+   "cluster": "K0222",
+   "label": 1,
+   "otsu_threshold": 197.37269140625,
+   "retained_otsu": 0.3030415430267062,
+   "raw_ink_px_otsu": 2696,
+   "retained_lum200": 0.29515895953757226,
+   "raw_ink_px_lum200": 2768,
+   "bin_dark_fraction": 0.0124664306640625,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V13PE02.png",
+   "cluster": "K0222",
+   "label": 1,
+   "otsu_threshold": 191.73952539062498,
+   "retained_otsu": 0.49358190709046457,
+   "raw_ink_px_otsu": 3272,
+   "retained_lum200": 0.4535242909295142,
+   "raw_ink_px_lum200": 3561,
+   "bin_dark_fraction": 0.0246429443359375,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V13PE03.png",
+   "cluster": "K0222",
+   "label": 1,
+   "otsu_threshold": 185.897630859375,
+   "retained_otsu": 0.6408002424977266,
+   "raw_ink_px_otsu": 3299,
+   "retained_lum200": 0.5629826897470039,
+   "raw_ink_px_lum200": 3755,
+   "bin_dark_fraction": 0.032257080078125,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V14PE01.png",
+   "cluster": "K0223",
+   "label": 1,
+   "otsu_threshold": 193.500244140625,
+   "retained_otsu": 0.4863361779652891,
+   "raw_ink_px_otsu": 10429,
+   "retained_lum200": 0.45480631276901007,
+   "raw_ink_px_lum200": 11152,
+   "bin_dark_fraction": 0.077392578125,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V14PE02.png",
+   "cluster": "K0223",
+   "label": 1,
+   "otsu_threshold": 196.15234375,
+   "retained_otsu": 0.4136529296327446,
+   "raw_ink_px_otsu": 7134,
+   "retained_lum200": 0.3962137486573577,
+   "raw_ink_px_lum200": 7448,
+   "bin_dark_fraction": 0.0450286865234375,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V15PE02.png",
+   "cluster": "K0224",
+   "label": 1,
+   "otsu_threshold": 202.060546875,
+   "retained_otsu": 0.2017997750281215,
+   "raw_ink_px_otsu": 4445,
+   "retained_lum200": 0.21296296296296297,
+   "raw_ink_px_lum200": 4212,
+   "bin_dark_fraction": 0.0136871337890625,
+   "flagged": false
+  },
+  {
+   "file": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V15PE03.png",
+   "cluster": "K0224",
+   "label": 1,
+   "otsu_threshold": 191.17362890624997,
+   "retained_otsu": 0.4972278225806452,
+   "raw_ink_px_otsu": 3968,
+   "retained_lum200": 0.4549227576665898,
+   "raw_ink_px_lum200": 4337,
+   "bin_dark_fraction": 0.0301055908203125,
+   "flagged": false
+  }
+ ],
+ "retained_fraction_otsu": {
+  "HC": {
+   "median": 0.3780202650038971,
+   "min": 0.05124653739612189,
+   "n": 51
+  },
+  "PD": {
+   "median": 0.4260705628871532,
+   "min": 0.015424912689173457,
+   "n": 51
+  }
+ },
+ "retained_fraction_lum200": {
+  "HC": {
+   "median": 0.36266201395812564,
+   "min": 0.05857519788918206,
+   "n": 51
+  },
+  "PD": {
+   "median": 0.3957968476357268,
+   "min": 0.027404343329886244,
+   "n": 51
+  }
+ },
+ "bin_dark_fraction": {
+  "HC": {
+   "median": 0.0222015380859375,
+   "min": 0.003173828125,
+   "n": 51
+  },
+  "PD": {
+   "median": 0.025726318359375,
+   "min": 0.0008087158203125,
+   "n": 51
+  }
+ },
+ "flagged_files": [
+  "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/healthy/V02HE01.png",
+  "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/healthy/V07HE01.png",
+  "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/healthy/V10HE01.png",
+  "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/healthy/V55HE12.png",
+  "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V12HE01.png",
+  "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V12HE03.png",
+  "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V55HE04.png",
+  "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V03PE03.png",
+  "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V03PE09.png",
+  "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V12PE01.png",
+  "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V12PE02.png",
+  "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V12PE03.png"
+ ],
+ "excluded": {
+  "images": 12,
+  "images_PD": 5,
+  "images_HC": 7,
+  "clusters_removed_entirely": [
+   "K0221"
+  ],
+  "clusters_partly_reduced": [
+   "K0200",
+   "K0203",
+   "K0210",
+   "K0216",
+   "K0220",
+   "K0225"
+  ]
+ },
+ "reduced_set": {
+  "n_test": {
+   "images": 90,
+   "clusters": 27,
+   "PD_clusters": 14,
+   "HC_clusters": 13
+  },
+  "A2": {
+   "n_train": {
+    "images": 488,
+    "clusters": 122,
+    "PD_clusters": 76,
+    "HC_clusters": 46
+   },
+   "n_test": {
+    "images": 90,
+    "clusters": 27,
+    "PD_clusters": 14,
+    "HC_clusters": 13
+   },
+   "point": {
+    "bacc": 0.5741106719367589,
+    "auc": 0.6052371541501976,
+    "sens": 0.2391304347826087,
+    "spec": 0.9090909090909091,
+    "ece": 0.4319164182706219
+   },
+   "CI": {
+    "bacc": [
+     0.49523233486943163,
+     0.6421458894878705
+    ],
+    "auc": [
+     0.4651084549087583,
+     0.728530675592082
+    ],
+    "sens": [
+     0.1187888198757764,
+     0.3622563718140919
+    ],
+    "spec": [
+     0.8181818181818181,
+     0.9722222222222222
+    ],
+    "ece": [
+     0.3383961355649194,
+     0.5470330335669804
+    ]
+   },
+   "seed_SD": "n/a (deterministic: converged L2-LR, no random component)",
+   "label": "A2 SP_clean bin -> ParkD bin (reduced)",
+   "underpowered": false,
+   "permutation": {
+    "n_perm": 10000,
+    "bacc_obs": 0.5741106719367589,
+    "auc_obs": 0.6052371541501976,
+    "p_bacc": 0.10378962103789621,
+    "p_auc": 0.1553844615538446,
+    "method": "cluster labels permuted across test clusters, scores fixed, two-sided |stat-0.5|"
+   },
+   "source_oof_threshold": {
+    "t": 0.6405931115150452,
+    "source_J": 0.7741704805491989,
+    "target": {
+     "bacc": 0.5741106719367589,
+     "sens": 0.2391304347826087,
+     "spec": 0.9090909090909091
+    },
+    "CI": {
+     "bacc": [
+      0.49523233486943163,
+      0.6421458894878705
+     ],
+     "sens": [
+      0.1187888198757764,
+      0.3622563718140919
+     ],
+     "spec": [
+      0.8181818181818181,
+      0.9722222222222222
+     ]
+    }
+   },
+   "oracle_threshold": {
+    "label": "oracle, not a valid estimate",
+    "t": 0.008246698416769505,
+    "J": 0.29841897233201586,
+    "bacc": 0.6492094861660079,
+    "sens": 0.43478260869565216,
+    "spec": 0.8636363636363636
+   },
+   "reading": "neither reading rule fires"
+  },
+  "A3": {
+   "n_train": {
+    "images": 488,
+    "clusters": 122,
+    "PD_clusters": 76,
+    "HC_clusters": 46
+   },
+   "n_test": {
+    "images": 90,
+    "clusters": 27,
+    "PD_clusters": 14,
+    "HC_clusters": 13
+   },
+   "point": {
+    "bacc": 0.650197628458498,
+    "auc": 0.6887351778656126,
+    "sens": 0.391304347826087,
+    "spec": 0.9090909090909091,
+    "ece": 0.33652123080359564
+   },
+   "CI": {
+    "bacc": [
+     0.5511204481792717,
+     0.73496875
+    ],
+    "auc": [
+     0.5259164627642888,
+     0.813691064370412
+    ],
+    "sens": [
+     0.21428571428571427,
+     0.5434782608695652
+    ],
+    "spec": [
+     0.8285467980295566,
+     0.9722222222222222
+    ],
+    "ece": [
+     0.2512126497425467,
+     0.4512834476367043
+    ]
+   },
+   "seed_SD": "n/a (deterministic: converged L2-LR, no random component)",
+   "label": "A3 SP_clean draw -> ParkD bin (reduced)",
+   "underpowered": false,
+   "permutation": {
+    "n_perm": 10000,
+    "bacc_obs": 0.650197628458498,
+    "auc_obs": 0.6887351778656127,
+    "p_bacc": 0.0174982501749825,
+    "p_auc": 0.034896510348965105,
+    "method": "cluster labels permuted across test clusters, scores fixed, two-sided |stat-0.5|"
+   },
+   "source_oof_threshold": {
+    "t": 0.6269863843917847,
+    "source_J": 0.6963672768878717,
+    "target": {
+     "bacc": 0.6393280632411067,
+     "sens": 0.3695652173913043,
+     "spec": 0.9090909090909091
+    },
+    "CI": {
+     "bacc": [
+      0.5489873165836101,
+      0.7205888273183669
+     ],
+     "sens": [
+      0.21428571428571427,
+      0.52
+     ],
+     "spec": [
+      0.8285467980295566,
+      0.9722222222222222
+     ]
+    }
+   },
+   "oracle_threshold": {
+    "label": "oracle, not a valid estimate",
+    "t": 0.11794739961624146,
+    "J": 0.34288537549407105,
+    "bacc": 0.6714426877470355,
+    "sens": 0.45652173913043476,
+    "spec": 0.8863636363636364
+   },
+   "reading": "neither reading rule fires"
+  },
+  "T5_prime_A3_minus_A2": {
+   "point": 0.07608695652173914,
+   "CI95": [
+    -0.02327069549946903,
+    0.17631806789701523
+   ],
+   "p": 0.1356,
+   "n_draws": 10000,
+   "seed": 0,
+   "includes_0": true
+  }
+ },
+ "reference_full_set_same_code_seed0": {
+  "label": "descriptive reference: the full ParkD set through the same code and seed, to separate the exclusion effect from the bootstrap seed (P9 T5 used seed 5)",
+  "T5": {
+   "point": 0.08823529411764697,
+   "CI95": [
+    -0.008496732026143872,
+    0.18039915966386547
+   ],
+   "p": 0.0708,
+   "n_draws": 10000,
+   "seed": 0,
+   "includes_0": true
+  }
+ },
+ "verdict_line": "If T5's conclusion (CI includes 0) is unchanged, the faint-stroke loss does not drive the guide-region transfer result.",
+ "verdict": "T5 conclusion unchanged (CI includes 0): the faint-stroke loss does not drive the guide-region transfer result",
+ "solver": {
+  "solver": "lbfgs",
+  "C": 1.0,
+  "tol": 1e-08,
+  "max_iter": 100000,
+  "class_weight": "balanced unless stated"
+ },
+ "convergence_warnings": 0,
+ "device": "torch: cuda NVIDIA GeForce GTX 1650 Ti; sklearn: cpu"
+}

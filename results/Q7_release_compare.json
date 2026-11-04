@@ -1,0 +1,2088 @@
+{
+ "clone_results": "scratchpad clone (see logs/q7_release/run_dir.txt)",
+ "files": {
+  "P0_reproduce.json": {
+   "status": "compared",
+   "numeric_leaves_compared": 24,
+   "only_in_release": 10,
+   "only_in_original": 243,
+   "mismatches_3dp": [],
+   "n_mismatches_3dp": 0,
+   "n_mismatches_non_MC": 0,
+   "string_differences": []
+  },
+  "P1_characterisation.json": {
+   "status": "compared",
+   "numeric_leaves_compared": 7502,
+   "only_in_release": 0,
+   "only_in_original": 0,
+   "mismatches_3dp": [],
+   "n_mismatches_3dp": 0,
+   "n_mismatches_non_MC": 0,
+   "string_differences": [
+    {
+     "key": "/S_examples/picked[0][2]",
+     "release": "HandPD/SpiralControl/0131-2.jpg",
+     "original": "data/raw/HandPD/SpiralControl/0131-2.jpg"
+    },
+    {
+     "key": "/S_examples/picked[1][2]",
+     "release": "HandPD/SpiralControl/0127-1.jpg",
+     "original": "data/raw/HandPD/SpiralControl/0127-1.jpg"
+    },
+    {
+     "key": "/S_examples/picked[2][2]",
+     "release": "HandPD/SpiralControl/0293-4.jpg",
+     "original": "data/raw/HandPD/SpiralControl/0293-4.jpg"
+    },
+    {
+     "key": "/S_examples/picked[3][2]",
+     "release": "HandPD/SpiralPatients/0003-1.jpg",
+     "original": "data/raw/HandPD/SpiralPatients/0003-1.jpg"
+    },
+    {
+     "key": "/S_examples/picked[4][2]",
+     "release": "HandPD/SpiralPatients/0010-3.jpg",
+     "original": "data/raw/HandPD/SpiralPatients/0010-3.jpg"
+    },
+    {
+     "key": "/S_examples/picked[5][2]",
+     "release": "HandPD/SpiralPatients/0005-1.jpg",
+     "original": "data/raw/HandPD/SpiralPatients/0005-1.jpg"
+    },
+    {
+     "key": "/S_examples/picked[6][2]",
+     "release": "NH_healthy/HealthySpiral/sp3-H26.jpg",
+     "original": "data/raw/NH_healthy/HealthySpiral/sp3-H26.jpg"
+    },
+    {
+     "key": "/S_examples/picked[7][2]",
+     "release": "NH_healthy/HealthySpiral/sp3-H1.jpg",
+     "original": "data/raw/NH_healthy/HealthySpiral/sp3-H1.jpg"
+    },
+    {
+     "key": "/S_examples/picked[8][2]",
+     "release": "NH_healthy/HealthySpiral/sp4-H28.jpg",
+     "original": "data/raw/NH_healthy/HealthySpiral/sp4-H28.jpg"
+    },
+    {
+     "key": "/S_examples/picked[9][2]",
+     "release": "NH_patient/PatientSpiral/sp3-P24.jpg",
+     "original": "data/raw/NH_patient/PatientSpiral/sp3-P24.jpg"
+    },
+    {
+     "key": "/S_examples/picked[10][2]",
+     "release": "NH_patient/PatientSpiral/sp4-P6.jpg",
+     "original": "data/raw/NH_patient/PatientSpiral/sp4-P6.jpg"
+    },
+    {
+     "key": "/S_examples/picked[11][2]",
+     "release": "NH_patient/PatientSpiral/sp4-P24.jpg",
+     "original": "data/raw/NH_patient/PatientSpiral/sp4-P24.jpg"
+    },
+    {
+     "key": "/S_examples/picked[12][2]",
+     "release": "ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V55HE01.png",
+     "original": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V55HE01.png"
+    },
+    {
+     "key": "/S_examples/picked[13][2]",
+     "release": "ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V10HE03.png",
+     "original": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/healthy/V10HE03.png"
+    },
+    {
+     "key": "/S_examples/picked[14][2]",
+     "release": "ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/healthy/V55HE14.png",
+     "original": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/healthy/V55HE14.png"
+    },
+    {
+     "key": "/S_examples/picked[15][2]",
+     "release": "ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V12PE02.png",
+     "original": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V12PE02.png"
+    },
+    {
+     "key": "/S_examples/picked[16][2]",
+     "release": "ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V05PE02.png",
+     "original": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/training/parkinson/V05PE02.png"
+    },
+    {
+     "key": "/S_examples/picked[17][2]",
+     "release": "ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/parkinson/V02PE01.png",
+     "original": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/parkinson/V02PE01.png"
+    }
+   ]
+  },
+  "P2_transfer.json": {
+   "status": "compared",
+   "numeric_leaves_compared": 572,
+   "only_in_release": 0,
+   "only_in_original": 0,
+   "mismatches_3dp": [
+    {
+     "key": "/cells/NH_ddp->HandPD/point/bacc",
+     "release": 0.5792042042042043,
+     "original": 0.5808933933933934,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/cells/NH_ddp->HandPD/point/sens",
+     "release": 0.17229729729729729,
+     "original": 0.17567567567567569,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/cells/NH_ddp->HandPD/CI/bacc[0]",
+     "release": 0.5420420420420421,
+     "original": 0.5433277027027027,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/cells/NH_ddp->HandPD/CI/bacc[1]",
+     "release": 0.6165540540540541,
+     "original": 0.6199324324324325,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/cells/NH_ddp->HandPD/CI/sens[1]",
+     "release": 0.24324324324324326,
+     "original": 0.24662162162162163,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/cells/NH_ddp->HandPD/permutation/bacc_obs",
+     "release": 0.5792042042042043,
+     "original": 0.5808933933933934,
+     "monte_carlo_leaf": true
+    },
+    {
+     "key": "/cells/NH_ddp->HandPD/permutation/p_bacc",
+     "release": 0.026597340265973404,
+     "original": 0.0326967303269673,
+     "monte_carlo_leaf": true
+    },
+    {
+     "key": "/cells/NH_ddp->ParkD/oracle_threshold/t",
+     "release": 0.7202564477920532,
+     "original": 0.7205101847648621,
+     "monte_carlo_leaf": false
+    }
+   ],
+   "n_mismatches_3dp": 8,
+   "n_mismatches_non_MC": 6,
+   "string_differences": []
+  },
+  "P3_seedpooled.json": {
+   "status": "compared",
+   "numeric_leaves_compared": 363,
+   "only_in_release": 0,
+   "only_in_original": 0,
+   "mismatches_3dp": [
+    {
+     "key": "/within/ParkD/seed_mean_pooled_oof/auc",
+     "release": 0.861437908496732,
+     "original": 0.8615148019992309,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/decomposition/rgb-templ/seed_pooled_CI/d_auc[1]",
+     "release": 0.09049900779462247,
+     "original": 0.09050294086098398,
+     "monte_carlo_leaf": false
+    }
+   ],
+   "n_mismatches_3dp": 2,
+   "n_mismatches_non_MC": 2,
+   "string_differences": []
+  },
+  "P4_separability.json": {
+   "status": "compared",
+   "numeric_leaves_compared": 301,
+   "only_in_release": 0,
+   "only_in_original": 0,
+   "mismatches_3dp": [],
+   "n_mismatches_3dp": 0,
+   "n_mismatches_non_MC": 0,
+   "string_differences": []
+  },
+  "P5_guide_region.json": {
+   "status": "compared",
+   "numeric_leaves_compared": 497,
+   "only_in_release": 0,
+   "only_in_original": 0,
+   "mismatches_3dp": [],
+   "n_mismatches_3dp": 0,
+   "n_mismatches_non_MC": 0,
+   "string_differences": []
+  },
+  "P6_handcrafted.json": {
+   "status": "compared",
+   "numeric_leaves_compared": 222,
+   "only_in_release": 0,
+   "only_in_original": 1,
+   "mismatches_3dp": [],
+   "n_mismatches_3dp": 0,
+   "n_mismatches_non_MC": 0,
+   "string_differences": []
+  },
+  "P7a_vit.json": {
+   "status": "compared",
+   "numeric_leaves_compared": 387,
+   "only_in_release": 0,
+   "only_in_original": 0,
+   "mismatches_3dp": [],
+   "n_mismatches_3dp": 0,
+   "n_mismatches_non_MC": 0,
+   "string_differences": []
+  },
+  "P7b_finetune.json": {
+   "status": "compared",
+   "numeric_leaves_compared": 336,
+   "only_in_release": 0,
+   "only_in_original": 0,
+   "mismatches_3dp": [],
+   "n_mismatches_3dp": 0,
+   "n_mismatches_non_MC": 0,
+   "string_differences": [
+    {
+     "key": "/recipe",
+     "release": "ft.py (FT-base); FT-aug adds ColorJitter(.4,.4,.4,.1), RandomGrayscale(.5), RandomApply(GaussianBlur(5,(.1,2)),.3), Rand",
+     "original": "restore/scripts/ft.py (FT-base); FT-aug adds ColorJitter(.4,.4,.4,.1), RandomGrayscale(.5), RandomApply(GaussianBlur(5,("
+    }
+   ]
+  },
+  "P7c_dann.json": {
+   "status": "compared",
+   "numeric_leaves_compared": 300,
+   "only_in_release": 0,
+   "only_in_original": 0,
+   "mismatches_3dp": [
+    {
+     "key": "/directions/SP_clean->ParkD/source_only_MLP/per_seed[3]/auc",
+     "release": 0.6528258362168397,
+     "original": 0.6524413687043444,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[0]/bacc",
+     "release": 0.5490196078431373,
+     "original": 0.5294117647058824,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[0]/auc",
+     "release": 0.6134179161860822,
+     "original": 0.6243752402921954,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[0]/sens",
+     "release": 0.9607843137254902,
+     "original": 1.0,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[0]/spec",
+     "release": 0.13725490196078427,
+     "original": 0.05882352941176472,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[0]/ece",
+     "release": 0.44785065773655386,
+     "original": 0.46213547595150023,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[1]/bacc",
+     "release": 0.5196078431372549,
+     "original": 0.6568627450980392,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[1]/auc",
+     "release": 0.5993848519800077,
+     "original": 0.615916955017301,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[1]/sens",
+     "release": 0.8627450980392157,
+     "original": 0.43137254901960786,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[1]/spec",
+     "release": 0.17647058823529416,
+     "original": 0.8823529411764706,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[1]/ece",
+     "release": 0.47718789428472513,
+     "original": 0.3381900277134835,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[2]/bacc",
+     "release": 0.5,
+     "original": 0.7450980392156863,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[2]/auc",
+     "release": 0.5101883890811226,
+     "original": 0.7512495194156094,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[2]/sens",
+     "release": 1.0,
+     "original": 0.6862745098039216,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[2]/spec",
+     "release": 0.0,
+     "original": 0.803921568627451,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[2]/ece",
+     "release": 0.4999980330467224,
+     "original": 0.25968456379818167,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[3]/bacc",
+     "release": 0.5588235294117647,
+     "original": 0.5392156862745098,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[3]/auc",
+     "release": 0.5986159169550173,
+     "original": 0.582083813917724,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[3]/sens",
+     "release": 0.9411764705882353,
+     "original": 0.13725490196078433,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[3]/spec",
+     "release": 0.17647058823529416,
+     "original": 0.9411764705882353,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[3]/ece",
+     "release": 0.4290320834455391,
+     "original": 0.4545935382627124,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[4]/bacc",
+     "release": 0.6568627450980392,
+     "original": 0.5098039215686274,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[4]/auc",
+     "release": 0.6401384083044983,
+     "original": 0.5117262591311034,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[4]/sens",
+     "release": 0.49019607843137253,
+     "original": 0.9803921568627451,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[4]/spec",
+     "release": 0.8235294117647058,
+     "original": 0.039215686274509776,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[4]/ece",
+     "release": 0.3364812034163989,
+     "original": 0.4899948082981841,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[5]/bacc",
+     "release": 0.5490196078431373,
+     "original": 0.7549019607843137,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[5]/auc",
+     "release": 0.6862745098039216,
+     "original": 0.8400615148019993,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[5]/sens",
+     "release": 0.09803921568627451,
+     "original": 0.6078431372549019,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[5]/spec",
+     "release": 1.0,
+     "original": 0.9019607843137255,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[5]/ece",
+     "release": 0.4510110701282526,
+     "original": 0.246466271853184,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[6]/bacc",
+     "release": 0.696078431372549,
+     "original": 0.7254901960784313,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[6]/auc",
+     "release": 0.7226066897347175,
+     "original": 0.7508650519031141,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[6]/sens",
+     "release": 0.4117647058823529,
+     "original": 0.49019607843137253,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[6]/spec",
+     "release": 0.9803921568627451,
+     "original": 0.9607843137254902,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[6]/ece",
+     "release": 0.30971965184567035,
+     "original": 0.2740188347222378,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[7]/bacc",
+     "release": 0.5,
+     "original": 0.5980392156862745,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[7]/auc",
+     "release": 0.5098039215686274,
+     "original": 0.5866974240676662,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[7]/sens",
+     "release": 1.0,
+     "original": 0.4117647058823529,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[7]/spec",
+     "release": 0.0,
+     "original": 0.7843137254901961,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[7]/ece",
+     "release": 0.4999990463256836,
+     "original": 0.4038518437608968,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[8]/bacc",
+     "release": 0.5,
+     "original": 0.4901960784313726,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[8]/auc",
+     "release": 0.49019607843137253,
+     "original": 0.4982698961937716,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[8]/sens",
+     "release": 1.0,
+     "original": 0.9607843137254902,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[8]/spec",
+     "release": 0.0,
+     "original": 0.019607843137254943,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[8]/ece",
+     "release": 0.49998074769973755,
+     "original": 0.5095290791553755,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[9]/bacc",
+     "release": 0.48039215686274506,
+     "original": 0.5392156862745098,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[9]/auc",
+     "release": 0.5432525951557093,
+     "original": 0.5859284890426759,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[9]/sens",
+     "release": 0.7647058823529411,
+     "original": 0.6862745098039216,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[9]/spec",
+     "release": 0.196078431372549,
+     "original": 0.3921568627450981,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/per_seed[9]/ece",
+     "release": 0.5025994606446201,
+     "original": 0.45542317987921854,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/mean_bacc",
+     "release": 0.5509803921568628,
+     "original": 0.6088235294117647,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/seed_SD_bacc",
+     "release": 0.07156788133433863,
+     "original": 0.10318210213103539,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/mean_auc",
+     "release": 0.5913879277201077,
+     "original": 0.6347174163783159,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/seed_averaged_scores/point/bacc",
+     "release": 0.5392156862745098,
+     "original": 0.7058823529411764,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/seed_averaged_scores/point/auc",
+     "release": 0.699923106497501,
+     "original": 0.7106881968473664,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/seed_averaged_scores/point/sens",
+     "release": 0.9019607843137255,
+     "original": 0.6274509803921569,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/seed_averaged_scores/point/spec",
+     "release": 0.17647058823529416,
+     "original": 0.7843137254901961,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/seed_averaged_scores/point/ece",
+     "release": 0.20381493311302332,
+     "original": 0.07990513868575294,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/seed_averaged_scores/CI/bacc[0]",
+     "release": 0.4649122807017544,
+     "original": 0.5588235294117647,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/seed_averaged_scores/CI/bacc[1]",
+     "release": 0.5975723622782446,
+     "original": 0.8241644034836253,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/seed_averaged_scores/CI/auc[0]",
+     "release": 0.5253213507625273,
+     "original": 0.5350798227787846,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/seed_averaged_scores/CI/auc[1]",
+     "release": 0.8400015378700499,
+     "original": 0.8523689128962184,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/seed_averaged_scores/CI/sens[0]",
+     "release": 0.803921568627451,
+     "original": 0.4,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/seed_averaged_scores/CI/sens[1]",
+     "release": 0.9683229813664592,
+     "original": 0.8235294117647058,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/seed_averaged_scores/CI/spec[0]",
+     "release": 0.05128205128205132,
+     "original": 0.6153846153846154,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/seed_averaged_scores/CI/spec[1]",
+     "release": 0.2698412698412699,
+     "original": 0.9230769230769231,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/seed_averaged_scores/CI/ece[0]",
+     "release": 0.14791640135858738,
+     "original": 0.07615676206633756,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN/seed_averaged_scores/CI/ece[1]",
+     "release": 0.3012011053958448,
+     "original": 0.2212293518240879,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN_minus_source_only (primary reading)/bacc/point",
+     "release": -0.009803921568627527,
+     "original": 0.1568627450980391,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN_minus_source_only (primary reading)/bacc/CI[0]",
+     "release": -0.08772717049032833,
+     "original": 0.024803921568627475,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN_minus_source_only (primary reading)/bacc/CI[1]",
+     "release": 0.05491830065359471,
+     "original": 0.2647247360482654,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN_minus_source_only (primary reading)/auc/point",
+     "release": 0.0040369088811996745,
+     "original": 0.014801999231065066,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN_minus_source_only (primary reading)/auc/CI[0]",
+     "release": -0.0867596782302665,
+     "original": -0.07283846872082163,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN_minus_source_only (primary reading)/auc/CI[1]",
+     "release": 0.07531975678260511,
+     "original": 0.08529448816563649,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN_minus_frozen_LR/bacc/point",
+     "release": -0.0980392156862745,
+     "original": 0.06862745098039214,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN_minus_frozen_LR/bacc/CI[0]",
+     "release": -0.1949019607843137,
+     "original": -0.046571207430340496,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN_minus_frozen_LR/bacc/CI[1]",
+     "release": -0.019656862745098088,
+     "original": 0.1581196581196581,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN_minus_frozen_LR/auc/point",
+     "release": 0.03671664744329117,
+     "original": 0.047481737793156564,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN_minus_frozen_LR/auc/CI[0]",
+     "release": -0.014248366013071988,
+     "original": -0.012304028365158731,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/SP_clean->ParkD/DANN_minus_frozen_LR/auc/CI[1]",
+     "release": 0.08384298163709925,
+     "original": 0.10883828160143942,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/per_seed[0]/ece",
+     "release": 0.3596330475001061,
+     "original": 0.3587616713503833,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/per_seed[1]/ece",
+     "release": 0.3705559762835991,
+     "original": 0.3703608484786065,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/per_seed[2]/bacc",
+     "release": 0.4730406178489702,
+     "original": 0.4807637299771167,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/per_seed[2]/auc",
+     "release": 0.4227152459954233,
+     "original": 0.4223934496567506,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/per_seed[2]/sens",
+     "release": 0.5493421052631579,
+     "original": 0.5756578947368421,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/per_seed[2]/spec",
+     "release": 0.3967391304347826,
+     "original": 0.38586956521739135,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/per_seed[2]/ece",
+     "release": 0.4849768017369062,
+     "original": 0.47072304543260424,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/per_seed[3]/bacc",
+     "release": 0.551487414187643,
+     "original": 0.5542048054919908,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/per_seed[3]/auc",
+     "release": 0.43522954805491987,
+     "original": 0.4324942791762014,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/per_seed[3]/spec",
+     "release": 0.13586956521739135,
+     "original": 0.14130434782608692,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/per_seed[3]/ece",
+     "release": 0.32913102930197946,
+     "original": 0.3249442483008396,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/per_seed[4]/bacc",
+     "release": 0.5328232265446224,
+     "original": 0.5436212814645309,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/per_seed[4]/auc",
+     "release": 0.44130792334096114,
+     "original": 0.4384117562929062,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/per_seed[4]/sens",
+     "release": 0.9243421052631579,
+     "original": 0.9078947368421053,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/per_seed[4]/spec",
+     "release": 0.14130434782608692,
+     "original": 0.17934782608695654,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/per_seed[4]/ece",
+     "release": 0.3355649040218015,
+     "original": 0.3326639716177568,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/per_seed[6]/bacc",
+     "release": 0.44636727688787187,
+     "original": 0.46403032036613273,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/per_seed[6]/auc",
+     "release": 0.3907054490846682,
+     "original": 0.37870959668192217,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/per_seed[6]/sens",
+     "release": 0.5394736842105263,
+     "original": 0.6019736842105263,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/per_seed[6]/spec",
+     "release": 0.3532608695652174,
+     "original": 0.32608695652173914,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/per_seed[6]/ece",
+     "release": 0.4818725648000225,
+     "original": 0.45854945242649214,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/per_seed[8]/bacc",
+     "release": 0.295337528604119,
+     "original": 0.29204805491990843,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/per_seed[8]/auc",
+     "release": 0.3695652173913043,
+     "original": 0.36945795194508013,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/per_seed[8]/sens",
+     "release": 0.05263157894736842,
+     "original": 0.046052631578947366,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/per_seed[8]/ece",
+     "release": 0.7634327979911057,
+     "original": 0.7674203720585477,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/mean_bacc",
+     "release": 0.47390589244851256,
+     "original": 0.4774671052631579,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/seed_SD_bacc",
+     "release": 0.07960711441854407,
+     "original": 0.08117050851516187,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/mean_auc",
+     "release": 0.43110966104118986,
+     "original": 0.42928078518306634,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/seed_averaged_scores/point/bacc",
+     "release": 0.5513443935926774,
+     "original": 0.5491990846681922,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/seed_averaged_scores/point/auc",
+     "release": 0.3883724256292907,
+     "original": 0.38660254576659037,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/seed_averaged_scores/point/sens",
+     "release": 0.8092105263157895,
+     "original": 0.8157894736842105,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/seed_averaged_scores/point/spec",
+     "release": 0.2934782608695652,
+     "original": 0.28260869565217395,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/seed_averaged_scores/point/ece",
+     "release": 0.26821014503414026,
+     "original": 0.2667729811834507,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/seed_averaged_scores/CI/bacc[0]",
+     "release": 0.4864112557208238,
+     "original": 0.4871138443935927,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/seed_averaged_scores/CI/bacc[1]",
+     "release": 0.6122765303203661,
+     "original": 0.6095591390160182,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/seed_averaged_scores/CI/auc[0]",
+     "release": 0.2746880363272311,
+     "original": 0.27327570795194506,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/seed_averaged_scores/CI/auc[1]",
+     "release": 0.5052640517734552,
+     "original": 0.5033636656178488,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/seed_averaged_scores/CI/sens[0]",
+     "release": 0.7335526315789473,
+     "original": 0.743421052631579,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/seed_averaged_scores/CI/sens[1]",
+     "release": 0.8685032894736838,
+     "original": 0.875,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/seed_averaged_scores/CI/spec[0]",
+     "release": 0.19021739130434778,
+     "original": 0.18478260869565222,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/seed_averaged_scores/CI/spec[1]",
+     "release": 0.40217391304347827,
+     "original": 0.38586956521739135,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/seed_averaged_scores/CI/ece[0]",
+     "release": 0.20392080148983535,
+     "original": 0.20154411771666778,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN/seed_averaged_scores/CI/ece[1]",
+     "release": 0.3605462168076182,
+     "original": 0.3588859431014289,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN_minus_source_only (primary reading)/bacc/point",
+     "release": 0.08767162471395884,
+     "original": 0.08552631578947367,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN_minus_source_only (primary reading)/bacc/CI[1]",
+     "release": 0.1390267448512585,
+     "original": 0.1351544622425629,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN_minus_source_only (primary reading)/auc/point",
+     "release": -0.12278318077803191,
+     "original": -0.12455306064073224,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN_minus_source_only (primary reading)/auc/CI[0]",
+     "release": -0.17497407751716249,
+     "original": -0.1761244994279176,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN_minus_source_only (primary reading)/auc/CI[1]",
+     "release": -0.07175298555491996,
+     "original": -0.07307592605835248,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN_minus_frozen_LR/bacc/point",
+     "release": 0.16168478260869568,
+     "original": 0.1595394736842105,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN_minus_frozen_LR/bacc/CI[0]",
+     "release": 0.10596753432494282,
+     "original": 0.10438358123569795,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN_minus_frozen_LR/bacc/CI[1]",
+     "release": 0.21575908180778022,
+     "original": 0.21447368421052626,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN_minus_frozen_LR/auc/point",
+     "release": -0.02620852402745988,
+     "original": -0.02797840389016021,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN_minus_frozen_LR/auc/CI[0]",
+     "release": -0.056853368135011434,
+     "original": -0.05846234982837531,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/directions/ParkD->SP_clean/DANN_minus_frozen_LR/auc/CI[1]",
+     "release": 0.006276816361556055,
+     "original": 0.004617777459954206,
+     "monte_carlo_leaf": false
+    }
+   ],
+   "n_mismatches_3dp": 135,
+   "n_mismatches_non_MC": 135,
+   "string_differences": []
+  },
+  "align.json": {
+   "status": "compared",
+   "numeric_leaves_compared": 586,
+   "only_in_release": 1,
+   "only_in_original": 18,
+   "mismatches_3dp": [],
+   "n_mismatches_3dp": 0,
+   "n_mismatches_non_MC": 0,
+   "string_differences": [
+    {
+     "key": "/spec",
+     "release": "align pre-registration (intensity / resolution alignment arms)",
+     "original": "align/PREREG.md"
+    }
+   ]
+  },
+  "task1/01_dose_response.json": {
+   "status": "compared",
+   "numeric_leaves_compared": 1339,
+   "only_in_release": 56,
+   "only_in_original": 56,
+   "mismatches_3dp": [
+    {
+     "key": "/points/F1_ink_neutral[1]/seed0/ece",
+     "release": 0.04983012525280297,
+     "original": 0.04941869434556167,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/points/F1_ink_neutral[1]/seed0_ci95/ece[0]",
+     "release": 0.029518671466211444,
+     "original": 0.029223106517902,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/points/F2_resolution[1]/sep_bacc",
+     "release": 0.5225409836065573,
+     "original": 0.5204918032786885,
+     "monte_carlo_leaf": true
+    },
+    {
+     "key": "/points/F2_resolution[3]/sep_bacc",
+     "release": 0.5584016393442623,
+     "original": 0.5573770491803278,
+     "monte_carlo_leaf": true
+    },
+    {
+     "key": "/points/F2_resolution[5]/sep_bacc",
+     "release": 0.7315573770491803,
+     "original": 0.7325819672131147,
+     "monte_carlo_leaf": true
+    },
+    {
+     "key": "/points/F3_blur[6]/seed0_ci95/auc[1]",
+     "release": 0.9634774563787185,
+     "original": 0.963583381006865,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/points/F4_intensity[1]/sep_bacc",
+     "release": 0.889344262295082,
+     "original": 0.8883196721311475,
+     "monte_carlo_leaf": true
+    },
+    {
+     "key": "/points/F5_guide_suppress[4]/ece_mean_seeds",
+     "release": 0.12006881779671866,
+     "original": 0.12053681001490565,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/points/F5_guide_suppress[6]/delta_bacc_mean_seeds",
+     "release": -0.1247997711670481,
+     "original": -0.12425629290617854,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/points/COMB[2]/sens_mean_seeds",
+     "release": 0.5730263157894737,
+     "original": 0.5736842105263158,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/points/COMB[5]/seed0/ece",
+     "release": 0.11990930600328047,
+     "original": 0.12238172681656981,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/points/COMB[5]/seed0_ci95/ece[0]",
+     "release": 0.08788484704663235,
+     "original": 0.08940249215709349,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/points/COMB[5]/seed0_ci95/ece[1]",
+     "release": 0.16770186096485795,
+     "original": 0.16909764507709868,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/points/COMB[5]/ece_mean_seeds",
+     "release": 0.13515688839673096,
+     "original": 0.13596479547285636,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/points/NC2_rotation[2]/sens_mean_seeds",
+     "release": 0.9460526315789475,
+     "original": 0.9467105263157896,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/points/NC2_rotation[2]/ece_mean_seeds",
+     "release": 0.047524179130034094,
+     "original": 0.04712071427902849,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/points/NC2_rotation[5]/bacc_mean_seeds",
+     "release": 0.9013729977116703,
+     "original": 0.9019164759725399,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/hypotheses/H4/F2_resolution/sep_a1/6",
+     "release": 0.5225409836065573,
+     "original": 0.5204918032786885,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/hypotheses/H4/F4_intensity/sep_a1/6",
+     "release": 0.889344262295082,
+     "original": 0.8883196721311475,
+     "monte_carlo_leaf": false
+    }
+   ],
+   "n_mismatches_3dp": 19,
+   "n_mismatches_non_MC": 15,
+   "string_differences": [
+    {
+     "key": "/config/classifier",
+     "release": "frozen ResNet-18 + StandardScaler + LR(balanced, lbfgs, tol 1e-8, max_iter 100000)",
+     "original": "frozen ResNet-18 + StandardScaler + LR(balanced, max_iter 2000)"
+    }
+   ]
+  },
+  "P8_h1_reanalysis.json": {
+   "status": "compared",
+   "numeric_leaves_compared": 145,
+   "only_in_release": 0,
+   "only_in_original": 0,
+   "mismatches_3dp": [
+    {
+     "key": "/a_within_ladder/F2_resolution/sep[1]",
+     "release": 0.5225409836065573,
+     "original": 0.5204918032786885,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/a_within_ladder/F2_resolution/sep[3]",
+     "release": 0.5584016393442623,
+     "original": 0.5573770491803278,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/a_within_ladder/F2_resolution/sep[5]",
+     "release": 0.7315573770491803,
+     "original": 0.7325819672131147,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/a_within_ladder/F4_intensity/sep[1]",
+     "release": 0.889344262295082,
+     "original": 0.8883196721311475,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/c2_refit_bootstrap/median",
+     "release": -0.8547623433863585,
+     "original": -0.8544063496326724,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/c2_refit_bootstrap/refit_convergence_warnings",
+     "release": 7,
+     "original": 9,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/convergence_warnings",
+     "release": 7,
+     "original": 9,
+     "monte_carlo_leaf": false
+    }
+   ],
+   "n_mismatches_3dp": 7,
+   "n_mismatches_non_MC": 7,
+   "string_differences": []
+  },
+  "P9_holm.json": {
+   "status": "compared",
+   "numeric_leaves_compared": 38,
+   "only_in_release": 0,
+   "only_in_original": 1,
+   "mismatches_3dp": [],
+   "n_mismatches_3dp": 0,
+   "n_mismatches_non_MC": 0,
+   "string_differences": [
+    {
+     "key": "/tests/T4/what",
+     "release": "align C-intensity minus baseline, SP_clean->ParkD bacc, paired (ParkD mapped to SP_clean luminance mean/SD; align_test.o",
+     "original": "align C-intensity minus baseline, SP_clean->ParkD bacc, paired (features: align/cache/resnet18_al_int_toSP.npz, read-onl"
+    }
+   ]
+  },
+  "step_E0.json": {
+   "status": "compared",
+   "numeric_leaves_compared": 208,
+   "only_in_release": 1,
+   "only_in_original": 0,
+   "mismatches_3dp": [],
+   "n_mismatches_3dp": 0,
+   "n_mismatches_non_MC": 0,
+   "string_differences": [
+    {
+     "key": "/rule",
+     "release": "the restore pre-registration Step E0",
+     "original": "PREREG.md Step E0"
+    },
+    {
+     "key": "/table[0]/cluster_id",
+     "release": "K0092",
+     "original": "K0168"
+    },
+    {
+     "key": "/table[1]/cluster_id",
+     "release": "K0101",
+     "original": "K0177"
+    },
+    {
+     "key": "/table[2]/cluster_id",
+     "release": "K0111",
+     "original": "K0187"
+    },
+    {
+     "key": "/table[8]/cluster_id",
+     "release": "K0093",
+     "original": "K0169"
+    },
+    {
+     "key": "/table[10]/cluster_id",
+     "release": "K0094",
+     "original": "K0170"
+    },
+    {
+     "key": "/table[11]/cluster_id",
+     "release": "K0095",
+     "original": "K0171"
+    },
+    {
+     "key": "/table[12]/cluster_id",
+     "release": "K0096",
+     "original": "K0172"
+    },
+    {
+     "key": "/table[13]/cluster_id",
+     "release": "K0097",
+     "original": "K0173"
+    },
+    {
+     "key": "/table[14]/cluster_id",
+     "release": "K0098",
+     "original": "K0174"
+    },
+    {
+     "key": "/table[15]/cluster_id",
+     "release": "K0099",
+     "original": "K0175"
+    },
+    {
+     "key": "/table[16]/cluster_id",
+     "release": "K0100",
+     "original": "K0176"
+    },
+    {
+     "key": "/table[17]/cluster_id",
+     "release": "K0102",
+     "original": "K0178"
+    },
+    {
+     "key": "/table[18]/cluster_id",
+     "release": "K0103",
+     "original": "K0179"
+    },
+    {
+     "key": "/table[19]/cluster_id",
+     "release": "K0104",
+     "original": "K0180"
+    },
+    {
+     "key": "/table[20]/cluster_id",
+     "release": "K0105",
+     "original": "K0181"
+    },
+    {
+     "key": "/table[21]/cluster_id",
+     "release": "K0106",
+     "original": "K0182"
+    },
+    {
+     "key": "/table[22]/cluster_id",
+     "release": "K0107",
+     "original": "K0183"
+    },
+    {
+     "key": "/table[23]/cluster_id",
+     "release": "K0108",
+     "original": "K0184"
+    },
+    {
+     "key": "/table[24]/cluster_id",
+     "release": "K0109",
+     "original": "K0185"
+    },
+    {
+     "key": "/table[25]/cluster_id",
+     "release": "K0110",
+     "original": "K0186"
+    },
+    {
+     "key": "/table[26]/cluster_id",
+     "release": "K0112",
+     "original": "K0188"
+    },
+    {
+     "key": "/table[27]/cluster_id",
+     "release": "K0113",
+     "original": "K0189"
+    },
+    {
+     "key": "/table[28]/cluster_id",
+     "release": "K0114",
+     "original": "K0190"
+    },
+    {
+     "key": "/table[29]/cluster_id",
+     "release": "K0115",
+     "original": "K0191"
+    },
+    {
+     "key": "/table[30]/cluster_id",
+     "release": "K0116",
+     "original": "K0192"
+    },
+    {
+     "key": "/table[31]/cluster_id",
+     "release": "K0117",
+     "original": "K0193"
+    },
+    {
+     "key": "/table[32]/cluster_id",
+     "release": "K0118",
+     "original": "K0194"
+    },
+    {
+     "key": "/table[33]/cluster_id",
+     "release": "K0119",
+     "original": "K0195"
+    },
+    {
+     "key": "/table[39]/cluster_id",
+     "release": "K0121",
+     "original": "K0197"
+    },
+    {
+     "key": "/table[57]/cluster_id",
+     "release": "K0120",
+     "original": "K0196"
+    }
+   ]
+  },
+  "step_E12.json": {
+   "status": "compared",
+   "numeric_leaves_compared": 750,
+   "only_in_release": 1,
+   "only_in_original": 0,
+   "mismatches_3dp": [
+    {
+     "key": "/E2/variants/distillation/variant_mean_bacc",
+     "release": 0.488235294117647,
+     "original": 0.48725490196078425,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/E2/variants/distillation/variant_mean_auc",
+     "release": 0.5403690888119954,
+     "original": 0.5411764705882353,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/E2/variants/distillation/effect_mean",
+     "release": -0.05490196078431372,
+     "original": -0.05588235294117646,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/E2/variants/distillation/effect_seed_SD",
+     "release": 0.12017971079208613,
+     "original": 0.12087528051727477,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/E2/variants/teacher_weighting/variant_seed0/ece",
+     "release": 0.2582743803367895,
+     "original": 0.2505752828483488,
+     "monte_carlo_leaf": false
+    }
+   ],
+   "n_mismatches_3dp": 5,
+   "n_mismatches_non_MC": 5,
+   "string_differences": [
+    {
+     "key": "/spec",
+     "release": "the restore pre-registration Step E (RECONSTRUCTION) + addendum",
+     "original": "PREREG.md Step E (RECONSTRUCTION) + addendum"
+    }
+   ]
+  },
+  "Q2_guide_source.json": {
+   "status": "compared",
+   "numeric_leaves_compared": 203,
+   "only_in_release": 0,
+   "only_in_original": 0,
+   "mismatches_3dp": [],
+   "n_mismatches_3dp": 0,
+   "n_mismatches_non_MC": 0,
+   "string_differences": [
+    {
+     "key": "/spec",
+     "release": "pre-registration Amendment 3, Q2",
+     "original": "PREREG.md Amendment 3, Q2"
+    }
+   ]
+  },
+  "Q3_faint_strokes.json": {
+   "status": "compared",
+   "numeric_leaves_compared": 843,
+   "only_in_release": 0,
+   "only_in_original": 0,
+   "mismatches_3dp": [],
+   "n_mismatches_3dp": 0,
+   "n_mismatches_non_MC": 0,
+   "string_differences": [
+    {
+     "key": "/spec",
+     "release": "pre-registration Amendment 3, Q3",
+     "original": "PREREG.md Amendment 3, Q3"
+    },
+    {
+     "key": "/per_image[0]/cluster",
+     "release": "K0122",
+     "original": "K0198"
+    },
+    {
+     "key": "/per_image[1]/cluster",
+     "release": "K0124",
+     "original": "K0200"
+    },
+    {
+     "key": "/per_image[2]/cluster",
+     "release": "K0126",
+     "original": "K0202"
+    },
+    {
+     "key": "/per_image[3]/cluster",
+     "release": "K0128",
+     "original": "K0204"
+    },
+    {
+     "key": "/per_image[4]/cluster",
+     "release": "K0130",
+     "original": "K0206"
+    },
+    {
+     "key": "/per_image[5]/cluster",
+     "release": "K0132",
+     "original": "K0208"
+    },
+    {
+     "key": "/per_image[6]/cluster",
+     "release": "K0134",
+     "original": "K0210"
+    },
+    {
+     "key": "/per_image[7]/cluster",
+     "release": "K0136",
+     "original": "K0212"
+    },
+    {
+     "key": "/per_image[8]/cluster",
+     "release": "K0138",
+     "original": "K0214"
+    },
+    {
+     "key": "/per_image[9]/cluster",
+     "release": "K0140",
+     "original": "K0216"
+    },
+    {
+     "key": "/per_image[10]/cluster",
+     "release": "K0142",
+     "original": "K0218"
+    },
+    {
+     "key": "/per_image[11]/cluster",
+     "release": "K0149",
+     "original": "K0225"
+    },
+    {
+     "key": "/per_image[12]/cluster",
+     "release": "K0149",
+     "original": "K0225"
+    },
+    {
+     "key": "/per_image[13]/cluster",
+     "release": "K0149",
+     "original": "K0225"
+    },
+    {
+     "key": "/per_image[14]/cluster",
+     "release": "K0149",
+     "original": "K0225"
+    },
+    {
+     "key": "/per_image[15]/cluster",
+     "release": "K0122",
+     "original": "K0198"
+    },
+    {
+     "key": "/per_image[16]/cluster",
+     "release": "K0122",
+     "original": "K0198"
+    },
+    {
+     "key": "/per_image[17]/cluster",
+     "release": "K0124",
+     "original": "K0200"
+    },
+    {
+     "key": "/per_image[18]/cluster",
+     "release": "K0124",
+     "original": "K0200"
+    },
+    {
+     "key": "/per_image[19]/cluster",
+     "release": "K0126",
+     "original": "K0202"
+    },
+    {
+     "key": "/per_image[20]/cluster",
+     "release": "K0126",
+     "original": "K0202"
+    },
+    {
+     "key": "/per_image[21]/cluster",
+     "release": "K0128",
+     "original": "K0204"
+    },
+    {
+     "key": "/per_image[22]/cluster",
+     "release": "K0128",
+     "original": "K0204"
+    },
+    {
+     "key": "/per_image[23]/cluster",
+     "release": "K0130",
+     "original": "K0206"
+    },
+    {
+     "key": "/per_image[24]/cluster",
+     "release": "K0130",
+     "original": "K0206"
+    },
+    {
+     "key": "/per_image[25]/cluster",
+     "release": "K0132",
+     "original": "K0208"
+    },
+    {
+     "key": "/per_image[26]/cluster",
+     "release": "K0132",
+     "original": "K0208"
+    },
+    {
+     "key": "/per_image[27]/cluster",
+     "release": "K0134",
+     "original": "K0210"
+    },
+    {
+     "key": "/per_image[28]/cluster",
+     "release": "K0134",
+     "original": "K0210"
+    },
+    {
+     "key": "/per_image[29]/cluster",
+     "release": "K0136",
+     "original": "K0212"
+    },
+    {
+     "key": "/per_image[30]/cluster",
+     "release": "K0136",
+     "original": "K0212"
+    },
+    {
+     "key": "/per_image[31]/cluster",
+     "release": "K0138",
+     "original": "K0214"
+    },
+    {
+     "key": "/per_image[32]/cluster",
+     "release": "K0138",
+     "original": "K0214"
+    },
+    {
+     "key": "/per_image[33]/cluster",
+     "release": "K0140",
+     "original": "K0216"
+    },
+    {
+     "key": "/per_image[34]/cluster",
+     "release": "K0140",
+     "original": "K0216"
+    },
+    {
+     "key": "/per_image[35]/cluster",
+     "release": "K0142",
+     "original": "K0218"
+    },
+    {
+     "key": "/per_image[36]/cluster",
+     "release": "K0142",
+     "original": "K0218"
+    },
+    {
+     "key": "/per_image[37]/cluster",
+     "release": "K0144",
+     "original": "K0220"
+    },
+    {
+     "key": "/per_image[38]/cluster",
+     "release": "K0144",
+     "original": "K0220"
+    },
+    {
+     "key": "/per_image[39]/cluster",
+     "release": "K0144",
+     "original": "K0220"
+    },
+    {
+     "key": "/per_image[40]/cluster",
+     "release": "K0149",
+     "original": "K0225"
+    },
+    {
+     "key": "/per_image[41]/cluster",
+     "release": "K0149",
+     "original": "K0225"
+    },
+    {
+     "key": "/per_image[42]/cluster",
+     "release": "K0149",
+     "original": "K0225"
+    },
+    {
+     "key": "/per_image[43]/cluster",
+     "release": "K0149",
+     "original": "K0225"
+    },
+    {
+     "key": "/per_image[44]/cluster",
+     "release": "K0149",
+     "original": "K0225"
+    },
+    {
+     "key": "/per_image[45]/cluster",
+     "release": "K0149",
+     "original": "K0225"
+    },
+    {
+     "key": "/per_image[46]/cluster",
+     "release": "K0149",
+     "original": "K0225"
+    },
+    {
+     "key": "/per_image[47]/cluster",
+     "release": "K0149",
+     "original": "K0225"
+    },
+    {
+     "key": "/per_image[48]/cluster",
+     "release": "K0149",
+     "original": "K0225"
+    }
+   ]
+  },
+  "Q5_figure_checks.json": {
+   "status": "compared",
+   "numeric_leaves_compared": 37,
+   "only_in_release": 0,
+   "only_in_original": 0,
+   "mismatches_3dp": [],
+   "n_mismatches_3dp": 0,
+   "n_mismatches_non_MC": 0,
+   "string_differences": [
+    {
+     "key": "/figures/Fig2_DO_NOT_SUBMIT_licence_unclear/sources/images/HandPD HC",
+     "release": "HandPD/SpiralControl/0068-1.jpg",
+     "original": "data/raw/HandPD/SpiralControl/0068-1.jpg"
+    },
+    {
+     "key": "/figures/Fig2_DO_NOT_SUBMIT_licence_unclear/sources/images/HandPD PD",
+     "release": "HandPD/SpiralPatients/0002-1.jpg",
+     "original": "data/raw/HandPD/SpiralPatients/0002-1.jpg"
+    },
+    {
+     "key": "/figures/Fig2_DO_NOT_SUBMIT_licence_unclear/sources/images/NewHandPD (NH_new) HC",
+     "release": "NH_healthy/HealthySpiral/sp1-H1.jpg",
+     "original": "data/raw/NH_healthy/HealthySpiral/sp1-H1.jpg"
+    },
+    {
+     "key": "/figures/Fig2_DO_NOT_SUBMIT_licence_unclear/sources/images/NewHandPD (NH_new) PD",
+     "release": "NH_patient/PatientSpiral/sp1-P24.jpg",
+     "original": "data/raw/NH_patient/PatientSpiral/sp1-P24.jpg"
+    },
+    {
+     "key": "/figures/Fig2_DO_NOT_SUBMIT_licence_unclear/sources/images/ParkD HC",
+     "release": "ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/healthy/V01HE01.png",
+     "original": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/healthy/V01HE01.png"
+    },
+    {
+     "key": "/figures/Fig2_DO_NOT_SUBMIT_licence_unclear/sources/images/ParkD PD",
+     "release": "ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/parkinson/V01PE01.png",
+     "original": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/parkinson/V01PE01.png"
+    }
+   ]
+  },
+  "paper_numbers.json": {
+   "status": "compared",
+   "numeric_leaves_compared": 567,
+   "only_in_release": 0,
+   "only_in_original": 293,
+   "mismatches_3dp": [
+    {
+     "key": "/entries[10]/auc",
+     "release": 0.861437908496732,
+     "original": 0.8615148019992309,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[26]/point",
+     "release": 0.5792042042042043,
+     "original": 0.5808933933933934,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[26]/CI[0]",
+     "release": 0.5420420420420421,
+     "original": 0.5433277027027027,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[26]/CI[1]",
+     "release": 0.6165540540540541,
+     "original": 0.6199324324324325,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[26]/p_perm_bacc",
+     "release": 0.026597340265973404,
+     "original": 0.0326967303269673,
+     "monte_carlo_leaf": true
+    },
+    {
+     "key": "/entries[73]/point",
+     "release": 0.5509803921568628,
+     "original": 0.6088235294117647,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[73]/seed_SD",
+     "release": 0.07156788133433863,
+     "original": 0.10318210213103539,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[73]/auc",
+     "release": 0.5913879277201077,
+     "original": 0.6347174163783159,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[73]/auc_seed_SD",
+     "release": 0.07817790756251755,
+     "original": 0.11100447774396385,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[73]/ensemble_bacc",
+     "release": 0.5392156862745098,
+     "original": 0.7058823529411764,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[73]/ensemble_bacc_CI[0]",
+     "release": 0.4649122807017544,
+     "original": 0.5588235294117647,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[73]/ensemble_bacc_CI[1]",
+     "release": 0.5975723622782446,
+     "original": 0.8241644034836253,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[73]/ensemble_auc",
+     "release": 0.699923106497501,
+     "original": 0.7106881968473664,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[73]/ensemble_auc_CI[0]",
+     "release": 0.5253213507625273,
+     "original": 0.5350798227787846,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[73]/ensemble_auc_CI[1]",
+     "release": 0.8400015378700499,
+     "original": 0.8523689128962184,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[74]/point",
+     "release": -0.009803921568627527,
+     "original": 0.1568627450980391,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[74]/CI[0]",
+     "release": -0.08772717049032833,
+     "original": 0.024803921568627475,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[74]/CI[1]",
+     "release": 0.05491830065359471,
+     "original": 0.2647247360482654,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[74]/d_auc",
+     "release": 0.0040369088811996745,
+     "original": 0.014801999231065066,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[74]/d_auc_CI[0]",
+     "release": -0.0867596782302665,
+     "original": -0.07283846872082163,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[74]/d_auc_CI[1]",
+     "release": 0.07531975678260511,
+     "original": 0.08529448816563649,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[81]/point",
+     "release": 0.47390589244851256,
+     "original": 0.4774671052631579,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[81]/seed_SD",
+     "release": 0.07960711441854407,
+     "original": 0.08117050851516187,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[81]/auc",
+     "release": 0.43110966104118986,
+     "original": 0.42928078518306634,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[81]/auc_seed_SD",
+     "release": 0.04924241759316882,
+     "original": 0.05037323788829071,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[81]/ensemble_bacc",
+     "release": 0.5513443935926774,
+     "original": 0.5491990846681922,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[81]/ensemble_bacc_CI[0]",
+     "release": 0.4864112557208238,
+     "original": 0.4871138443935927,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[81]/ensemble_bacc_CI[1]",
+     "release": 0.6122765303203661,
+     "original": 0.6095591390160182,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[81]/ensemble_auc",
+     "release": 0.3883724256292907,
+     "original": 0.38660254576659037,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[81]/ensemble_auc_CI[0]",
+     "release": 0.2746880363272311,
+     "original": 0.27327570795194506,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[81]/ensemble_auc_CI[1]",
+     "release": 0.5052640517734552,
+     "original": 0.5033636656178488,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[82]/point",
+     "release": 0.08767162471395884,
+     "original": 0.08552631578947367,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[82]/CI[1]",
+     "release": 0.1390267448512585,
+     "original": 0.1351544622425629,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[82]/d_auc",
+     "release": -0.12278318077803191,
+     "original": -0.12455306064073224,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[82]/d_auc_CI[0]",
+     "release": -0.17497407751716249,
+     "original": -0.1761244994279176,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/entries[82]/d_auc_CI[1]",
+     "release": -0.07175298555491996,
+     "original": -0.07307592605835248,
+     "monte_carlo_leaf": false
+    }
+   ],
+   "n_mismatches_3dp": 36,
+   "n_mismatches_non_MC": 35,
+   "string_differences": [
+    {
+     "key": "/spec",
+     "release": "canonical paper numbers",
+     "original": "10_FINAL_PROMPT Q1"
+    },
+    {
+     "key": "/entries[3]/quantity",
+     "release": "align C-intensity minus baseline, SP_clean->ParkD bacc, paired (ParkD mapped to SP_clean luminance mean/SD; align_test.o",
+     "original": "align C-intensity minus baseline, SP_clean->ParkD bacc, paired (features: align/cache/resnet18_al_int_toSP.npz, read-onl"
+    },
+    {
+     "key": "/entries[83]/definition",
+     "release": "point from the synthetic-shift ladders (synthetic_shift.py); CI = refit cluster bootstrap, 2000 draws (P8 c2; 9 Converge",
+     "original": "point from rebuild task1; CI = refit cluster bootstrap, 2000 draws (P8 c2; 9 ConvergenceWarnings, DEAD_ENDS 10)"
+    }
+   ]
+  },
+  "Q1_derived.json": {
+   "status": "compared",
+   "numeric_leaves_compared": 16,
+   "only_in_release": 0,
+   "only_in_original": 0,
+   "mismatches_3dp": [
+    {
+     "key": "/values/P7c/SP_clean->ParkD/DANN/auc/seed_SD",
+     "release": 0.07817790756251755,
+     "original": 0.11100447774396385,
+     "monte_carlo_leaf": false
+    },
+    {
+     "key": "/values/P7c/ParkD->SP_clean/DANN/auc/seed_SD",
+     "release": 0.04924241759316882,
+     "original": 0.05037323788829071,
+     "monte_carlo_leaf": false
+    }
+   ],
+   "n_mismatches_3dp": 2,
+   "n_mismatches_non_MC": 2,
+   "string_differences": []
+  }
+ }
+}

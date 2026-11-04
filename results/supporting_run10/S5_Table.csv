@@ -1,0 +1,59 @@
+source_json,ladder,role,level,separability_bacc,delta_bacc_seed0,within_ladder_rho
+P8_h1_reanalysis.json a_within_ladder/F1_ink_neutral,F1_ink_neutral,H1 acquisition ladder,0,0.5,0.0,-0.9642857142857145
+P8_h1_reanalysis.json a_within_ladder/F1_ink_neutral,F1_ink_neutral,H1 acquisition ladder,1,0.8012295081967213,0.0017162471395880674,-0.9642857142857145
+P8_h1_reanalysis.json a_within_ladder/F1_ink_neutral,F1_ink_neutral,H1 acquisition ladder,2,0.9426229508196722,-0.006864988558352381,-0.9642857142857145
+P8_h1_reanalysis.json a_within_ladder/F1_ink_neutral,F1_ink_neutral,H1 acquisition ladder,3,0.9825819672131147,-0.048126430205949644,-0.9642857142857145
+P8_h1_reanalysis.json a_within_ladder/F1_ink_neutral,F1_ink_neutral,H1 acquisition ladder,4,0.9897540983606556,-0.09482265446224258,-0.9642857142857145
+P8_h1_reanalysis.json a_within_ladder/F1_ink_neutral,F1_ink_neutral,H1 acquisition ladder,5,0.992827868852459,-0.16054061784897034,-0.9642857142857145
+P8_h1_reanalysis.json a_within_ladder/F1_ink_neutral,F1_ink_neutral,H1 acquisition ladder,6,0.9938524590163935,-0.1686927917620138,-0.9642857142857145
+P8_h1_reanalysis.json a_within_ladder/F2_resolution,F2_resolution,H1 acquisition ladder,0,0.5,0.0,0.6975119433036349
+P8_h1_reanalysis.json a_within_ladder/F2_resolution,F2_resolution,H1 acquisition ladder,1,0.5204918032786885,-0.0043621281464530925,0.6975119433036349
+P8_h1_reanalysis.json a_within_ladder/F2_resolution,F2_resolution,H1 acquisition ladder,2,0.5389344262295082,-0.0027173913043478937,0.6975119433036349
+P8_h1_reanalysis.json a_within_ladder/F2_resolution,F2_resolution,H1 acquisition ladder,3,0.5573770491803278,-0.0027173913043478937,0.6975119433036349
+P8_h1_reanalysis.json a_within_ladder/F2_resolution,F2_resolution,H1 acquisition ladder,4,0.6290983606557377,0.0,0.6975119433036349
+P8_h1_reanalysis.json a_within_ladder/F2_resolution,F2_resolution,H1 acquisition ladder,5,0.7325819672131147,0.006006864988558291,0.6975119433036349
+P8_h1_reanalysis.json a_within_ladder/F2_resolution,F2_resolution,H1 acquisition ladder,6,0.8217213114754098,0.006006864988558291,0.6975119433036349
+P8_h1_reanalysis.json a_within_ladder/F3_blur,F3_blur,H1 acquisition ladder,0,0.5,0.0,-0.991031208965115
+P8_h1_reanalysis.json a_within_ladder/F3_blur,F3_blur,H1 acquisition ladder,1,0.5870901639344261,-0.00328947368421062,-0.991031208965115
+P8_h1_reanalysis.json a_within_ladder/F3_blur,F3_blur,H1 acquisition ladder,2,0.8647540983606558,-0.005506292906178434,-0.991031208965115
+P8_h1_reanalysis.json a_within_ladder/F3_blur,F3_blur,H1 acquisition ladder,3,0.9702868852459017,-0.01701945080091538,-0.991031208965115
+P8_h1_reanalysis.json a_within_ladder/F3_blur,F3_blur,H1 acquisition ladder,4,0.9948770491803278,-0.025314645308924577,-0.991031208965115
+P8_h1_reanalysis.json a_within_ladder/F3_blur,F3_blur,H1 acquisition ladder,5,0.9959016393442623,-0.04676773455377581,-0.991031208965115
+P8_h1_reanalysis.json a_within_ladder/F3_blur,F3_blur,H1 acquisition ladder,6,0.9959016393442623,-0.05656464530892458,-0.991031208965115
+P8_h1_reanalysis.json a_within_ladder/F4_intensity,F4_intensity,H1 acquisition ladder,0,0.5,0.0,-0.991031208965115
+P8_h1_reanalysis.json a_within_ladder/F4_intensity,F4_intensity,H1 acquisition ladder,1,0.8883196721311475,-0.031464530892448606,-0.991031208965115
+P8_h1_reanalysis.json a_within_ladder/F4_intensity,F4_intensity,H1 acquisition ladder,2,0.966188524590164,-0.08481121281464532,-0.991031208965115
+P8_h1_reanalysis.json a_within_ladder/F4_intensity,F4_intensity,H1 acquisition ladder,3,0.9907786885245902,-0.1676201372997712,-0.991031208965115
+P8_h1_reanalysis.json a_within_ladder/F4_intensity,F4_intensity,H1 acquisition ladder,4,0.9989754098360656,-0.21424485125858128,-0.991031208965115
+P8_h1_reanalysis.json a_within_ladder/F4_intensity,F4_intensity,H1 acquisition ladder,5,1.0,-0.2504290617848971,-0.991031208965115
+P8_h1_reanalysis.json a_within_ladder/F4_intensity,F4_intensity,H1 acquisition ladder,6,1.0,-0.26358695652173914,-0.991031208965115
+P8_h1_reanalysis.json a_within_ladder/F5_guide_suppress,F5_guide_suppress,H1 acquisition ladder,0,0.5,0.0,-0.5714285714285715
+P8_h1_reanalysis.json a_within_ladder/F5_guide_suppress,F5_guide_suppress,H1 acquisition ladder,1,0.9108606557377049,-0.04748283752860416,-0.5714285714285715
+P8_h1_reanalysis.json a_within_ladder/F5_guide_suppress,F5_guide_suppress,H1 acquisition ladder,2,0.9579918032786885,-0.08473970251716245,-0.5714285714285715
+P8_h1_reanalysis.json a_within_ladder/F5_guide_suppress,F5_guide_suppress,H1 acquisition ladder,3,0.9815573770491803,-0.05999713958810071,-0.5714285714285715
+P8_h1_reanalysis.json a_within_ladder/F5_guide_suppress,F5_guide_suppress,H1 acquisition ladder,4,0.9938524590163935,-0.07880434782608692,-0.5714285714285715
+P8_h1_reanalysis.json a_within_ladder/F5_guide_suppress,F5_guide_suppress,H1 acquisition ladder,5,0.9948770491803278,-0.07601544622425638,-0.5714285714285715
+P8_h1_reanalysis.json a_within_ladder/F5_guide_suppress,F5_guide_suppress,H1 acquisition ladder,6,0.992827868852459,-0.12106693363844401,-0.5714285714285715
+P8_h1_reanalysis.json a_within_ladder/COMB,COMB,H1 acquisition ladder,0,0.5,0.0,-0.2364331218717302
+P8_h1_reanalysis.json a_within_ladder/COMB,COMB,H1 acquisition ladder,1,0.9754098360655737,-0.09796910755148747,-0.2364331218717302
+P8_h1_reanalysis.json a_within_ladder/COMB,COMB,H1 acquisition ladder,2,0.9989754098360656,-0.13358123569794045,-0.2364331218717302
+P8_h1_reanalysis.json a_within_ladder/COMB,COMB,H1 acquisition ladder,3,1.0,-0.0819508009153318,-0.2364331218717302
+P8_h1_reanalysis.json a_within_ladder/COMB,COMB,H1 acquisition ladder,4,1.0,-0.06700514874141872,-0.2364331218717302
+P8_h1_reanalysis.json a_within_ladder/COMB,COMB,H1 acquisition ladder,5,1.0,-0.10633581235697942,-0.2364331218717302
+P8_h1_reanalysis.json a_within_ladder/COMB,COMB,H1 acquisition ladder,6,1.0,-0.12614416475972545,-0.2364331218717302
+P8_h1_reanalysis.json a_within_ladder/NC1_brightness,NC1_brightness,negative control (not in the 42),0,0.5,0.0,-0.7142857142857144
+P8_h1_reanalysis.json a_within_ladder/NC1_brightness,NC1_brightness,negative control (not in the 42),1,0.6331967213114754,-0.0037900457665903664,-0.7142857142857144
+P8_h1_reanalysis.json a_within_ladder/NC1_brightness,NC1_brightness,negative control (not in the 42),2,0.7069672131147541,-0.0010011441647597152,-0.7142857142857144
+P8_h1_reanalysis.json a_within_ladder/NC1_brightness,NC1_brightness,negative control (not in the 42),3,0.7735655737704918,-0.004791189931350193,-0.7142857142857144
+P8_h1_reanalysis.json a_within_ladder/NC1_brightness,NC1_brightness,negative control (not in the 42),4,0.8350409836065573,-0.0004290617848969891,-0.7142857142857144
+P8_h1_reanalysis.json a_within_ladder/NC1_brightness,NC1_brightness,negative control (not in the 42),5,0.8883196721311475,-0.007508581235697975,-0.7142857142857144
+P8_h1_reanalysis.json a_within_ladder/NC1_brightness,NC1_brightness,negative control (not in the 42),6,0.9180327868852459,-0.0064359267734553915,-0.7142857142857144
+P8_h1_reanalysis.json a_within_ladder/NC2_rotation,NC2_rotation,negative control (not in the 42),0,0.5,0.0,-0.14285714285714288
+P8_h1_reanalysis.json a_within_ladder/NC2_rotation,NC2_rotation,negative control (not in the 42),1,0.8668032786885247,-0.0027173913043478937,-0.14285714285714288
+P8_h1_reanalysis.json a_within_ladder/NC2_rotation,NC2_rotation,negative control (not in the 42),2,0.9262295081967213,-0.0010011441647597152,-0.14285714285714288
+P8_h1_reanalysis.json a_within_ladder/NC2_rotation,NC2_rotation,negative control (not in the 42),3,0.9415983606557377,-0.00164473684210531,-0.14285714285714288
+P8_h1_reanalysis.json a_within_ladder/NC2_rotation,NC2_rotation,negative control (not in the 42),4,0.9497950819672131,-0.003861556064073235,-0.14285714285714288
+P8_h1_reanalysis.json a_within_ladder/NC2_rotation,NC2_rotation,negative control (not in the 42),5,0.9610655737704918,-0.008724256292906185,-0.14285714285714288
+P8_h1_reanalysis.json a_within_ladder/NC2_rotation,NC2_rotation,negative control (not in the 42),6,0.9682377049180328,0.002645881006865025,-0.14285714285714288
+P8_h1_reanalysis.json pooled_rho_42_point_estimate,pooled 42 points (6 H1 ladders),"c1 fixed-OOF CI [-0.886161215681949, -0.6980701131798018]; c2 refit CI [-0.9322212979959537, -0.667969732893493] (2000 draws, 9 ConvergenceWarnings)",,,,-0.8182819999413945
+P8_h1_reanalysis.json b_sign_count_6_ladders,sign count,"negative 5, positive 1, zero/undefined 0",,,,

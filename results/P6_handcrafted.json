@@ -1,0 +1,443 @@
+{
+ "spec": "PREREG.md P6",
+ "label": "descriptive",
+ "features": [
+  "ink_frac_in_bbox",
+  "stroke_width_2xmedianEDT",
+  "n_components_ge5px",
+  "skeleton_len_over_bbox_diag",
+  "radial_irregularity",
+  "hf_energy_frac"
+ ],
+ "input": "SP_clean draw render / ParkD bin render -> bbox_fit 512 -> ink = grey < 128",
+ "uncomputable_counts": {
+  "SP_clean": {
+   "ink_frac_in_bbox": 0,
+   "stroke_width_2xmedianEDT": 0,
+   "n_components_ge5px": 0,
+   "skeleton_len_over_bbox_diag": 0,
+   "radial_irregularity": 12,
+   "hf_energy_frac": 13
+  },
+  "ParkD": {
+   "ink_frac_in_bbox": 0,
+   "stroke_width_2xmedianEDT": 0,
+   "n_components_ge5px": 0,
+   "skeleton_len_over_bbox_diag": 0,
+   "radial_irregularity": 2,
+   "hf_energy_frac": 2
+  }
+ },
+ "imputation": "training-set median (training split within CV; training dataset in transfer)",
+ "within_SP_clean": {
+  "n": {
+   "images": 488,
+   "clusters": 122,
+   "PD_clusters": 76,
+   "HC_clusters": 46
+  },
+  "mean_bacc": 0.7279722222222222,
+  "seed_SD": 0.01314268447789471,
+  "per_seed": [
+   0.7388541666666667,
+   0.719375,
+   0.7156944444444444,
+   0.7207638888888889,
+   0.7451736111111111
+  ],
+  "seed0_oof": {
+   "bacc": 0.7404891304347826,
+   "auc": 0.8184353546910755,
+   "sens": 0.8125,
+   "spec": 0.6684782608695652,
+   "ece": 0.08796825159470059
+  },
+  "seed0_oof_CI": {
+   "bacc": [
+    0.6767716676201373,
+    0.8052792477116705
+   ],
+   "auc": [
+    0.7445272275457665,
+    0.8876054776887873
+   ],
+   "sens": [
+    0.7466282894736842,
+    0.8717927631578943
+   ],
+   "spec": [
+    0.5543478260869565,
+    0.782608695652174
+   ],
+   "ece": [
+    0.06398162463496823,
+    0.13311252021376385
+   ]
+  },
+  "seed_mean_pooled_oof": {
+   "bacc": 0.7293764302059497,
+   "auc": 0.8181636155606407
+  },
+  "seed_pooled_CI": {
+   "bacc": [
+    0.6668081378718536,
+    0.7917784610983981
+   ],
+   "auc": [
+    0.7466529605263158,
+    0.8843572118135011
+   ]
+  }
+ },
+ "within_ParkD": {
+  "n": {
+   "images": 102,
+   "clusters": 28,
+   "PD_clusters": 15,
+   "HC_clusters": 13
+  },
+  "mean_bacc": 0.5432698412698413,
+  "seed_SD": 0.05118322823058161,
+  "per_seed": [
+   0.5066666666666666,
+   0.5384126984126985,
+   0.5757142857142857,
+   0.4844444444444445,
+   0.6111111111111112
+  ],
+  "seed0_oof": {
+   "bacc": 0.4803921568627451,
+   "auc": 0.5105728565936178,
+   "sens": 0.4117647058823529,
+   "spec": 0.5490196078431373,
+   "ece": 0.1667318551745869
+  },
+  "seed0_oof_CI": {
+   "bacc": [
+    0.3730042016806723,
+    0.6048340874811463
+   ],
+   "auc": [
+    0.37037037037037035,
+    0.6695163398692812
+   ],
+   "sens": [
+    0.24444444444444444,
+    0.6
+   ],
+   "spec": [
+    0.43137254901960786,
+    0.717948717948718
+   ],
+   "ece": [
+    0.12073816413066489,
+    0.30474187277294107
+   ]
+  },
+  "seed_mean_pooled_oof": {
+   "bacc": 0.5156862745098039,
+   "auc": 0.5321030372933487
+  },
+  "seed_pooled_CI": {
+   "bacc": [
+    0.42898913951545536,
+    0.6270109890109892
+   ],
+   "auc": [
+    0.4158632692843219,
+    0.6663170533170533
+   ]
+  }
+ },
+ "SP_clean->ParkD": {
+  "n_train": {
+   "images": 488,
+   "clusters": 122,
+   "PD_clusters": 76,
+   "HC_clusters": 46
+  },
+  "n_test": {
+   "images": 102,
+   "clusters": 28,
+   "PD_clusters": 15,
+   "HC_clusters": 13
+  },
+  "point": {
+   "bacc": 0.5,
+   "auc": 0.447520184544406,
+   "sens": 0.8235294117647058,
+   "spec": 0.17647058823529416,
+   "ece": 0.39686979034762593
+  },
+  "CI": {
+   "bacc": [
+    0.40215428276573784,
+    0.591119658119658
+   ],
+   "auc": [
+    0.325233440787074,
+    0.580392156862745
+   ],
+   "sens": [
+    0.6507936507936508,
+    1.0
+   ],
+   "spec": [
+    0.07692307692307687,
+    0.24137931034482762
+   ],
+   "ece": [
+    0.3437064774465921,
+    0.4883610595730479
+   ]
+  },
+  "seed_SD": "n/a (deterministic: converged L2-LR, no random component)",
+  "label": "hand-crafted SP_clean draw -> ParkD bin",
+  "underpowered": false,
+  "permutation": {
+   "n_perm": 10000,
+   "bacc_obs": 0.5,
+   "auc_obs": 0.447520184544406,
+   "p_bacc": 1.0,
+   "p_auc": 0.47225277472252775,
+   "method": "cluster labels permuted across test clusters, scores fixed, two-sided |stat-0.5|"
+  },
+  "source_oof_threshold": {
+   "t": 0.5133069514429117,
+   "source_J": 0.5058638443935926,
+   "target": {
+    "bacc": 0.4901960784313726,
+    "sens": 0.803921568627451,
+    "spec": 0.17647058823529416
+   },
+   "CI": {
+    "bacc": [
+     0.39317293044073226,
+     0.5809798534798534
+    ],
+    "sens": [
+     0.6376811594202898,
+     0.9777777777777777
+    ],
+    "spec": [
+     0.07692307692307687,
+     0.24137931034482762
+    ]
+   }
+  },
+  "oracle_threshold": {
+   "label": "oracle, not a valid estimate",
+   "t": 0.12477451534861873,
+   "J": 0.07843137254901955,
+   "bacc": 0.5392156862745098,
+   "sens": 0.9803921568627451,
+   "spec": 0.0980392156862745
+  },
+  "reading": "neither reading rule fires"
+ },
+ "ParkD->SP_clean": {
+  "n_train": {
+   "images": 102,
+   "clusters": 28,
+   "PD_clusters": 15,
+   "HC_clusters": 13
+  },
+  "n_test": {
+   "images": 488,
+   "clusters": 122,
+   "PD_clusters": 76,
+   "HC_clusters": 46
+  },
+  "point": {
+   "bacc": 0.4163329519450801,
+   "auc": 0.33288043478260876,
+   "sens": 0.756578947368421,
+   "spec": 0.07608695652173914,
+   "ece": 0.2738068999144772
+  },
+  "CI": {
+   "bacc": [
+    0.37106335812356983,
+    0.46095716533180775
+   ],
+   "auc": [
+    0.2539768664187643,
+    0.41381176701945077
+   ],
+   "sens": [
+    0.6776315789473685,
+    0.8256578947368421
+   ],
+   "spec": [
+    0.02717391304347827,
+    0.13586956521739135
+   ],
+   "ece": [
+    0.22432706952439288,
+    0.337721334779195
+   ]
+  },
+  "seed_SD": "n/a (deterministic: converged L2-LR, no random component)",
+  "label": "hand-crafted ParkD bin -> SP_clean draw",
+  "underpowered": false,
+  "permutation": {
+   "n_perm": 10000,
+   "bacc_obs": 0.4163329519450801,
+   "auc_obs": 0.3328804347826087,
+   "p_bacc": 0.0014998500149985001,
+   "p_auc": 0.00029997000299970003,
+   "method": "cluster labels permuted across test clusters, scores fixed, two-sided |stat-0.5|"
+  },
+  "source_oof_threshold": {
+   "t": 0.6069284677212771,
+   "source_J": 0.11764705882352944,
+   "target": {
+    "bacc": 0.38801487414187646,
+    "sens": 0.618421052631579,
+    "spec": 0.15760869565217395
+   },
+   "CI": {
+    "bacc": [
+     0.33101222826086957,
+     0.4480138014874142
+    ],
+    "sens": [
+     0.5296052631578947,
+     0.7039473684210527
+    ],
+    "spec": [
+     0.08152173913043481,
+     0.24456521739130432
+    ]
+   }
+  },
+  "oracle_threshold": {
+   "label": "oracle, not a valid estimate",
+   "t": 0.34625285067104855,
+   "J": 0.031464530892448384,
+   "bacc": 0.5157322654462243,
+   "sens": 0.993421052631579,
+   "spec": 0.03804347826086951
+  },
+  "reading": "systematic inversion of the score ranking"
+ },
+ "vs_resnet18": {
+  "A3_SP_clean->ParkD": {
+   "bacc": 0.6372549019607843,
+   "auc": 0.6801230296039984,
+   "sens": 0.39215686274509803,
+   "spec": 0.8823529411764706,
+   "ece": 0.3227484309132777
+  },
+  "R3_ParkD->SP_clean": {
+   "bacc": 0.5106550343249429,
+   "auc": 0.622506078375286,
+   "sens": 0.9506578947368421,
+   "spec": 0.07065217391304346,
+   "ece": 0.33895473150902844
+  },
+  "hand_minus_A3": {
+   "bacc": {
+    "point": -0.13725490196078427,
+    "CI": [
+     -0.28144810555801275,
+     0.023539467068878807
+    ]
+   },
+   "auc": {
+    "point": -0.2326028450595924,
+    "CI": [
+     -0.41984113605220874,
+     -0.02309368191721128
+    ]
+   }
+  },
+  "hand_minus_R3": {
+   "bacc": {
+    "point": -0.09432208237986278,
+    "CI": [
+     -0.14666762013729973,
+     -0.045546696224256306
+    ]
+   },
+   "auc": {
+    "point": -0.2896256435926773,
+    "CI": [
+     -0.3844764552345537,
+     -0.19212381114130467
+    ]
+   }
+  }
+ },
+ "old_B5_within_SP_clean": {
+  "label": "includes site-specific guide features, not transferable",
+  "restore_reference": "restore/results/step_B.json B5 (0.816)",
+  "n": {
+   "images": 488,
+   "clusters": 122,
+   "PD_clusters": 76,
+   "HC_clusters": 46
+  },
+  "mean_bacc": 0.8161041666666666,
+  "seed_SD": 0.006296288849736825,
+  "per_seed": [
+   0.8163541666666665,
+   0.8191319444444444,
+   0.8246874999999999,
+   0.8085416666666667,
+   0.8118055555555556
+  ],
+  "seed0_oof": {
+   "bacc": 0.8183638443935927,
+   "auc": 0.8971324370709381,
+   "sens": 0.8486842105263158,
+   "spec": 0.7880434782608696,
+   "ece": 0.07304453446668983
+  },
+  "seed0_oof_CI": {
+   "bacc": [
+    0.7497836813501144,
+    0.8853779319221968
+   ],
+   "auc": [
+    0.8358262120995424,
+    0.9484964959954234
+   ],
+   "sens": [
+    0.7796052631578947,
+    0.9111842105263158
+   ],
+   "spec": [
+    0.6684782608695652,
+    0.8967391304347826
+   ],
+   "ece": [
+    0.053831069427506296,
+    0.11985078207569627
+   ]
+  },
+  "seed_mean_pooled_oof": {
+   "bacc": 0.8173197940503432,
+   "auc": 0.8975722254004577
+  },
+  "seed_pooled_CI": {
+   "bacc": [
+    0.7489530892448513,
+    0.8830381149885583
+   ],
+   "auc": [
+    0.8363047947654463,
+    0.948473433924485
+   ]
+  }
+ },
+ "solver": {
+  "solver": "lbfgs",
+  "C": 1.0,
+  "tol": 1e-08,
+  "max_iter": 100000,
+  "class_weight": "balanced unless stated"
+ },
+ "convergence_warnings": 0,
+ "device": "torch: cuda NVIDIA GeForce GTX 1650 Ti; sklearn: cpu"
+}

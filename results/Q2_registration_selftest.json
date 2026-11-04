@@ -1,0 +1,29 @@
+{
+ "image": "data/raw/HandPD/SpiralControl/0068-1.jpg",
+ "applied": {
+  "scale": 1.04,
+  "rot_deg": 4,
+  "dy": 13,
+  "dx": -21
+ },
+ "recovered": {
+  "scale": 0.96,
+  "rot_deg": -4,
+  "dy": -11,
+  "dx": 21,
+  "overlap": 6727
+ },
+ "IoU_after_registration": 0.7853140322204063,
+ "IoU_before_registration": 0.029239393553318893,
+ "mask_pixels": 7762,
+ "note": "exact inverse is scale 1/1.04 = 0.9615 (grid step 0.02), rotation -4 deg; residual IoU loss from nearest-neighbour resampling and the scale grid",
+ "solver": {
+  "solver": "lbfgs",
+  "C": 1.0,
+  "tol": 1e-08,
+  "max_iter": 100000,
+  "class_weight": "balanced unless stated"
+ },
+ "convergence_warnings": 0,
+ "device": "torch: cuda NVIDIA GeForce GTX 1650 Ti; sklearn: cpu"
+}

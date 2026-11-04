@@ -1,8 +1,18 @@
 {
-  "title": "to be filled",
+  "title": "Code for: Cross-site evaluation of spiral-drawing classifiers for Parkinson's disease: a pre-specified case study with a class-correlated signal in the printed guide region",
   "creators": [
-    {"name": "Perumbala, Pradyumna"},
-    {"name": "Narasimhan, K."}
+    {
+      "name": "Perumbala, Pradyumna",
+      "affiliation": "SASTRA Deemed to be University"
+    },
+    {
+      "name": "Jaganathan, Saravana Kumar",
+      "affiliation": "University of Leicester"
+    },
+    {
+      "name": "Kumaravelu, Narasimhan",
+      "affiliation": "SASTRA Deemed to be University"
+    }
   ],
   "doi": "",
   "license": "MIT",

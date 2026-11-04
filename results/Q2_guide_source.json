@@ -1,0 +1,379 @@
+{
+ "spec": "PREREG.md Amendment 3, Q2",
+ "label": "descriptive (Amendment 3, Q2); not in the Holm family",
+ "n": {
+  "images": 488,
+  "clusters": 122,
+  "PD_clusters": 76,
+  "HC_clusters": 46
+ },
+ "features": [
+  "centroid_x_frac",
+  "centroid_y_frac",
+  "bbox_w_frac",
+  "bbox_h_frac",
+  "bbox_aspect_w_over_h",
+  "density_count_over_bbox_area",
+  "orientation_deg",
+  "width_px",
+  "height_px",
+  "stroke_width_2x_median_EDT"
+ ],
+ "undefined_counts": {
+  "centroid_x_frac": 0,
+  "centroid_y_frac": 0,
+  "bbox_w_frac": 0,
+  "bbox_h_frac": 0,
+  "bbox_aspect_w_over_h": 0,
+  "density_count_over_bbox_area": 0,
+  "orientation_deg": 0,
+  "width_px": 0,
+  "height_px": 0,
+  "stroke_width_2x_median_EDT": 0
+ },
+ "a_geometry": {
+  "within_SP_clean": {
+   "mean_bacc_locked_def": 0.7879166666666666,
+   "seed_SD": 0.00826633221349647,
+   "per_seed": [
+    0.7796180555555555,
+    0.7883333333333333,
+    0.7804513888888888,
+    0.7995138888888889,
+    0.7916666666666667
+   ],
+   "seed_mean_pooled_oof": {
+    "bacc": 0.7876573226544622,
+    "auc": 0.8694472254004577
+   },
+   "seed_pooled_CI": {
+    "bacc": [
+     0.7300457665903889,
+     0.8430706521739129
+    ],
+    "auc": [
+     0.816072386298627,
+     0.9152261513157894
+    ]
+   }
+  },
+  "standardised_coefficients_all_data": {
+   "centroid_x_frac": 0.18836814352206413,
+   "centroid_y_frac": -0.30471790886050154,
+   "bbox_w_frac": 0.18337197754822335,
+   "bbox_h_frac": -0.0893013734010437,
+   "bbox_aspect_w_over_h": 0.2686329001040056,
+   "density_count_over_bbox_area": 1.2732752619634267,
+   "orientation_deg": 0.14663386175337367,
+   "width_px": 1.223597992372144,
+   "height_px": 0.9893752578395946,
+   "stroke_width_2x_median_EDT": -0.6400169441538174
+  },
+  "class_medians": {
+   "centroid_x_frac": {
+    "HC": 0.5359237364841671,
+    "PD": 0.5363389811615648
+   },
+   "centroid_y_frac": {
+    "HC": 0.48745736331043626,
+    "PD": 0.4856525441380133
+   },
+   "bbox_w_frac": {
+    "HC": 0.9390786173519853,
+    "PD": 0.931999016171678
+   },
+   "bbox_h_frac": {
+    "HC": 0.945967508613812,
+    "PD": 0.9326080380475426
+   },
+   "bbox_aspect_w_over_h": {
+    "HC": 0.9983986933132305,
+    "PD": 1.0221521205748334
+   },
+   "density_count_over_bbox_area": {
+    "HC": 0.04468215875299446,
+    "PD": 0.05627744553457924
+   },
+   "orientation_deg": {
+    "HC": 54.50906832486662,
+    "PD": 51.16700410915216
+   },
+   "width_px": {
+    "HC": 675.0,
+    "PD": 694.0
+   },
+   "height_px": {
+    "HC": 668.0,
+    "PD": 682.0
+   },
+   "stroke_width_2x_median_EDT": {
+    "HC": 4.0,
+    "PD": 4.0
+   }
+  },
+  "verdict_line": "If geometry-only balanced accuracy has a seed-pooled CI lower bound > 0.60, scan geometry carries class information in SP_clean, and the guide-region signal is at least partly an acquisition confound.",
+  "lower_bound": 0.7300457665903889,
+  "verdict": "scan geometry carries class information in SP_clean; the guide-region signal is at least partly an acquisition confound"
+ },
+ "a2_geometry_within_HandPD_only": {
+  "label": "descriptive extra (Amendment 3)",
+  "n": {
+   "images": 368,
+   "clusters": 92,
+   "PD_clusters": 74,
+   "HC_clusters": 18
+  },
+  "within": {
+   "mean_bacc_locked_def": 0.8115714285714285,
+   "seed_SD": 0.008144284196868643,
+   "per_seed": [
+    0.8043452380952381,
+    0.8070833333333333,
+    0.8077380952380953,
+    0.8139880952380952,
+    0.8247023809523808
+   ],
+   "seed_mean_pooled_oof": {
+    "bacc": 0.8111861861861861,
+    "auc": 0.8886261261261261
+   },
+   "seed_pooled_CI": {
+    "bacc": [
+     0.7468459084084085,
+     0.8693459084084084
+    ],
+    "auc": [
+     0.8158307526276277,
+     0.9450354260510508
+    ]
+   }
+  },
+  "standardised_coefficients_all_data": {
+   "centroid_x_frac": 0.3422610043089974,
+   "centroid_y_frac": -0.20650117706903504,
+   "bbox_w_frac": -0.08370849453950253,
+   "bbox_h_frac": -0.898121252874746,
+   "bbox_aspect_w_over_h": -0.16581611431442086,
+   "density_count_over_bbox_area": 1.7332810935875995,
+   "orientation_deg": -0.03262392100279717,
+   "width_px": 0.3763492948550329,
+   "height_px": 1.1401969893752066,
+   "stroke_width_2x_median_EDT": -0.17885076230644673
+  }
+ },
+ "b_registered_occlusion": {
+  "label": "descriptive (Amendment 3, Q2); not in the Holm family",
+  "search": {
+   "scales": [
+    0.9,
+    0.92,
+    0.94,
+    0.96,
+    0.98,
+    1.0,
+    1.02,
+    1.04,
+    1.06,
+    1.08,
+    1.1
+   ],
+   "rotations_deg": [
+    -6,
+    -4,
+    -2,
+    0,
+    2,
+    4,
+    6
+   ],
+   "translation": "FFT cross-correlation, zero-padded to 1024 (linear)"
+  },
+  "references": {
+   "HandPD": {
+    "index": 0,
+    "file": "data/raw/HandPD/SpiralControl/0068-1.jpg"
+   },
+   "NewHandPD": {
+    "index": 368,
+    "file": "data/raw/NH_healthy/HealthySpiral/sp1-H1.jpg"
+   }
+  },
+  "HandPD_IoU": {
+   "n": 368,
+   "min": 0.11707113359008862,
+   "q25": 0.3701507864928077,
+   "median": 0.48442432805959945,
+   "q75": 0.5638828908170416,
+   "max": 0.6774545206786128,
+   "guide_pixels": 10954
+  },
+  "HandPD_chosen_params": {
+   "scale_counts": {
+    "0.9": 0,
+    "0.92": 0,
+    "0.94": 0,
+    "0.96": 4,
+    "0.98": 29,
+    "1.0": 137,
+    "1.02": 114,
+    "1.04": 43,
+    "1.06": 24,
+    "1.08": 8,
+    "1.1": 9
+   },
+   "rot_counts": {
+    "-6": 19,
+    "-4": 66,
+    "-2": 93,
+    "0": 144,
+    "2": 38,
+    "4": 5,
+    "6": 3
+   }
+  },
+  "NewHandPD_IoU": {
+   "n": 120,
+   "min": 0.16277408756517392,
+   "q25": 0.32522365940391723,
+   "median": 0.3973710462981209,
+   "q75": 0.46261648705044406,
+   "max": 0.6185981855428738,
+   "guide_pixels": 9900
+  },
+  "NewHandPD_chosen_params": {
+   "scale_counts": {
+    "0.9": 0,
+    "0.92": 0,
+    "0.94": 0,
+    "0.96": 0,
+    "0.98": 1,
+    "1.0": 19,
+    "1.02": 47,
+    "1.04": 28,
+    "1.06": 21,
+    "1.08": 2,
+    "1.1": 2
+   },
+   "rot_counts": {
+    "-6": 3,
+    "-4": 6,
+    "-2": 16,
+    "0": 41,
+    "2": 30,
+    "4": 20,
+    "6": 4
+   }
+  },
+  "registration_check": "registration failed",
+  "result": "registration failed; (b) stopped as pre-registered",
+  "verdict_line": "If occlusion fraction alone has seed-pooled AUROC CI lower bound > 0.60, occlusion of the guide by the drawn path is a carrier of the guide-region signal.",
+  "verdict": "not evaluated (registration failed)"
+ },
+ "c_combined": {
+  "label": "descriptive (Amendment 3, Q2c)",
+  "geometry_plus_occlusion": "not computed: registration failed, so (c) uses geometry only (pre-registered)",
+  "templ_cnn": {
+   "mean_bacc_locked_def": 0.8361319444444444,
+   "seed_SD": 0.008483016234159405,
+   "per_seed": [
+    0.8257638888888887,
+    0.8458333333333332,
+    0.8304861111111113,
+    0.8434375,
+    0.8351388888888888
+   ],
+   "seed_mean_pooled_oof": {
+    "bacc": 0.8366847826086957,
+    "auc": 0.9116615417620137
+   },
+   "seed_pooled_CI": {
+    "bacc": [
+     0.7888887299771168,
+     0.885098326659039
+    ],
+    "auc": [
+     0.8698158609839818,
+     0.9499919103975971
+    ]
+   }
+  },
+  "templ_cnn_plus_geometry": {
+   "mean_bacc_locked_def": 0.8375069444444444,
+   "seed_SD": 0.008861938310397135,
+   "per_seed": [
+    0.8227083333333333,
+    0.8410416666666667,
+    0.8393750000000001,
+    0.8463888888888889,
+    0.8380208333333332
+   ],
+   "seed_mean_pooled_oof": {
+    "bacc": 0.8382008009153317,
+    "auc": 0.9149885583524027
+   },
+   "seed_pooled_CI": {
+    "bacc": [
+     0.7893013443935927,
+     0.8860025743707093
+    ],
+    "auc": [
+     0.8746689073226545,
+     0.952763694221968
+    ]
+   }
+  },
+  "paired_templ_plus_geometry_minus_templ": {
+   "point_seed_mean": {
+    "d_bacc": 0.0015160183066361466,
+    "d_auc": 0.003327016590388987
+   },
+   "seed_pooled_CI": {
+    "d_bacc": [
+     -0.005677917620137274,
+     0.00913937356979408
+    ],
+    "d_auc": [
+     -0.0008620566361556564,
+     0.007851875357551472
+    ]
+   },
+   "seed0_paired": {
+    "bacc": {
+     "point": -0.002788901601830651,
+     "CI": [
+      -0.015374713958810071,
+      0.010297482837528626
+     ]
+    },
+    "auc": {
+     "point": 0.0020469822654461955,
+     "CI": [
+      -0.0028429812643020135,
+      0.0070978439645310205
+     ]
+    }
+   },
+   "per_seed_d_bacc": [
+    -0.002788901601830651,
+    -0.004934210526315819,
+    0.009296338672768911,
+    0.003289473684210509,
+    0.0027173913043477826
+   ]
+  },
+  "reading": "no detectable change (seed-pooled CI of delta bacc includes 0)",
+  "check_templ_reproduces_P3": {
+   "this_run": 0.8366847826086957,
+   "P3": 0.8366847826086957
+  }
+ },
+ "solver": {
+  "solver": "lbfgs",
+  "C": 1.0,
+  "tol": 1e-08,
+  "max_iter": 100000,
+  "class_weight": "balanced unless stated"
+ },
+ "convergence_warnings": 0,
+ "device": "torch: cuda NVIDIA GeForce GTX 1650 Ti; sklearn: cpu"
+}

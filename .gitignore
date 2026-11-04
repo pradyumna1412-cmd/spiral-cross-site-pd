@@ -11,7 +11,9 @@ DATA/
 *.pt
 *.h5
 cache/
-results/
+results/figures/
+figures_paper/
+supporting/
 .venv/
 venv/
 __pycache__/

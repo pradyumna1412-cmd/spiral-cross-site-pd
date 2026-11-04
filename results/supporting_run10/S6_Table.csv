@@ -1,0 +1,33 @@
+section,dataset,source_json,n_images,n_clusters,n_PD_clusters,n_HC_clusters,w_median,w_IQR_lo,w_IQR_hi,h_median,h_IQR_lo,h_IQR_hi,lum_mean_median,lum_mean_IQR_lo,lum_mean_IQR_hi,lum_sd_median,lum_sd_IQR_lo,lum_sd_IQR_hi,dark_frac_median,dark_frac_IQR_lo,dark_frac_IQR_hi,blue_ink_frac_median,blue_ink_frac_IQR_lo,blue_ink_frac_IQR_hi,neutral_dark_frac_median,neutral_dark_frac_IQR_lo,neutral_dark_frac_IQR_hi,stroke_width_median,stroke_width_IQR_lo,stroke_width_IQR_hi,dark_frac_HC_median,dark_frac_PD_median,code,label,images
+datasets,HandPD,P1_characterisation.json datasets/HandPD,368,92,74,18,690.0,680.75,701.25,680.0,670.0,692.0,215.724878367396,212.18801618909123,218.26583589694894,53.15278824497087,51.25079679581926,55.25462674839659,0.10536931786352546,0.09998566987202213,0.11432860049118719,0.050979478450396694,0.04522640732429335,0.06201278627745534,0.04765769377152235,0.04172416386967521,0.052892714035977055,5.656854249492381,4.47213595499958,6.0,0.10823032708883287,0.10403438159043789,,,
+datasets,NH_ddp,P1_characterisation.json datasets/NH_ddp,244,61,26,35,678.0,675.0,694.5,675.0,664.0,689.25,218.67018671407536,213.97399254132273,235.67267890897074,51.171228269263906,47.41995180440328,53.52134423667978,0.09902700297334649,0.07902874888121626,0.109168418434186,0.04448596195608565,0.01323655337605345,0.059141124088759725,0.044437891822474415,0.03619888957983275,0.051685756509327524,5.656854249492381,4.47213595499958,6.0,0.0834541609842923,0.10391718004782992,,,
+datasets,NH_new,P1_characterisation.json datasets/NH_new,120,30,2,28,675.0,675.0,675.0,669.0,659.0,683.0,235.74219471808843,219.57085075654177,239.42520237844047,47.40369969121866,39.65295830716454,50.25905779043735,0.0786953637319075,0.05895421554810531,0.09537242246521004,0.013098198114320118,0.005993210139735216,0.041281209692464266,0.041047920181401645,0.031196633754625468,0.052063308061236935,4.47213595499958,4.0,5.656854249492381,0.0738510693401771,0.09888510593769956,,,
+datasets,ParkD,P1_characterisation.json datasets/ParkD,102,28,15,13,256.0,256.0,256.0,256.0,256.0,256.0,230.69788381195067,228.55876683807372,232.18790248870852,21.369875761627014,17.846674188072946,24.959692566683653,0.024078369140625,0.01023101806640625,0.035303057373517965,0.0,0.0,0.0,0.02361297607421875,0.010189056396484375,0.03478240966796875,2.0,2.0,2.0,0.0222015380859375,0.025726318359375,,,
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V01HE,HC,3
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V01PE,PD,3
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V02HE,HC,3
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V02PE,PD,3
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V03HE,HC,3
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V03PE,PD,9
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V04HE,HC,3
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V04PE,PD,3
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V05HE,HC,3
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V05PE,PD,3
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V06HE,HC,3
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V06PE,PD,3
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V07HE,HC,3
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V07PE,PD,3
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V08HE,HC,3
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V08PE,PD,3
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V09HE,HC,3
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V09PE,PD,3
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V10HE,HC,3
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V10PE,PD,3
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V11HE,HC,3
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V11PE,PD,3
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V12HE,HC,3
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V12PE,PD,3
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V13PE,PD,3
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V14PE,PD,3
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V15PE,PD,3
+ParkD codes,ParkD,P1_characterisation.json ParkD_codes,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,V55HE,HC,15

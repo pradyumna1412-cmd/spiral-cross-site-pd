@@ -1,0 +1,147 @@
+{
+ "checks": {
+  "Fig5_scores_reproduce_P2": {
+   "bacc": 0.6372549019607843,
+   "P2_bacc": 0.6372549019607843,
+   "auc": 0.6632064590542098,
+   "P2_auc": 0.6632064590542098,
+   "equal": true
+  }
+ },
+ "figures": {
+  "Fig2_DO_NOT_SUBMIT_licence_unclear": {
+   "sources": {
+    "images": {
+     "HandPD HC": "data/raw/HandPD/SpiralControl/0068-1.jpg",
+     "HandPD PD": "data/raw/HandPD/SpiralPatients/0002-1.jpg",
+     "NewHandPD (NH_new) HC": "data/raw/NH_healthy/HealthySpiral/sp1-H1.jpg",
+     "NewHandPD (NH_new) PD": "data/raw/NH_patient/PatientSpiral/sp1-P24.jpg",
+     "ParkD HC": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/healthy/V01HE01.png",
+     "ParkD PD": "data/raw/ParkD_mirror/Parkinsons_image_classification-master/data/spiral/testing/parkinson/V01PE01.png"
+    },
+    "rule": "first HC and first PD image by sorted file name in each set; masks are the locked masks (pc.render, pp.binr)",
+    "licence": "LICENSES_FOUND.md / results/Q4_licences.json: no licence allowing CC BY republication was found"
+   },
+   "size_MB": 7.28,
+   "pixels": [
+    2982,
+    4438
+   ],
+   "dpi": [
+    400,
+    400
+   ]
+  },
+  "Fig3": {
+   "sources": {
+    "file": "results/P2_transfer.json",
+    "keys": "cells/<cell>/point/bacc, point/auc, n_test/PD_clusters, n_test/HC_clusters, underpowered (hatched)"
+   },
+   "size_MB": 0.79,
+   "pixels": [
+    2872,
+    1599
+   ],
+   "dpi": [
+    400,
+    400
+   ]
+  },
+  "Fig4": {
+   "sources": {
+    "files": [
+     "results/P2_transfer.json cells/<dir>/point, CI",
+     "results/P7a_vit.json transfer/<dir>/point, CI",
+     "results/P7b_finetune.json directions/<dir>/<arm>/mean_bacc, seed_SD_bacc, mean_auc, seed_SD_auc, seed_averaged_scores",
+     "results/P7c_dann.json directions/<dir>/<arm>/mean_bacc, seed_SD_bacc, mean_auc, per_seed (AUROC SD = results/Q1_derived.json), seed_averaged_scores",
+     "results/P6_handcrafted.json <dir>/point, CI"
+    ]
+   },
+   "size_MB": 0.36,
+   "pixels": [
+    2971,
+    1829
+   ],
+   "dpi": [
+    400,
+    400
+   ]
+  },
+  "Fig5": {
+   "sources": {
+    "scores": "deterministic pc.transfer(SP_clean rgb -> ParkD rgb), checked against results/P2_transfer.json cells/SP_clean->ParkD/point (results/Q5_figure_checks.json)",
+    "thresholds": "results/P2_transfer.json cells/SP_clean->ParkD/source_oof_threshold/t, oracle_threshold/t"
+   },
+   "size_MB": 0.23,
+   "pixels": [
+    2932,
+    1181
+   ],
+   "dpi": [
+    400,
+    400
+   ]
+  },
+  "Fig6": {
+   "sources": {
+    "A": "results/P3_seedpooled.json decomposition/{rgb,draw,templ}/seed_mean_pooled_oof/bacc, seed_pooled_CI/bacc; results/P7a_vit.json within/SP_clean_{rgb,draw,templ}/same keys",
+    "B": "results/P5_guide_region.json arms/A0..A4/point/bacc, CI/bacc"
+   },
+   "size_MB": 0.27,
+   "pixels": [
+    3008,
+    1256
+   ],
+   "dpi": [
+    400,
+    400
+   ]
+  },
+  "Fig7": {
+   "sources": {
+    "nulls": "results/P4_separability.json c_null_references/{SP_clean_halves_draw,ParkD_halves_bin}/per_split, site_permutation_SPclean_draw_vs_ParkD_bin/values",
+    "observed": "results/P4_separability.json a_SPclean_draw_vs_ParkD_bin/{all,controls_only}, b_HandPD_HC_vs_NH_new_HC_draw: seed_mean_pooled_oof_bacc, seed_pooled_CI"
+   },
+   "size_MB": 0.27,
+   "pixels": [
+    2942,
+    1181
+   ],
+   "dpi": [
+    400,
+    400
+   ]
+  },
+  "S1_Fig": {
+   "sources": {
+    "file": "figures/S_examples.png (P1)",
+    "note": "converted without resampling; 880x3960 px tagged 400 ppi"
+   },
+   "size_MB": 1.9,
+   "pixels": [
+    880,
+    3960
+   ],
+   "dpi": [
+    400,
+    400
+   ]
+  },
+  "S2_Fig": {
+   "sources": {
+    "file": "results/P8_h1_reanalysis.json",
+    "keys": "a_within_ladder/<ladder>/sep, delta_bacc_seed0, rho, role; point colour = shift level 0-6"
+   },
+   "size_MB": 0.41,
+   "pixels": [
+    2966,
+    1695
+   ],
+   "dpi": [
+    400,
+    400
+   ]
+  }
+ },
+ "convergence_warnings": 0
+}

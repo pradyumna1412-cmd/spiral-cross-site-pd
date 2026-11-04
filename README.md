@@ -15,7 +15,7 @@ Every split, bootstrap and permutation groups images by **identity cluster**. An
 - the frozen LUPI arms;
 - the Holm-corrected confirmatory tests.
 
-No data, images, feature caches or model weights are included.
+No data, images, feature caches or model weights are included. `results/` holds derived results only (JSON and CSV), including `clusters.csv`, which lists dataset file names, hashes, cluster IDs and labels. Its paths are from the original run, so run `gate.py` first: it rewrites `clusters.csv` relative to your `DATA_DIR`.
 
 ## Data sources
 
@@ -24,15 +24,25 @@ Download the archives yourself and extract them under one folder, `DATA_DIR`.
 | Dataset | Download page / URL |
 |---|---|
 | HandPD spirals | https://wwwp.fc.unesp.br/~papa/pub/datasets/Handpd/ (archive `Spiral_HandPD.zip`) |
-| NewHandPD spirals (healthy, patients) | same page: `NewHealthy/HealthySpiral.zip` and `NewPatients/PatientSpiral.zip` under https://wwwp.fc.unesp.br/~papa/pub/datasets/Handpd/ |
-| NewHandPD metadata and signals (`NewSpiral.csv`, `HealthySignal.zip`, `PatientSignal.zip`; only for the LUPI scripts) | URL: to be filled by authors |
-| ParkD (spiral drawings; GitHub mirror used here) | https://codeload.github.com/gina-santana/Parkinsons_image_classification/zip/refs/heads/master |
+| NewHandPD spirals (healthy, patients) | https://wwwp.fc.unesp.br/~papa/pub/datasets/Handpd/ (archives `NewHealthy/HealthySpiral.zip` and `NewPatients/PatientSpiral.zip`). The metadata and signal files used only by the LUPI scripts (`NewSpiral.csv`, `HealthySignal.zip`, `PatientSignal.zip`) are distributed on the same page. |
+| ParkD | Parkinson's Drawings dataset on Kaggle, https://www.kaggle.com/kmader/parkinsons-drawings. The reported run read the same images from a GitHub copy of that dataset (archive SHA-256 below). |
 
 SHA-256 of the archives used for the reported run:
 - `Spiral_HandPD.zip`: d330ae3dbc1ac80ffa1e05b61f11253f6ea52cf50cbfbf27f5411a87f8e6d42b
 - `HealthySpiral.zip`: ac7241e940ce26063980e24b74c961b7140d24f7cda924f39b49711733c80b50
 - `PatientSpiral.zip`: 894f725fe1d558606bbe08c98d2bce412c9f8db55b9a1a902ce49c1f11534f1a
 - ParkD mirror zip: aa0f4231e4fd179b6a829ee8799d0cedbd261f1cc67aea3109a5713fa8a53420
+
+## Names used in the paper
+
+The code and the JSON keys use internal names. The paper uses these:
+
+| Code | Paper |
+|---|---|
+| `SP_clean` | SP (pooled São Paulo, de-duplicated) |
+| `NH_ddp` | NH |
+| `NH_new` | NH-unique |
+| `HandPD_unseen` | HandPD-unseen |
 
 ## Expected folder layout
 
@@ -72,24 +82,24 @@ Run every command from `src/`.
 |---|---|---|
 | Integrity gate, identity clusters (run first) | `python gate.py` | `results/gate.json`, `results/clusters.csv` |
 | Anchor values (reproduction check) | `python p0_reproduce.py` | `results/P0_reproduce.json` |
-| Table 1, dataset characterisation; Fig. S examples | `python characterise.py` | `results/P1_characterisation.json`, `results/figures/S_examples.png` |
-| Table 2, transfer matrix | `python transfer_matrix.py` | `results/P2_transfer.json` |
+| Dataset characterisation; example masks | `python characterise.py` | `results/P1_characterisation.json`, `results/figures/S_examples.png` |
+| Transfer matrix | `python transfer_matrix.py` | `results/P2_transfer.json` |
 | Within-site and decomposition CIs (seed-pooled) | `python seed_pooled.py` | `results/P3_seedpooled.json` |
 | Separability and null references | `python separability.py` | `results/P4_separability.json` |
-| Table 3, guide-region arms (needs characterise.py) | `python guide_region.py` | `results/P5_guide_region.json` |
+| Guide-region arms (needs characterise.py) | `python guide_region.py` | `results/P5_guide_region.json` |
 | Hand-crafted features | `python handcrafted.py` | `results/P6_handcrafted.json` |
 | ViT-B/16 | `python vit.py` | `results/P7a_vit.json` |
 | Fine-tuned ResNet-18 (GPU recommended) | `python finetune.py` | `results/P7b_finetune.json` |
 | DANN vs source-only MLP | `python dann.py` | `results/P7c_dann.json` |
-| Table 4, model breadth | the five commands above | |
 | Intensity / resolution alignment | `python align_test.py` | `results/align.json` |
 | Synthetic-shift ladders (H1–H5) | `python synthetic_shift.py` | `results/task1/01_dose_response.json` |
 | H1 reanalysis (needs synthetic_shift.py) | `python synthetic_shift_h1.py` | `results/P8_h1_reanalysis.json` |
-| Table 5, Holm-corrected T1–T6 | `python holm.py` | `results/P9_holm.json` |
+| Holm-corrected T1–T6 | `python holm.py` | `results/P9_holm.json` |
 | LUPI frozen arms (pairing audit, then E1/E2) | `python lupi_pairing_audit.py` then `python lupi_frozen.py` | `results/step_E0.json`, `results/step_E12.json` |
-| Guide-region signal source: geometry probe, registered occlusion, combined models | `python guide_source.py` | `results/Q2_guide_source.json` |
+| Guide-region signal source: geometry probe, registered occlusion, combined models (needs seed_pooled.py) | `python guide_source.py` | `results/Q2_guide_source.json` |
+| Post hoc feature subsets of the geometry probe, not pre-registered (needs guide_source.py) | `python guide_posthoc_subsets.py` | `results/Q2_posthoc_subsets.json` |
 | ParkD faint-stroke sensitivity of T5 (needs guide_region.py) | `python faint_strokes.py` | `results/Q3_faint_strokes.json` |
-| Paper figures Fig2–Fig7, S1_Fig, S2_Fig (needs the scripts above) | `python figures.py` | `results/figures/paper/*.tif`, `*.png`, `results/FIGURE_SOURCES.md` |
+| Working figures from an earlier numbering, not the submitted figures (needs the scripts above; Fig2 here shows dataset images and is not for republication) | `python figures.py` | `results/figures/paper/*.tif`, `*.png`, `results/FIGURE_SOURCES.md` |
 | Canonical paper numbers, one value per quantity (run last) | `python paper_numbers.py` | `results/paper_numbers.json`, `results/PAPER_NUMBERS.md`, `results/Q1_derived.json` |
 
 ## Paper numbers → script → output
@@ -114,24 +124,31 @@ Run every command from `src/`.
 
 ## Paper tables and figures → script → output
 
-| Paper item | Script | Output |
+Result files are in `results/`. Commands for the `paper/` scripts are below the table.
+
+| Paper item | Script | Output or source JSON |
 |---|---|---|
-| Table 1, datasets | `characterise.py` | `P1_characterisation.json` |
-| Table 2, transfer matrix | `transfer_matrix.py` | `P2_transfer.json` |
-| Table 3, guide-region arms | `guide_region.py` | `P5_guide_region.json` |
-| Table 4, model breadth | `transfer_matrix.py`, `vit.py`, `finetune.py`, `dann.py`, `handcrafted.py` | `P2_transfer.json`, `P7a_vit.json`, `P7b_finetune.json`, `P7c_dann.json`, `P6_handcrafted.json` |
-| Table 5, confirmatory T1–T6 | `holm.py` | `P9_holm.json` |
-| Fig1 (block diagram) | drawn by the authors | — |
-| Fig2, example images (licence check pending; see the paper's data statement) | `figures.py` | `figures/paper/Fig2_DO_NOT_SUBMIT_licence_unclear.tif` |
-| Fig3, transfer matrix heatmap | `figures.py` (from `transfer_matrix.py`) | `figures/paper/Fig3.tif` |
-| Fig4, model-breadth forest plot | `figures.py` (from Table 4 scripts) | `figures/paper/Fig4.tif` |
-| Fig5, threshold vs ranking, SP_clean → ParkD | `figures.py` (recomputes the deterministic scores) | `figures/paper/Fig5.tif` |
-| Fig6, guide-region panel | `figures.py` (from `seed_pooled.py`, `vit.py`, `guide_region.py`) | `figures/paper/Fig6.tif` |
-| Fig7, separability vs nulls | `figures.py` (from `separability.py`) | `figures/paper/Fig7.tif` |
-| S1_Fig, example masks | `characterise.py`, converted by `figures.py` | `figures/S_examples.png`, `figures/paper/S1_Fig.tif` |
-| S2_Fig, within-ladder synthetic shift | `synthetic_shift.py`, `synthetic_shift_h1.py`, `figures.py` | `figures/paper/S2_Fig.tif` |
-| S1–S7 Tables | values from the JSONs above, plus `guide_source.py` and `faint_strokes.py` (S3) | `P2`, `P3`, `P5`–`P8`, `Q2`, `Q3` JSONs; S7 from `requirements.txt` |
-| All quoted numbers, one per quantity | `paper_numbers.py` | `PAPER_NUMBERS.md`, `paper_numbers.json` |
+| Table 1 | `characterise.py` | `P1_characterisation.json` |
+| Table 2 | `transfer_matrix.py` | `P2_transfer.json` |
+| Table 3 | `align_test.py` | `align.json` |
+| Table 4 | `guide_region.py`, `guide_source.py`, `guide_posthoc_subsets.py` | `P5_guide_region.json`, `Q2_guide_source.json`, `Q2_posthoc_subsets.json` |
+| Table 5 | `holm.py` | `P9_holm.json` |
+| Fig 2 | `paper/fig2_schematic.py` | `Fig2.tif`, `Fig2.png` (synthetic schematic, no dataset images) |
+| Fig 3 | `paper/fig3_scores.py` | `Fig3.tif`, `Fig3.png` (from `P2_transfer.json`, `clusters.csv` and the ResNet-18 feature cache) |
+| Figs 4–6 and S1 Fig | `paper/figs_paper.py` | `Fig4`, `Fig5`, `Fig6`, `S1_Fig` (`.tif`, `.png`) (from `P2_transfer.json`, `P3_seedpooled.json`, `P4_separability.json`, `P5_guide_region.json`, `P6_handcrafted.json`, `P7a_vit.json`, `P7b_finetune.json`, `P8_h1_reanalysis.json`) |
+| S1–S7 Table | `paper/supporting_tables.py` | `S1_Table.csv` to `S7_Table.csv`, `Supporting_Tables_S1-S7.xlsx` (from `supporting_run10/`, `align.json`, `task1/01_dose_response.json`, `Q7_dann_rerun.json`) |
+| S1 Appendix | `lupi_pairing_audit.py`, `lupi_frozen.py` | `step_E0.json`, `step_E12.json` (written when these scripts are run; not included in `results/`) |
+
+From `src/`:
+
+```
+python paper/fig2_schematic.py ../figures_paper
+python paper/fig3_scores.py ../results ../cache/resnet18_rgb.npz ../figures_paper
+python paper/figs_paper.py ../results ../figures_paper
+python paper/supporting_tables.py ../results/supporting_run10 ../results ../results/align.json ../results/task1/01_dose_response.json ../supporting
+```
+
+`fig3_scores.py` needs `cache/resnet18_rgb.npz`, which any script that computes ResNet-18 features on the full images writes (for example `p0_reproduce.py`). Features are not distributed.
 
 ## Notes
 

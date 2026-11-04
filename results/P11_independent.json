@@ -1,0 +1,59 @@
+{
+ "spec": "PREREG.md P11",
+ "hash_mismatches": [],
+ "rows": {
+  "SP_clean->ParkD_A0_bacc": {
+   "independent": 0.6372549019607843,
+   "main": 0.6372549019607843,
+   "abs_diff": 0.0,
+   "tolerance": 0.001,
+   "agree": true
+  },
+  "ParkD->NH_ddp_bacc": {
+   "independent": 0.3201923076923077,
+   "main": 0.3201923076923077,
+   "abs_diff": 0.0,
+   "tolerance": 0.001,
+   "agree": true
+  },
+  "ParkD->NH_ddp_auc": {
+   "independent": 0.304739010989011,
+   "main": 0.30473901098901096,
+   "abs_diff": 5.551115123125783e-17,
+   "tolerance": 0.001,
+   "agree": true
+  },
+  "A2_bacc": {
+   "independent": 0.5490196078431373,
+   "main": 0.5490196078431373,
+   "abs_diff": 0.0,
+   "tolerance": 0.001,
+   "agree": true
+  },
+  "A3_bacc": {
+   "independent": 0.6372549019607843,
+   "main": 0.6372549019607843,
+   "abs_diff": 0.0,
+   "tolerance": 0.001,
+   "agree": true
+  },
+  "ViT_SP_clean->ParkD_bacc": {
+   "independent": 0.7058823529411764,
+   "main": 0.7058823529411764,
+   "abs_diff": 0.0,
+   "tolerance": 0.001,
+   "agree": true
+  },
+  "T1_perm_p_2000": {
+   "independent": 0.004497751124437781,
+   "main": 0.005099490050994901,
+   "abs_diff": 0.0006017389265571202,
+   "tolerance": 0.004778146464369439,
+   "agree": true
+  }
+ },
+ "all_agree": true,
+ "convergence_warnings": 0,
+ "device": "cuda",
+ "imports": "no pc.py / rc.py; features recomputed from raw files"
+}

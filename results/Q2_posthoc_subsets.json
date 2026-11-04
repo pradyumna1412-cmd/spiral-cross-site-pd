@@ -1,0 +1,186 @@
+{
+ "label": "POST HOC, NOT PRE-REGISTERED; descriptive feature-subset split of Q2(a)",
+ "subsets": {
+  "image_size_only": {
+   "features": [
+    "width_px",
+    "height_px"
+   ],
+   "within_SP_clean": {
+    "mean_bacc_locked_def": 0.776173611111111,
+    "seed_SD": 0.004286148578542932,
+    "seed_mean_pooled_oof": {
+     "bacc": 0.7763014874141877,
+     "auc": 0.8424985697940504
+    },
+    "seed_pooled_CI": {
+     "bacc": [
+      0.724151530320366,
+      0.8252753146453089
+     ],
+     "auc": [
+      0.7852729011727688,
+      0.8897534682494279
+     ]
+    }
+   },
+   "within_HandPD_only": {
+    "mean_bacc_locked_def": 0.7464285714285713,
+    "seed_SD": 0.011449401280527315,
+    "seed_mean_pooled_oof": {
+     "bacc": 0.74740990990991,
+     "auc": 0.8291572822822821
+    },
+    "seed_pooled_CI": {
+     "bacc": [
+      0.6715840840840841,
+      0.8164958708708708
+     ],
+     "auc": [
+      0.7612545748873875,
+      0.8898886777402402
+     ]
+    }
+   }
+  },
+  "mask_shape_only": {
+   "features": [
+    "centroid_x_frac",
+    "centroid_y_frac",
+    "bbox_w_frac",
+    "bbox_h_frac",
+    "bbox_aspect_w_over_h",
+    "density_count_over_bbox_area",
+    "orientation_deg",
+    "stroke_width_2x_median_EDT"
+   ],
+   "within_SP_clean": {
+    "mean_bacc_locked_def": 0.7437013888888889,
+    "seed_SD": 0.010939555582852045,
+    "seed_mean_pooled_oof": {
+     "bacc": 0.7434353546910757,
+     "auc": 0.8034897025171623
+    },
+    "seed_pooled_CI": {
+     "bacc": [
+      0.6813898026315789,
+      0.801231049771167
+     ],
+     "auc": [
+      0.7298079054633867,
+      0.8652110447654463
+     ]
+    }
+   },
+   "within_HandPD_only": {
+    "mean_bacc_locked_def": 0.7925357142857143,
+    "seed_SD": 0.0088310748300001,
+    "seed_mean_pooled_oof": {
+     "bacc": 0.7933933933933932,
+     "auc": 0.8774305555555555
+    },
+    "seed_pooled_CI": {
+     "bacc": [
+      0.7291638513513514,
+      0.8546931306306306
+     ],
+     "auc": [
+      0.800495260885886,
+      0.9351773648648647
+     ]
+    }
+   }
+  },
+  "density_only": {
+   "features": [
+    "density_count_over_bbox_area"
+   ],
+   "within_SP_clean": {
+    "mean_bacc_locked_def": 0.7100902777777779,
+    "seed_SD": 0.0007593774608760333,
+    "seed_mean_pooled_oof": {
+     "bacc": 0.7102831807780321,
+     "auc": 0.7361341533180777
+    },
+    "seed_pooled_CI": {
+     "bacc": [
+      0.6382984124713957,
+      0.7798930921052631
+     ],
+     "auc": [
+      0.6335702409897026,
+      0.8291779891304347
+     ]
+    }
+   },
+   "within_HandPD_only": {
+    "mean_bacc_locked_def": 0.7303809523809524,
+    "seed_SD": 0.008954980783843278,
+    "seed_mean_pooled_oof": {
+     "bacc": 0.7307807807807808,
+     "auc": 0.7955705705705706
+    },
+    "seed_pooled_CI": {
+     "bacc": [
+      0.6240202702702703,
+      0.8312687687687687
+     ],
+     "auc": [
+      0.6746372935435434,
+      0.904029420045045
+     ]
+    }
+   }
+  },
+  "stroke_width_only": {
+   "features": [
+    "stroke_width_2x_median_EDT"
+   ],
+   "within_SP_clean": {
+    "mean_bacc_locked_def": 0.6290277777777777,
+    "seed_SD": 0.00037316293854527846,
+    "seed_mean_pooled_oof": {
+     "bacc": 0.6291475972540046,
+     "auc": 0.6344590245995423
+    },
+    "seed_pooled_CI": {
+     "bacc": [
+      0.579008152173913,
+      0.6819472254004576
+     ],
+     "auc": [
+      0.546659441147025,
+      0.71883536541762
+     ]
+    }
+   },
+   "within_HandPD_only": {
+    "mean_bacc_locked_def": 0.6546428571428571,
+    "seed_SD": 0.0043521634310550025,
+    "seed_mean_pooled_oof": {
+     "bacc": 0.6569069069069069,
+     "auc": 0.6966403903903904
+    },
+    "seed_pooled_CI": {
+     "bacc": [
+      0.5775103228228228,
+      0.7419294294294294
+     ],
+     "auc": [
+      0.5957590793918919,
+      0.7922021631006005
+     ]
+    }
+   }
+  }
+ },
+ "solver": {
+  "solver": "lbfgs",
+  "C": 1.0,
+  "tol": 1e-08,
+  "max_iter": 100000,
+  "class_weight": "balanced unless stated"
+ },
+ "convergence_warnings": 0,
+ "device": "torch: cuda NVIDIA GeForce GTX 1650 Ti; sklearn: cpu"
+}
