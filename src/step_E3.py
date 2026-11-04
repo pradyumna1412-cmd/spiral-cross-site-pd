@@ -1,4 +1,4 @@
-"""Step E3 (RECONSTRUCTION): fine-tuned arm, kept NewHandPD images -> ParkD_c. Recipe: ft.py / PREREG.md Step E3. Output: results/step_E3.json"""
+"""Step E3 (RECONSTRUCTION): fine-tuned arm, kept NewHandPD images -> ParkD_c. Recipe: ft.py; protocol defined in the restore-stage pre-registration (not included in this release). Output: results/step_E3.json"""
 import sys, os, json, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
@@ -23,7 +23,7 @@ for s in range(10):
     P["c_template_erased"].append(ft.predict(ft.train(tr_er, ys, ys.astype(float), s), te))
     print(s, {k: round(rc.met(yt, v[-1])["bacc"], 3) for k, v in P.items()}, f"{time.time()-T0:.0f}s", flush=True)
     np.savez(os.path.join(rc.RES, "step_E3_probs.npz"), **{k: np.array(v) for k, v in P.items()}, base=base_p)
-OUT = {"spec": "PREREG.md Step E3 (RECONSTRUCTION); recipe in ft.py", "n_source_images": len(src), "n_source_ids": len(KEPT), "target": rc.desc(tgt),
+OUT = {"spec": "Step E3 (RECONSTRUCTION); protocol defined in the restore-stage pre-registration (not included in this release); recipe in ft.py", "n_source_images": len(src), "n_source_ids": len(KEPT), "target": rc.desc(tgt),
        "frozen_baseline": rc.met(yt, base_p), "arms": {}, "effects": {}}
 for k, v in P.items():
     b = [rc.met(yt, p)["bacc"] for p in v]; a = [rc.met(yt, p)["auc"] for p in v]

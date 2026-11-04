@@ -25,7 +25,7 @@ Download the archives yourself and extract them under one folder, `DATA_DIR`.
 |---|---|
 | HandPD spirals | https://wwwp.fc.unesp.br/~papa/pub/datasets/Handpd/ (archive `Spiral_HandPD.zip`) |
 | NewHandPD spirals (healthy, patients) | https://wwwp.fc.unesp.br/~papa/pub/datasets/Handpd/ (archives `NewHealthy/HealthySpiral.zip` and `NewPatients/PatientSpiral.zip`). The metadata and signal files used only by the LUPI scripts (`NewSpiral.csv`, `HealthySignal.zip`, `PatientSignal.zip`) are distributed on the same page. |
-| ParkD | Parkinson's Drawings dataset on Kaggle, https://www.kaggle.com/kmader/parkinsons-drawings. The reported run read the same images from a GitHub copy of that dataset (archive SHA-256 below). |
+| ParkD | Parkinson's Drawings dataset on Kaggle, https://www.kaggle.com/kmader/parkinsons-drawings. The reported run read a GitHub copy of that dataset, whose README names the Kaggle dataset as its source (archive SHA-256 below). |
 
 SHA-256 of the archives used for the reported run:
 - `Spiral_HandPD.zip`: d330ae3dbc1ac80ffa1e05b61f11253f6ea52cf50cbfbf27f5411a87f8e6d42b
@@ -154,7 +154,7 @@ python paper/supporting_tables.py ../results/supporting_run10 ../results ../resu
 ## Notes
 
 - **`results/step_E0.json` is redacted.** The person ID, age and gender fields read from the signal file headers were removed, and person ID keys were replaced by neutral labels. It therefore differs from what `lupi_pairing_audit.py` writes when run with the data. The pairing decisions and counts are unchanged, and `lupi_frozen.py` and `step_E3.py` do not read the removed fields.
-- **`step_E3.py`** was added for this release with only its import line changed, and was not rerun afterwards. `results/step_E3.json` comes from the original run.
+- **`step_E3.py`** was added for this release with its import line, docstring and spec string changed, and was not rerun afterwards. `results/step_E3.json` comes from the original run, so its `spec` field keeps the original wording.
 - **Classifier, everywhere:** StandardScaler + LogisticRegression(C = 1, lbfgs, tol = 1e-8, max_iter = 100000, class_weight = "balanced"), threshold 0.5. Every JSON records its ConvergenceWarning count, which should be 0.
 - **CIs:** 95% cluster bootstrap with 2000 draws (clusters resampled within class, seed 0). Differences use a paired cluster bootstrap on identical test rows.
 - **Cluster IDs** in `clusters.csv` are renumbered when the set of input files differs from the original run. Only their sort order matters, and it is unchanged.
