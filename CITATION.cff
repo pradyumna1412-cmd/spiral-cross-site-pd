@@ -11,5 +11,12 @@ authors:
   - family-names: "Kumaravelu"
     given-names: "Narasimhan"
     affiliation: "SASTRA Deemed to be University"
-doi: ""
+doi: "10.5281/zenodo.23946104"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.23946104"
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: "10.5281/zenodo.23946106"
+    description: "Version DOI (v1.0.0)"
 license: MIT

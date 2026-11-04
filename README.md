@@ -1,5 +1,9 @@
 # Cross-site transfer of spiral-drawing Parkinson's screening: analysis code
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23946104.svg)](https://doi.org/10.5281/zenodo.23946104)
+
+Archived on Zenodo. Concept DOI (all versions): [10.5281/zenodo.23946104](https://doi.org/10.5281/zenodo.23946104). Version DOI for v1.0.0: [10.5281/zenodo.23946106](https://doi.org/10.5281/zenodo.23946106).
+
 ## Purpose
 
 This repository reproduces the analyses of the paper: frozen ImageNet features plus a locked logistic-regression classifier, evaluated within and across three spiral-drawing datasets (HandPD, NewHandPD, ParkD).

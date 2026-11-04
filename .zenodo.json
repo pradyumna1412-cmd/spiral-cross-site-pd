@@ -16,5 +16,17 @@
   ],
   "doi": "",
   "license": "MIT",
-  "upload_type": "software"
+  "upload_type": "software",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.23946104",
+      "relation": "isVersionOf",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.23946106",
+      "relation": "isNewVersionOf",
+      "scheme": "doi"
+    }
+  ]
 }
