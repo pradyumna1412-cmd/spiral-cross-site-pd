@@ -11,6 +11,8 @@ authors:
   - family-names: "Kumaravelu"
     given-names: "Narasimhan"
     affiliation: "SASTRA Deemed to be University"
+version: "1.1.0"
+date-released: "2026-12-03"
 doi: "10.5281/zenodo.23946104"
 identifiers:
   - type: doi
