@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
-title: "Code for: Cross-site evaluation of spiral-drawing classifiers for Parkinson's disease: a pre-specified case study with a class-correlated signal in the printed guide region"
+title: "Code for: Cross-Site Collapse of Spiral-Drawing Classifiers for Parkinson's Disease: Dataset Fingerprints, a Template Shortcut, and a Transfer Audit Protocol"
 authors:
   - family-names: "Perumbala"
     given-names: "Pradyumna"
@@ -11,7 +11,7 @@ authors:
   - family-names: "Kumaravelu"
     given-names: "Narasimhan"
     affiliation: "SASTRA Deemed to be University"
-version: "1.1.1"
+version: "1.1.2"
 date-released: "2026-12-03"
 doi: "10.5281/zenodo.23946104"
 identifiers:

@@ -19,7 +19,7 @@ Every split, bootstrap and permutation groups images by **identity cluster**. An
 - the synthetic-shift ladders;
 - hand-crafted features, ViT-B/16, fine-tuning and DANN;
 - the frozen LUPI arms;
-- the Holm-corrected confirmatory tests;
+- the Holm-corrected confirmatory tests (an additional analysis, not reported in the current manuscript);
 - the restore stage: harmonisation of each axis, template robustness checks, EfficientNet-B0 replication, random-halves separability, the Grad-CAM border check and the transfer audit protocol output.
 
 No data, images, feature caches or model weights are included. `results/` holds derived results only (JSON and CSV), including `clusters.csv`, which lists dataset file names, hashes, cluster IDs and labels. Its paths are from the original run, so run `gate.py` first: it rewrites `clusters.csv` relative to your `DATA_DIR`.
@@ -40,16 +40,14 @@ SHA-256 of the archives used for the reported run:
 - `PatientSpiral.zip`: 894f725fe1d558606bbe08c98d2bce412c9f8db55b9a1a902ce49c1f11534f1a
 - ParkD mirror zip: aa0f4231e4fd179b6a829ee8799d0cedbd261f1cc67aea3109a5713fa8a53420
 
-## Names used in the paper
+## Internal dataset names
 
-The code and the JSON keys use internal names. The paper uses these:
+The code and the JSON keys use these internal names for the data sets:
 
-| Code | Paper |
-|---|---|
-| `SP_clean` | SP (pooled São Paulo, de-duplicated) |
-| `NH_ddp` | NH |
-| `NH_new` | NH-unique |
-| `HandPD_unseen` | HandPD-unseen |
+- `SP_clean`: the pooled, de-duplicated São Paulo set.
+- `NH_ddp`: de-duplicated NewHandPD.
+- `NH_new`: the NewHandPD images not in HandPD.
+- `HandPD_unseen`: the HandPD images not in NewHandPD.
 
 ## Expected folder layout
 
