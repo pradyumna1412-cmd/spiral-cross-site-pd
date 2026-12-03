@@ -4,7 +4,7 @@
 
 Archived on Zenodo. Concept DOI (all versions): [10.5281/zenodo.23946104](https://doi.org/10.5281/zenodo.23946104). The concept DOI always resolves to the latest version. Version DOI for v1.0.0: [10.5281/zenodo.23946106](https://doi.org/10.5281/zenodo.23946106); the version DOI of each later release is listed on the Zenodo record.
 
-v1.1.0 adds the restore-stage scripts and results (`src/restore/`, `results/restore/`) behind the harmonisation table, the template robustness checks, the EfficientNet-B0 replication, the random-halves separability, the Grad-CAM border check and the audit protocol output, and maps the README to the current manuscript.
+v1.1.1 adds `restore/rebuild_conv.py` and `results/restore/rebuild.json`, the source of the Table 5 intervals and the ParkD code-removal ranges. v1.1.0 adds the restore-stage scripts and results (`src/restore/`, `results/restore/`) behind the harmonisation table, the template robustness checks, the EfficientNet-B0 replication, the random-halves separability, the Grad-CAM border check and the audit protocol output, and maps the README to the current manuscript.
 
 ## Purpose
 
@@ -123,6 +123,7 @@ These scripts share `restore/rc.py`, which reads `results/clusters.csv` (so run 
 | Step C: EfficientNet-B0 replication beside ResNet-18; Step D: random-halves separability (20 splits per dataset) | `python restore/step_CD.py` | `results/restore/step_C.json`, `results/restore/step_D.json` |
 | Step G: fine-tuned template-only ResNet-18 and the Grad-CAM border check (GPU recommended; uses `ft.py`) | `python restore/step_G.py` | `results/restore/step_G.json`, `results/restore/step_G_maps_seed0.npz` (not committed), `results/figures/G_overlay_*.png` |
 | Transfer audit protocol output on the de-duplicated sets, with the two negative controls (needs `results/task1/01_dose_response.json`) | `python restore/audit_clean_conv.py` | `results/restore/audit_clean.json` |
+| Clean rebuild (converged): within-site, transfer, decomposition, single-split separability with intervals, ParkD with its largest codes removed (added in v1.1.1) | `python restore/rebuild_conv.py` | `results/restore/rebuild.json` |
 
 ## Current manuscript → script → output
 
@@ -134,7 +135,7 @@ This table maps the manuscript as submitted to PLOS ONE (version 2) to the code.
 | Table 2 | Overview of the three datasets | `gate.py`, `characterise.py` | `gate_final.json` (`per_dataset`, `checks`; `gate.py` writes it as `gate.json`), `clusters.csv`, `P1_characterisation.json` |
 | Table 3 | Experimental setup | none (settings, as coded in `common.py` and `restore/rc.py`) | – |
 | Table 4 | Transfer matrix | `transfer_matrix.py` (off-diagonal), `seed_pooled.py` (diagonal) | `P2_transfer.json` (`cells/<direction>/point`, `CI`), `P3_seedpooled.json` (`within/<set>/mean_bacc`) |
-| Table 5 | Source-classifier separability and transfer outcome | `restore/step_CD.py` (random halves); `restore/audit_clean_conv.py` (point values of the other rows) | `restore/step_D.json` (`datasets/<set>/mean`, `min`, `max`); `restore/audit_clean.json` (`pairs/<pair>/separability`). See the note on Table 5 below. |
+| Table 5 | Source-classifier separability and transfer outcome | `restore/rebuild_conv.py` (the four pair rows); `restore/step_CD.py` (random halves) | `restore/rebuild.json` (`separability/clean/{SP_clean_vs_ParkD, SP_clean_HC_vs_ParkD_HC, HandPD_vs_NH_new, HandPD_HC_vs_NH_new_HC}`: `grouped_seed42_balanced_mean_of_folds`, `grouped_pooled_oof_CI`); `restore/step_D.json` (`datasets/<set>/mean`, `min`, `max`). See the note on Table 5 below. |
 | Table 6 | Baseline transfer and the change from harmonising colour, resolution, intensity and the guide on both sides | `restore/step_A.py` | `restore/step_A.json` (`A2/<direction>/raw/point/bacc`; `A2/<direction>/<axis>/delta_bacc_vs_raw/point`, `CI`) |
 | Table 7 | Decomposition within São Paulo, ResNet-18 and EfficientNet-B0 | `restore/step_CD.py`, `restore/step_B.py` | `restore/step_C.json` (`<backbone>/template/{rgb,templ,draw,draw_bbox}`, `<backbone>/paired`); `restore/step_B.json` (`B5/handcrafted`) |
 | Table 8 | Privileged-information transfer, NewHandPD → ParkD | `lupi_frozen.py`, `step_E3.py` | `step_E12.json` (`E2/baseline`, `E2/variants`, `E2/CORAL`), `step_E3.json` (`arms`, `effects`) |
@@ -153,7 +154,7 @@ This table maps the manuscript as submitted to PLOS ONE (version 2) to the code.
 |---|---|---|
 | Within-site accuracy (HandPD 0.862, NewHandPD 0.864, ParkD 0.814, São Paulo 0.910 [0.865, 0.945]) | `seed_pooled.py` (also `restore/step_CD.py`) | `P3_seedpooled.json` (`within/<set>`); `restore/step_C.json` (`resnet18/within`) |
 | Sensitivity, specificity, AUROC and ECE within São Paulo and under transfer | `seed_pooled.py`, `transfer_matrix.py` | as Fig 4 |
-| ParkD with its two largest codes removed (0.657 to 0.779 within, 0.621 to 0.647 transfer) | not in this release (rebuild-stage script) | – |
+| ParkD with its two largest codes removed (0.657 to 0.779 within, 0.621 to 0.647 transfer) | `restore/rebuild_conv.py` | `restore/rebuild.json` (`parkd/{noV55HE,noV03PE,noBoth}/within/bacc_mean_of_folds_mean_seeds`, `parkd/<tag>/SP_clean->ParkD/point/bacc`) |
 | Harmonising colour, resolution and intensity together (0.999), and the guide as well (0.998); single-axis summaries (0.990 or above) | `restore/step_A.py` | `restore/step_A.json` (`A1/SP_clean_vs_ParkD/<chain>/mean`, `A3/SP_clean_vs_ParkD/<axis>/mean`) |
 | One-sided brightness and contrast alignment (−0.157 and −0.127; reverse direction 0.486 to 0.535) | `align_test.py` | `align.json` (`primary`, `directions`) |
 | Template only 0.836, drawing only 0.828, paired differences | `restore/step_CD.py` | `restore/step_C.json` (`resnet18/template`, `resnet18/paired`) |
@@ -170,7 +171,7 @@ This table maps the manuscript as submitted to PLOS ONE (version 2) to the code.
 | H1 ρ = −0.818 [−0.932, −0.668], refit bootstrap | `synthetic_shift_h1.py` | `P8_h1_reanalysis.json` (`pooled_rho_42_point_estimate`, `c2_refit_bootstrap`) |
 | H2 and H3, within-ladder correlations, AUROC at full severity | `synthetic_shift.py`, `synthetic_shift_h1.py` | `task1/01_dose_response.json` (`hypotheses`, `points`), `P8_h1_reanalysis.json` (`a_within_ladder`) |
 
-**Note on Table 5.** The random-halves row comes from `restore/step_D.json`. The point values of the other rows (1.000 and 0.842) equal `restore/audit_clean.json`, which uses the same single cluster-grouped split (seed 42). Their 95% intervals, and the controls-only value 0.790 [0.693, 0.877], come from a rebuild-stage script that is not in this release. `restore/step_C.json` gives the five-seed values for the same pairs (0.843 and 0.796).
+**Note on Table 5.** The four pair rows, with their 95% intervals, come from `restore/rebuild.json` (single cluster-grouped split, seed 42, as the audit protocol uses; `restore/audit_clean.json` gives the same point values). The random-halves row comes from `restore/step_D.json`. `restore/step_C.json` gives the five-seed values for the same pairs (0.843 and 0.796).
 
 ## Additional analyses (in the repository, not in the manuscript)
 
@@ -207,4 +208,5 @@ python paper/supporting_tables.py ../results/supporting_run10 ../results ../resu
 - **Cluster IDs** in `clusters.csv` are renumbered when the set of input files differs from the original run. Only their sort order matters, and it is unchanged.
 - **The ResNet-18, EfficientNet-B0 and ViT-B/16 ImageNet weights** are downloaded by torchvision on first use.
 - **Reproduction check for v1.1.0.** `restore/step_CD.py` (Step D only) and `restore/step_A.py` were rerun from this release on CPU (torch 2.5.1+cpu, the pinned requirements), with fresh feature caches, and compared with `results/restore/` at three decimals. Step D: 111 of 112 values agree; every mean, minimum and maximum agrees, and one per-split value (SP_clean, split 16) is 0.535 against 0.537. Step A: all A1 (harmonised separability, including 0.999 and 0.998) and A3 values agree; in A2, 23 of the 24 harmonisation-table cells and all six baselines agree, with the same cells excluding zero. The exception is HandPD → ParkD with intensity matching, −0.039 [−0.098, 0.000] on rerun against −0.029 [−0.084, 0.000] in `step_A.json` and Table 6, not significant in either; the difference is one ParkD patient image crossing the 0.5 threshold. The remaining A2 differences are below 0.002 (AUROC, ECE and interval ends). The original run read GPU-computed ResNet-18 features, which differ slightly from CPU-computed ones.
+- **`restore/rebuild_conv.py`** (added in v1.1.1) was copied with its paths changed to `config.py` and one further change: the original stopped unless every feature was already in its cache, while the release copy computes missing features and saves them to `cache/restore/`. It was not rerun for this release; `results/restore/rebuild.json` is the original output, unchanged. On a rerun its built-in sanity check compares three transfer values with fixed expected values and stops if they differ at three decimals.
 - **Restore-stage scripts** (`src/restore/`) were copied from the original analysis with only their paths changed (to `config.py`) and their docstrings updated. `audit_clean_conv.py` also skips pairs whose data set has no images: Istanbul, which this release does not distribute or render, so a rerun writes the four São Paulo / ParkD pairs and the two negative controls, not the two Istanbul rows of `results/restore/audit_clean.json`. `gate_restore.py` runs its comparison with the earlier cluster definition only if `00b_crossdup.json` is present in `DATA_DIR`. The `spec` strings in these scripts and their JSON name a pre-registration file (`PREREG.md`) that is not distributed. `results/restore/*.json` come from the original run and are unchanged.
